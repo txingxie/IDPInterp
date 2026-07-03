@@ -1,0 +1,27 @@
+# Python / OS
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets / experiment tracking
+wandbkey.txt
+wandb/
+.hydra/
+
+# Raw sequence/annotation data and large regenerated artifacts.
+# The curated snapshot under outputs/ (atlas tables, figures, small summaries)
+# is committed; reruns of the pipeline regenerate the heavy files below.
+data/
+outputs/**/description_prompts.json
+outputs/**/triplets/
+outputs/**/*.parquet
+*.mmap
+*.dat
+SeqDance/

@@ -1,0 +1,15 @@
+{
+  "ref_run": "esm2_8m_topk_32x_k64_layer4",
+  "cmp_run": "seqdance_topk_32x_k64_layer10",
+  "aligned_residues_sampled": 100000,
+  "linear_cka": 0.1284,
+  "ref_features": 10240,
+  "cmp_features": 15360,
+  "match_thr": 0.5,
+  "ref_shared": 283,
+  "ref_unique": 9957,
+  "cmp_shared": 179,
+  "cmp_unique": 15181,
+  "ref_best_corr_median": 0.113,
+  "cmp_best_corr_median": 0.073
+}

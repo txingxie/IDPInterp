@@ -1,0 +1,24 @@
+{
+  "run": "esm2_8m_topk_32x_k64_layer4",
+  "n_features_total": 8013,
+  "n_F1_gt_0.5": 228,
+  "n_F1_gt_0.3": 680,
+  "n_described": 3951,
+  "median_heldout_pearson_r": 0.7076,
+  "n_features_validated": 192,
+  "n_families": 45,
+  "per_axis_best_f1": {
+    "prediction-disorder-alphafold": 0.8264,
+    "prediction-proline_rich-mobidb_lite_sub": 0.5451,
+    "curated-phase_separation-merge": 0.435,
+    "curated-disorder-merge": 0.4286,
+    "prediction-extended-mobidb_lite_sub": 0.4009,
+    "derived-binding_mode_disorder_to_disorder-mobi": 0.3179,
+    "derived-fixed-th_90": 0.183,
+    "disprot-disorder_to_order": 0.1813,
+    "prediction-compact-mobidb_lite_sub": 0.1791,
+    "disprot-pre_molten_globule": 0.12,
+    "derived-binding_mode_disorder_to_order-mobi": 0.1137,
+    "disprot-molten_globule": 0.0926
+  }
+}

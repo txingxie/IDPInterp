@@ -1,0 +1,35 @@
+cluster,n,dominant_triplet,max_f1,example_motif
+29,65,prediction-disorder-alphafold,0.572,": The Glycine-centered ""Hydrophobic Spacer"" The feature strongly detects a **Gly"
+4,42,prediction-disorder-alphafold,0.569,": Sequence and Compositional Analysis The feature detects a **Glycine-rich, pola"
+5,28,prediction-disorder-alphafold,0.505,: Charged-Hydrophobic/Polar Interleaving The feature detects a sequence environm
+11,27,prediction-disorder-alphafold,0.474," Feature #1089 detects **acidic, charge-dense, or ""highly polar"" flexible loops "
+22,26,prediction-disorder-alphafold,0.494,": Sequence-Specific Determinants Feature #318 appears to detect **exposed, non-t"
+30,22,prediction-disorder-alphafold,0.437,
+9,19,prediction-disorder-alphafold,0.475,": Detection of ""Polar-Charged Disordered Loops"" Feature #6429 detects **low-comp"
+20,18,prediction-disorder-alphafold,0.481, Feature #12729 detects **acidic-rich intrinsically disordered segments enriched
+32,18,prediction-disorder-alphafold,0.534,": The Glycine-centered ""Flexible Hinge"" Motif This feature detects a **highly sp"
+31,17,prediction-disorder-alphafold,0.488,": Sequence Composition and Pattern Feature #5231 detects **low-complexity, polar"
+18,16,prediction-disorder-alphafold,0.491,": Acidic, Low-Complexity Polar/Charged Repeats Feature #6155 acts as a detector "
+26,14,prediction-disorder-alphafold,0.506,": The ""Structured/Globular Boundary"" Signature Feature #10747 does not detect in"
+33,14,prediction-disorder-alphafold,0.504,": The ""Basic-Serine"" Motif Feature #4418 detects a **highly basic, disorder-prom"
+1,13,prediction-disorder-alphafold,0.484,: Acidic-Disordered/Polyanionic Character The feature detects **clusters of acid
+6,13,prediction-disorder-alphafold,0.461," Feature #1927 detects **highly hydrophobic, structured, or ""buried"" structural "
+13,13,prediction-disorder-alphafold,0.544," Feature #7106 detects **Proline-rich, disordered segments containing interspers"
+0,12,prediction-disorder-alphafold,0.511,: Glycine-Rich/Low-Complexity Flexibility (G/P-rich motifs) The feature detects 
+17,12,prediction-disorder-alphafold,0.511, Feature #11484 detects **poly-proline tracts and proline-rich disordered region
+27,11,prediction-disorder-alphafold,0.462,": Acidic-Hydrophobic/Aromatic ""Patch"" (Poly-Anionic/Acidic Cluster) The feature "
+23,11,prediction-disorder-alphafold,0.48,: Glycine-Rich/Low-Complexity Disordered Loops Feature #5940 detects **Glycine-r
+10,9,prediction-disorder-alphafold,0.489," Feature #4388 detects **charged, acidic-rich flexible loops featuring a high de"
+15,9,prediction-disorder-alphafold,0.466,": Detection Criteria Feature #5203 detects **highly acidic, low-complexity, intr"
+7,8,prediction-disorder-alphafold,0.46,": The ""His-Gly-Lys/Glu"" (HGK/E) Enrichment The feature is highly sensitive to a "
+2,8,prediction-disorder-alphafold,0.457,": Sequence Composition and Pattern Feature #8313 detects **Glycine-rich, polar, "
+16,8,prediction-disorder-alphafold,0.465,": The ""Acidic-Hydrophobic Alternating Repeats"" Motif Feature #7974 detects **hyd"
+19,8,prediction-disorder-alphafold,0.446," Feature #12278 detects **highly acidic, low-complexity disordered loops charact"
+28,8,prediction-disorder-alphafold,0.467, Feature #11467 detects **hydrophobic/aromatic-rich sequence clusters with an in
+25,7,prediction-disorder-alphafold,0.46,": Acidic-Disordered ""Hotspot"" Motif This feature detects **negatively charged, l"
+3,7,prediction-disorder-alphafold,0.464,": Detection of ""Acidic-Proline-Rich Flexible Loops"" Feature #7086 is highly sele"
+12,7,prediction-disorder-alphafold,0.491,": Arginine-rich, disordered motifs with low structural complexity Feature #1269 "
+14,6,prediction-disorder-alphafold,0.422,
+8,6,prediction-disorder-alphafold,0.471,": Hydrophobic-Enriched Structured Anchors This feature detects **short, hydropho"
+24,6,prediction-disorder-alphafold,0.52,: Glycine-Rich Low-Complexity/Flexible Loops Feature #1940 is a detector for **G
+21,6,prediction-disorder-alphafold,0.473,": Histidine-Rich Low-Complexity Zones This feature detects **histidine-rich, low"

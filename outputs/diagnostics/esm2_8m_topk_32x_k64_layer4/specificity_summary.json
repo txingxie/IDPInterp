@@ -1,0 +1,10 @@
+{
+  "n_features_total": 8013,
+  "n_triplets": 12,
+  "alignment_threshold": 0.3,
+  "features_aligned_to_any": 680,
+  "features_triplet_exclusive": 508,
+  "features_promiscuous_ge3": 50,
+  "exclusive_fraction_of_aligned": 0.7470588235294118,
+  "mean_triplets_per_aligned_feature": 1.3294117647058823
+}

@@ -1,0 +1,24 @@
+{
+  "run": "seqdance_topk_32x_k64_layer10",
+  "n_features_total": 15290,
+  "n_F1_gt_0.5": 44,
+  "n_F1_gt_0.3": 611,
+  "n_described": 613,
+  "median_heldout_pearson_r": 0.5452,
+  "n_features_validated": 206,
+  "n_families": 35,
+  "per_axis_best_f1": {
+    "prediction-disorder-alphafold": 0.6006,
+    "prediction-proline_rich-mobidb_lite_sub": 0.5107,
+    "curated-phase_separation-merge": 0.3661,
+    "disprot-pre_molten_globule": 0.3321,
+    "prediction-extended-mobidb_lite_sub": 0.3094,
+    "disprot-molten_globule": 0.2984,
+    "curated-disorder-merge": 0.2784,
+    "prediction-compact-mobidb_lite_sub": 0.243,
+    "derived-binding_mode_disorder_to_disorder-mobi": 0.1761,
+    "disprot-disorder_to_order": 0.1534,
+    "derived-fixed-th_90": 0.0991,
+    "derived-binding_mode_disorder_to_order-mobi": 0.0942
+  }
+}

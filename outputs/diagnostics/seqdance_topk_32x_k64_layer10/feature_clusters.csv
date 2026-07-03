@@ -1,0 +1,612 @@
+feature_idx,triplet,f1,precision,region_recall,best_threshold,average_precision,cluster,umap_x,umap_y,motif
+10147,prediction-disorder-alphafold,0.6005916595458984,0.5900258421897888,0.6115427613258362,0.288818359375,0.3852801322937011,-1,10.37472,6.813883, Feature #10147 detects **Proline-rich motifs embedded within hydrophobic/alipha
+2496,prediction-disorder-alphafold,0.5718829035758972,0.6139134764671326,0.5352386236190796,0.280029296875,0.4289102256298065,29,10.195727,6.4253435,": The Glycine-centered ""Hydrophobic Spacer"" The feature strongly detects a **Gly"
+6874,prediction-disorder-alphafold,0.570125937461853,0.6269412040710449,0.5227525234222412,0.273193359375,0.4054313898086548,29,10.431281,6.2296824,: Serine-centered Polar/Charged Cluster The feature identifies a **Serine-center
+5501,prediction-disorder-alphafold,0.5692774057388306,0.663279116153717,0.4986126720905304,0.1475830078125,0.4372201561927795,4,10.961047,4.3734484,": Sequence and Compositional Analysis The feature detects a **Glycine-rich, pola"
+1874,prediction-disorder-alphafold,0.5677877068519592,0.603493332862854,0.5360710620880127,0.13671875,0.4333403706550598,4,10.490417,4.4892764,": The ""Gly-Thr/Ser-Gly"" Turn-Adjacent Motif Feature #1874 detects a specific str"
+14705,prediction-disorder-alphafold,0.5657624006271362,0.6134252548217773,0.5249722599983215,0.1536865234375,0.3692022562026977,4,11.331971,4.7274833," The feature detects a **hydrophobic, bulky aromatic-rich motif**, characterized"
+1567,prediction-disorder-alphafold,0.5636188387870789,0.6215899586677551,0.5155383348464966,0.14697265625,0.396513819694519,4,11.232251,4.540732,": Hydrophobic-Acidic Alternating ""Decay"" Motif The feature detects a specific se"
+4844,prediction-disorder-alphafold,0.5593080520629883,0.6241675019264221,0.5066592693328857,0.22607421875,0.3952877521514892,29,9.816383,6.482321, Feature #4844 detects a **Threonine/Serine-centered hydrophobic-rich structural
+5652,prediction-disorder-alphafold,0.557774543762207,0.6967086791992188,0.4650388658046722,0.27099609375,0.3906162083148956,29,9.679216,5.8549814,: The Proline-Anchored Hydrophobic/Amphipathic Helix Boundary The feature is hig
+745,prediction-disorder-alphafold,0.5564939975738525,0.6139392256736755,0.5088790655136108,0.1331787109375,0.3983415365219116,4,10.964733,4.5309734,": Glycine-Rich ""Flexible Hinge"" Motif Feature #745 detects a **Glycine-rich, pol"
+324,prediction-disorder-alphafold,0.5559313893318176,0.6141874194145203,0.5077691674232483,0.127685546875,0.4255336821079254,4,10.384397,4.495391,: Amphipathic/Hydrophobic Clustering within Ordered Contexts Feature #324 appear
+11809,prediction-disorder-alphafold,0.5552244782447815,0.6588897109031677,0.4797447323799133,0.20654296875,0.3854739665985107,-1,10.933083,5.8411727,": Serine-centered, basic, and hydrophobic-flanked motif The feature detects a **"
+1346,prediction-disorder-alphafold,0.5538381338119507,0.6982248425483704,0.4589345455169678,0.263671875,0.3882457017898559,4,10.720534,4.3324647,": The ""Proline-Rich Flexible Connector"" The feature identifies **proline-rich, s"
+5228,prediction-disorder-alphafold,0.5532495975494385,0.6976384520530701,0.4583795964717865,0.233154296875,0.386158138513565,4,11.113091,4.8859754," Feature #5228 detects a **Proline-rich, acidic, low-complexity motif** characte"
+10909,prediction-disorder-alphafold,0.5528534650802612,0.7022241950035095,0.4558823704719543,0.21728515625,0.3905286788940429,29,10.500549,6.26059," Feature #10909 detects **Proline-rich, flexible linkers situated within highly "
+248,prediction-disorder-alphafold,0.551524817943573,0.6992575526237488,0.455327421426773,0.1414794921875,0.389578104019165,4,10.509739,4.375117," The feature detects a **Glycine-rich, Proline-containing linker/turn motif**, t"
+7106,prediction-disorder-alphafold,0.5439131259918213,0.6783691048622131,0.4539400935173034,0.146484375,0.3859042823314667,13,9.792332,4.451982," Feature #7106 detects **Proline-rich, disordered segments containing interspers"
+2651,prediction-disorder-alphafold,0.5375338792800903,0.5009283423423767,0.5799112319946289,0.182861328125,0.3543301820755005,4,10.690727,4.4427147, Feature #2651 detects **hydrophobic/polar-interspersed beta-strand-prone segmen
+13542,prediction-disorder-alphafold,0.5336806774139404,0.6260951161384583,0.4650388658046722,0.260986328125,0.3738749325275421,32,11.028275,6.892704,": The Glycine-centered ""Flexible Hinge"" Motif This feature detects a **highly sp"
+11769,prediction-disorder-alphafold,0.53032386302948,0.6274954080581665,0.4592120051383972,0.247314453125,0.371703028678894,4,11.156778,5.041372,: Sequence Composition and Charge Pattern Feature #11769 detects **low-complexit
+6020,prediction-disorder-alphafold,0.5295767784118652,0.6120275855064392,0.4667036831378937,0.1483154296875,0.3832829892635345,29,9.786029,4.8614583," Feature #6020 detects **disorder-proximal, charge-rich, or polar-rich ""hotspots"
+13931,prediction-disorder-alphafold,0.5285030007362366,0.6281172633171082,0.4561598300933838,0.2484130859375,0.3712469935417175,32,11.082832,6.8388443,: The Glycine-Centered Flexible Hinge The feature detects a **Glycine-residue oc
+4372,prediction-disorder-alphafold,0.5270460844039917,0.7110363841056824,0.4187014698982239,0.1748046875,0.3847374618053436,29,9.9500885,6.7719564," Feature #4372 detects **Proline-rich, acidic-to-polar disordered motifs**, char"
+9152,prediction-disorder-alphafold,0.5260210037231445,0.5062086582183838,0.5474473237991333,0.269287109375,0.39117431640625,29,10.568866,5.988138," Feature #9152 detects **acidic, negatively charged patches centered on a Glutam"
+1940,prediction-disorder-alphafold,0.5201131701469421,0.6317442655563354,0.4420088827610016,0.160888671875,0.3702998161315918,24,11.047093,5.2583613,: Glycine-Rich Low-Complexity/Flexible Loops Feature #1940 is a detector for **G
+2108,prediction-disorder-alphafold,0.5198875665664673,0.532598614692688,0.5077691674232483,0.14208984375,0.3731423020362854,4,10.832933,4.4145765," Feature #2108 detects **hydrophobic-acidic, ""acidic-patch"" flanking sequences**"
+13525,prediction-disorder-alphafold,0.5181474089622498,0.5667146444320679,0.4772475063800812,0.28759765625,0.3638448417186737,29,10.274978,6.3320284,": The ""Alanine-in-Hydrophobic-Rich"" Motif The feature detects a specific structu"
+6241,prediction-disorder-alphafold,0.5168312788009644,0.5316964983940125,0.502774715423584,0.2362060546875,0.369338184595108,29,10.06533,5.6015873,: The Glutamate-Rich Acidic Anchor Feature #6241 detects a **central Glutamate (
+24,prediction-disorder-alphafold,0.5148669481277466,0.5403539538383484,0.4916759431362152,0.1529541015625,0.37075936794281,4,11.070641,4.7570925,": The ""Acidic-Hydrophobic Linker"" Signal Feature #24 detects a specific **Acidic"
+210,prediction-disorder-alphafold,0.5133828520774841,0.5380918383598328,0.4908435344696045,0.2802734375,0.3656186461448669,29,10.344084,6.1690335,: The Asp/Glu-rich Negative Charge Cluster Feature #210 detects a **highly acidi
+1387,prediction-disorder-alphafold,0.5117182731628418,0.5713252425193787,0.4633740484714508,0.1580810546875,0.3626375198364258,4,11.350008,4.5318537, Feature #1387 detects **hydrophobic/amphipathic-rich patches embedded within or
+11484,prediction-proline_rich-mobidb_lite_sub,0.5107380151748657,0.4767080843448639,0.550000011920929,0.460205078125,0.1551590859889984,17,11.260655,5.9757023, Feature #11484 detects **poly-proline tracts and proline-rich disordered region
+2400,prediction-disorder-alphafold,0.5107144117355347,0.5495970249176025,0.4769700467586517,0.127685546875,0.3835692703723907,0,9.30016,8.02839,: Glycine-Rich/Low-Complexity Flexibility (G/P-rich motifs) The feature detects 
+10646,prediction-disorder-alphafold,0.5085664987564087,0.4521788358688354,0.5810211300849915,0.288330078125,0.3487816452980041,29,10.657245,6.5789003, Feature #10646 detects a **hydrophobic-threonine pattern (T-motif)** situated w
+13290,prediction-disorder-alphafold,0.5084855556488037,0.4774472117424011,0.5438401699066162,0.15966796875,0.3450561761856079,4,10.866045,4.347695,": The ""Hydrophobic-Charged Interleave"" Motif This feature detects a specific pat"
+11324,prediction-disorder-alphafold,0.5070956945419312,0.5080909132957458,0.5061043500900269,0.279541015625,0.3640992939472198,29,10.741204,6.0054383,: Lysine-Centric Polyelectrolytic/Acidic Enrichment The feature is strongly acti
+12676,prediction-proline_rich-mobidb_lite_sub,0.5060122609138489,0.5309242606163025,0.4833333492279053,0.5107421875,0.2121097892522812,-1,9.705954,7.422366, This feature detects **Proline-rich motifs (PRMs) embedded within intrinsically
+10747,prediction-disorder-alphafold,0.5057660937309265,0.5251162052154541,0.487791359424591,0.1368408203125,0.3727314472198486,26,6.888695,6.5044765,": The ""Structured/Globular Boundary"" Signature Feature #10747 does not detect in"
+14625,prediction-disorder-alphafold,0.5046383142471313,0.5583968162536621,0.4603218734264374,0.13818359375,0.3804545104503631,5,9.002632,5.0813065,: Charged-Hydrophobic/Polar Interleaving The feature detects a sequence environm
+4418,prediction-disorder-alphafold,0.5038470029830933,0.6356543302536011,0.4173141121864319,0.143798828125,0.3633328676223755,33,10.9826,6.576206,": The ""Basic-Serine"" Motif Feature #4418 detects a **highly basic, disorder-prom"
+12339,prediction-disorder-alphafold,0.5026898384094238,0.5118028521537781,0.4938956797122955,0.213623046875,0.3644619882106781,4,11.228002,4.9370375," The feature detects a **highly charged, cationic, and flexible sequence environ"
+1033,prediction-disorder-alphafold,0.502507746219635,0.578858494758606,0.4439511895179748,0.1392822265625,0.3917720317840576,-1,7.742223,7.302937,: The K-rich Basic Cluster Feature #1033 detects a specific **lysine-rich basic 
+13095,prediction-disorder-alphafold,0.5020578503608704,0.505266010761261,0.4988901317119598,0.285400390625,0.3616056144237518,29,10.2815,6.0382814, Feature #13095 detects a specific **Aspartate/Asparagine-centered flexible loop
+1624,prediction-disorder-alphafold,0.5001989603042603,0.5366714000701904,0.4683685004711151,0.1314697265625,0.3666889071464538,4,11.371629,4.465061," Feature #1624 detects **highly acidic, charge-dense, and potentially transientl"
+13305,prediction-disorder-alphafold,0.4996213912963867,0.5078278183937073,0.4916759431362152,0.14013671875,0.3637922704219818,4,10.909466,4.545244,": Positively Charged, Proline-Rich, Disordered Flanking The feature detects **ar"
+8850,prediction-disorder-alphafold,0.49860879778862,0.5069196820259094,0.4905660450458526,0.26904296875,0.3601937592029571,29,10.074353,6.244633,: The Threonine-Centric Phosphosite/Ser-Thr-Rich Motif Feature #8850 detects a *
+9902,prediction-disorder-alphafold,0.4977290332317352,0.5516875386238098,0.4533851444721222,0.1387939453125,0.3712738454341888,4,10.062791,4.8863034," Feature #9902 functions as a **highly acidic, polar, and charge-dense motif det"
+2357,prediction-disorder-alphafold,0.4972204267978668,0.5761832594871521,0.4372919201850891,0.129638671875,0.3629403114318847,4,10.271287,4.1732917," The feature detects a **positively charged, polar ""hinge"" motif** centered arou"
+11450,prediction-disorder-alphafold,0.4950667321681976,0.5975580215454102,0.4225860238075256,0.131103515625,0.3892693519592285,-1,8.018896,6.942429,: Sequence Composition and Charge Pattern Feature #11450 detects **highly charge
+10478,prediction-disorder-alphafold,0.4944219291210174,0.7022289037704468,0.381520539522171,0.1427001953125,0.4269972145557403,29,9.493165,5.4612923," Feature #10478 detects **Proline-rich, charge-dense, intrinsically disordered l"
+318,prediction-disorder-alphafold,0.494062066078186,0.5759252309799194,0.4325749278068542,0.1307373046875,0.3826046288013458,22,7.3024106,5.7761946,": Sequence-Specific Determinants Feature #318 appears to detect **exposed, non-t"
+10776,prediction-disorder-alphafold,0.4933088719844818,0.60084068775177,0.418423980474472,0.125732421875,0.3888226151466369,-1,9.337327,4.1892633,": The ""Hydrophobic-Charged Mosaic"" Feature #10776 detects a **mixed-composition "
+1269,prediction-disorder-alphafold,0.4914577007293701,0.5757582783699036,0.4286903440952301,0.1380615234375,0.3753189444541931,12,8.536,7.0169516,": Arginine-rich, disordered motifs with low structural complexity Feature #1269 "
+6155,prediction-disorder-alphafold,0.4911056756973266,0.6322019696235657,0.4014983475208282,0.1368408203125,0.4084588587284088,18,7.900212,4.1403494,": Acidic, Low-Complexity Polar/Charged Repeats Feature #6155 acts as a detector "
+3980,prediction-disorder-alphafold,0.490517795085907,0.5278703570365906,0.458102136850357,0.1279296875,0.3764941394329071,-1,8.029049,6.1013913, Feature #3980 detects **hydrophobic/aromatic-rich sequence patches situated wit
+7607,prediction-disorder-alphafold,0.4903006553649902,0.5947924256324768,0.4170366525650024,0.136474609375,0.3770017325878143,5,9.152971,6.1080637," Feature #7607 detects **Glycine-rich, Serine/Threonine-rich flexible low-comple"
+11527,prediction-disorder-alphafold,0.4900049865245819,0.5438024997711182,0.4458934664726257,0.1802978515625,0.3581852614879608,29,10.69253,6.076894,: Glutamine-Rich Hydrophobic-Polar Mosaic The feature detects a specific pattern
+14726,prediction-disorder-alphafold,0.4885398745536804,0.5742666125297546,0.4250832498073578,0.1441650390625,0.3562263548374176,4,11.089744,4.4477897," The feature detects **aromatic-rich, hydrophobic-interspersed termini of disord"
+4388,prediction-disorder-alphafold,0.4885236918926239,0.5857502818107605,0.4189789295196533,0.1326904296875,0.4075905382633209,10,8.293148,4.225843," Feature #4388 detects **charged, acidic-rich flexible loops featuring a high de"
+5231,prediction-disorder-alphafold,0.4880308210849762,0.5199973583221436,0.4597669541835785,0.13671875,0.3653814792633056,31,11.768828,5.7716856,": Sequence Composition and Pattern Feature #5231 detects **low-complexity, polar"
+7858,prediction-disorder-alphafold,0.4868739247322082,0.6708906292915344,0.3820754885673523,0.14990234375,0.3831894397735595,5,8.76041,6.5216193," Feature #7858 detects a **highly polar, low-complexity, pro-rich, or acidic-ric"
+9873,prediction-disorder-alphafold,0.4850369393825531,0.5570310950279236,0.4295227527618408,0.13623046875,0.3860470056533813,-1,8.207114,4.6903024," Feature #9873 detects **highly hydrophobic, bulky, and aromatic-rich segments e"
+14883,prediction-disorder-alphafold,0.484231024980545,0.5174111127853394,0.4550499618053436,0.1343994140625,0.367077887058258,-1,8.091677,4.901809," The feature detects **high-density, charge-balanced, or acidic-enriched flexibl"
+14679,prediction-disorder-alphafold,0.4836823940277099,0.5402364730834961,0.437846839427948,0.1468505859375,0.368071973323822,1,9.208053,7.2165976,: Acidic-Disordered/Polyanionic Character The feature detects **clusters of acid
+1865,prediction-disorder-alphafold,0.4833413660526275,0.5402308702468872,0.4372919201850891,0.14697265625,0.3697901666164398,22,8.260322,5.70808,": The ""Hydrophobic/Cysteine-Rich Compact Core"" Motif Feature #1865 is not detect"
+12729,prediction-disorder-alphafold,0.4812547564506531,0.5757014751434326,0.4134295284748077,0.1328125,0.37214195728302,20,8.417502,7.5749583, Feature #12729 detects **acidic-rich intrinsically disordered segments enriched
+5940,prediction-disorder-alphafold,0.4803662896156311,0.6451606750488281,0.3826304376125335,0.1505126953125,0.4069944620132446,23,7.7562513,4.151098,: Glycine-Rich/Low-Complexity Disordered Loops Feature #5940 detects **Glycine-r
+1369,prediction-disorder-alphafold,0.4803219139575958,0.5880821347236633,0.4059378504753113,0.1414794921875,0.3809032142162323,-1,8.682995,5.489687, Feature #1369 detects **hydrophobic/amphipathic-flanked Leu/Ile-rich hydrophobi
+8590,prediction-disorder-alphafold,0.4801573455333709,0.5597776770591736,0.4203662872314453,0.135498046875,0.3817366659641266,26,9.260711,7.1456356,": Positively Charged, Low-Complexity Polar ""Linker"" Motif The feature detects se"
+6954,prediction-disorder-alphafold,0.4801407754421234,0.5539363026618958,0.4236959218978882,0.126708984375,0.3755390346050262,-1,8.268256,4.9475265, The feature detects **hydrophobic/aromatic-rich segments frequently flanked by 
+1090,prediction-disorder-alphafold,0.4798410534858703,0.54306960105896,0.4298002421855926,0.2471923828125,0.3530513644218445,29,10.596805,6.0245333," Feature #1090 detects a **highly specific hydrophobic/amphipathic ""Q-anchor"" mo"
+9112,prediction-disorder-alphafold,0.4769600927829742,0.5460026860237122,0.4234184324741363,0.14599609375,0.3633975684642792,12,8.279087,6.8471, Feature #9112 detects **hydrophobic/polar residue clusters within highly flexib
+5190,prediction-disorder-alphafold,0.4760828614234924,0.5817824006080627,0.4028857052326202,0.12646484375,0.3862941563129425,22,7.412738,5.092637,": The ""Acidic-Hydrophobic Alternation"" (AHA) Motif This feature detects **short,"
+9403,prediction-disorder-alphafold,0.475969910621643,0.5393558144569397,0.4259156584739685,0.30908203125,0.3533078730106354,32,11.249288,6.974638,": The ""Acidic-Aspartate-Linker"" (AAL) Motif This feature is highly sensitive to "
+14532,prediction-disorder-alphafold,0.4758701026439667,0.7448734641075134,0.3496115505695343,0.1307373046875,0.3624675273895263,17,11.401371,5.7872133," Feature #14532 detects **proline-rich, disordered segments characterized by a """
+10229,prediction-disorder-alphafold,0.4749733805656433,0.5010917782783508,0.4514428675174713,0.13671875,0.3633240461349487,13,7.0647583,5.393706,: Amphipathic Helical Initiation/Hydrophobic Patch Feature #10229 appears to det
+6429,prediction-disorder-alphafold,0.4747292995452881,0.53839510679245,0.4245283305644989,0.1412353515625,0.3639670610427856,9,8.651561,5.037071,": Detection of ""Polar-Charged Disordered Loops"" Feature #6429 detects **low-comp"
+6898,prediction-disorder-alphafold,0.4740324318408966,0.6287795901298523,0.3804106712341308,0.135009765625,0.402275413274765,23,7.870695,4.2844367," Feature #6898 is highly sensitive to **hydrophobic-rich, alpha-helical, or stru"
+1089,prediction-disorder-alphafold,0.4736011028289795,0.5324429273605347,0.4264706075191498,0.1357421875,0.3712885975837707,11,8.869316,7.186484," Feature #1089 detects **acidic, charge-dense, or ""highly polar"" flexible loops "
+14739,prediction-disorder-alphafold,0.473477154970169,0.4489554166793823,0.5008324384689331,0.1456298828125,0.3590272963047027,-1,10.235012,5.3954086,: Tryptophan-Arginine (Trp-Arg) Cation-π / Aromatic-rich motifs The feature dete
+12268,prediction-disorder-alphafold,0.472983181476593,0.5771555304527283,0.4006659388542175,0.1365966796875,0.388164073228836,21,8.995225,7.59414,": Histidine-Rich Low-Complexity Zones This feature detects **histidine-rich, low"
+2116,prediction-disorder-alphafold,0.4729551076889038,0.5278342962265015,0.4284128844738006,0.141845703125,0.3570139110088348,0,8.454242,6.0079765," Feature #2116 detects **highly charged, low-complexity hydrophilic clusters con"
+10241,prediction-disorder-alphafold,0.4728074669837951,0.6032805442810059,0.388734757900238,0.135498046875,0.3816183507442474,24,8.81709,7.990118,: Glycine-Rich/Charged Disordered Repeats The feature detects a specific subset 
+12066,prediction-disorder-alphafold,0.4723668694496155,0.5007818341255188,0.4470033347606659,0.138916015625,0.3598698079586029,21,8.963607,7.38858,": Hydrophobic-Rich Structural Anchor The feature detects a **hydrophobic, sequen"
+1954,prediction-disorder-alphafold,0.4718918204307556,0.4783625602722168,0.4655938148498535,0.145751953125,0.3532223105430603,-1,7.953864,7.2263513,": Hydrophobic-Rich Core in Ordered Scaffolds This feature detects **short, hydro"
+2530,prediction-disorder-alphafold,0.4716311693191528,0.4980971813201904,0.4478357434272766,0.136474609375,0.3550522029399872,29,9.977781,6.655559,": The ""Acidic-Hydrophobic Alternation"" (AHA) Motif Feature #2530 detects a speci"
+776,prediction-disorder-alphafold,0.4710461497306824,0.5085697174072266,0.4386792480945587,0.286376953125,0.350026398897171,29,10.694328,5.9133396,: The Arginine-Proline (RP) Context Feature #776 detects a specific **Arginine-P
+1389,prediction-disorder-alphafold,0.4709698557853699,0.5233281850814819,0.4281354248523712,0.13134765625,0.3638219535350799,8,6.7869706,6.1649437,": Hydrophobic-Enriched Structured Anchors This feature detects **short, hydropho"
+11334,prediction-disorder-alphafold,0.4703488647937774,0.5693728923797607,0.4006659388542175,0.1317138671875,0.3745710849761963,11,7.647814,6.4542594, The feature detects **hydrophobic/aromatic structural cores or interface-proxim
+7283,prediction-disorder-alphafold,0.4702247083187103,0.4354041516780853,0.5110988020896912,0.214111328125,0.3523513972759247,29,9.956711,6.1896534,": Hydrophobic-Enriched ""Isolator"" Motif Feature #7283 is not detecting global di"
+252,prediction-disorder-alphafold,0.4688230752944946,0.5452108383178711,0.4112097918987274,0.139892578125,0.3713721930980682,26,6.9388256,6.8898845,": Hydrophobic-Aromatic C-terminal Anchoring This feature detects **short, hydrop"
+7295,prediction-disorder-alphafold,0.4677213430404663,0.5456547737121582,0.4092674851417541,0.1475830078125,0.3643185794353485,5,9.112386,6.709113,": Polar-Acidic Disordered Complexity The feature detects **highly polar, hydroph"
+14956,prediction-disorder-alphafold,0.4673021733760834,0.5551834106445312,0.4034406244754791,0.128662109375,0.3751740753650665,-1,8.320014,5.228554," Feature #14956 detects **hydrophilic, polar, and charged-rich flexible linkers "
+5220,prediction-disorder-alphafold,0.467184454202652,0.5422455668449402,0.4103773832321167,0.142333984375,0.357415109872818,4,11.118767,5.025029,: Basic-Rich Low-Complexity Clusters The feature detects **high-density clusters
+11467,prediction-disorder-alphafold,0.4668281972408294,0.5442105531692505,0.4087125658988952,0.1392822265625,0.3767333030700683,28,9.92573,3.92419, Feature #11467 detects **hydrophobic/aromatic-rich sequence clusters with an in
+1711,prediction-disorder-alphafold,0.4665066599845886,0.6573499441146851,0.3615427315235138,0.1302490234375,0.393505334854126,18,8.291283,5.5853567,": Serine/Tyrosine-rich Acidic/Polar ""IDR-Anchor"" The feature detects a specific "
+5203,prediction-disorder-alphafold,0.4663670659065246,0.5144985318183899,0.4264706075191498,0.1396484375,0.3624255061149597,15,9.209166,5.3422265,": Detection Criteria Feature #5203 detects **highly acidic, low-complexity, intr"
+1411,prediction-disorder-alphafold,0.4661121070384979,0.4801966547966003,0.4528301954269409,0.1307373046875,0.3610677421092987,0,9.561928,7.148086,": Charged/Polar Repeats and Serine-rich ""P-D"" Context The feature is highly resp"
+5705,prediction-disorder-alphafold,0.4658039212226867,0.501207172870636,0.4350721538066864,0.1546630859375,0.3505861759185791,4,11.348454,4.5418167,": Basic-Hydrophobic ""Amphipathic"" Disorder Motif Feature #5705 detects a **highl"
+7974,prediction-disorder-alphafold,0.4653577804565429,0.543166995048523,0.4070477485656738,0.1455078125,0.3710154294967651,16,8.255709,6.08112,": The ""Acidic-Hydrophobic Alternating Repeats"" Motif Feature #7974 detects **hyd"
+7086,prediction-disorder-alphafold,0.4641226828098297,0.5432679653167725,0.4051054418087005,0.1424560546875,0.3632405698299408,3,9.043044,5.4151354,": Detection of ""Acidic-Proline-Rich Flexible Loops"" Feature #7086 is highly sele"
+5568,prediction-disorder-alphafold,0.4631382822990417,0.5366753339767456,0.4073252081871032,0.1312255859375,0.3655844926834106,20,8.782282,5.85892,": Sequence and Compositional Profile Feature #5568 detects **low-complexity, pol"
+9957,prediction-disorder-alphafold,0.4631193876266479,0.6116220951080322,0.3726415336132049,0.1414794921875,0.3820000290870666,20,8.355903,5.3102565," Feature #9957 appears to detect **compositionally biased, proline-rich, or flex"
+6764,prediction-disorder-alphafold,0.4624973237514496,0.5463789105415344,0.400943398475647,0.135986328125,0.3708021938800812,4,9.984229,4.210603,": Basic-Rich Charged Flanking The feature detects **highly charged, basic-rich r"
+5697,prediction-disorder-alphafold,0.4619919955730438,0.5465160012245178,0.4001109898090362,0.13671875,0.3661456108093261,27,10.537146,5.717669,": Acidic-Hydrophobic/Aromatic ""Patch"" (Poly-Anionic/Acidic Cluster) The feature "
+11640,prediction-disorder-alphafold,0.4619778096675873,0.5312070250511169,0.4087125658988952,0.1343994140625,0.3733066916465759,27,8.57696,7.6862445,: Hydrophobic-Aromatic Core within a Charged/Polar Context The feature is not de
+4490,prediction-disorder-alphafold,0.4612162113189697,0.575391411781311,0.3848501741886139,0.14306640625,0.3695376813411712,0,9.324842,7.917495,": Acidic-Hydrophobic ""Tether"" Feature #4490 detects a specific motif characteriz"
+1927,prediction-disorder-alphafold,0.4606191217899322,0.557667076587677,0.3923418521881103,0.138671875,0.3620060980319977,6,7.806791,5.7661386," Feature #1927 detects **highly hydrophobic, structured, or ""buried"" structural "
+6712,prediction-disorder-alphafold,0.4599373042583465,0.4505208432674408,0.4697558283805847,0.240966796875,0.3489001095294952,29,10.427743,6.3403254, The feature is highly sensitive to **leucine-rich hydrophobic motifs embedded w
+4903,prediction-disorder-alphafold,0.4597278237342834,0.5485309958457947,0.3956714868545532,0.1390380859375,0.3654834330081939,25,9.850264,5.9481997,": Acidic-Disordered ""Hotspot"" Motif This feature detects **negatively charged, l"
+15099,prediction-disorder-alphafold,0.4595407843589782,0.5308763980865479,0.4051054418087005,0.1358642578125,0.3818691372871399,7,8.920689,5.423599,": The ""His-Gly-Lys/Glu"" (HGK/E) Enrichment The feature is highly sensitive to a "
+10234,prediction-disorder-alphafold,0.4591774046421051,0.4988353848457336,0.4253607392311096,0.1380615234375,0.3564111888408661,8,6.7464647,6.2815385," Feature #10234 detects **acidic, bulky hydrophobic clusters** (specifically the"
+9879,prediction-disorder-alphafold,0.4590939581394195,0.589404284954071,0.3759711682796478,0.14208984375,0.3817850649356842,6,8.654995,4.842674," Feature #9879 detects **low-complexity, acidic-to-polar disordered regions enri"
+11540,prediction-disorder-alphafold,0.4588118493556976,0.5877968668937683,0.3762486279010772,0.1292724609375,0.3813210129737854,22,8.2534485,4.520694,: Positively Charged/Proline-Rich Low-Complexity Clusters The feature detects se
+1995,prediction-disorder-alphafold,0.4586433470249176,0.5592095255851746,0.388734757900238,0.1290283203125,0.367045521736145,1,7.8092065,5.9073415," Feature #1995 detects **amphipathic, highly charged, helical-prone segments** t"
+9552,prediction-disorder-alphafold,0.4584700465202331,0.4998487830162048,0.4234184324741363,0.133056640625,0.3585124909877777,5,8.8752165,6.3482738," Feature #9552 detects **highly hydrophobic, non-polar, and often repetitive seq"
+1034,prediction-disorder-alphafold,0.4580256938934326,0.5306522250175476,0.4028857052326202,0.1280517578125,0.3671221137046814,6,8.90638,4.6199417,": Positively Charged, Surface-Exposed Disordered Loops The feature detects regio"
+13636,prediction-disorder-alphafold,0.4579190909862518,0.5498172044754028,0.3923418521881103,0.1357421875,0.3735913932323456,29,10.013296,5.5938735," Feature #13636 detects **highly acidic, polar, and low-complexity flexible loop"
+9645,prediction-disorder-alphafold,0.4577008187770843,0.5376582741737366,0.3984461724758148,0.12274169921875,0.3605369925498962,5,8.928883,7.0570216,": Serine/Threonine-rich, low-complexity, polar/charged loops The feature detects"
+3987,prediction-disorder-alphafold,0.457620620727539,0.5389589667320251,0.3976137638092041,0.128173828125,0.3726100623607635,29,9.609464,6.523683,": Flexible, Hydrophobic-Polar Interspersed Linkers Feature #3987 detects **low-c"
+12916,prediction-disorder-alphafold,0.4575628638267517,0.5424067378044128,0.3956714868545532,0.1334228515625,0.3646376729011535,16,9.650142,6.8702893," Feature #12916 detects **highly structured, positively charged/amphipathic surf"
+1327,prediction-disorder-alphafold,0.4574983716011047,0.5226817727088928,0.406770259141922,0.142333984375,0.3561028242111206,17,11.500369,6.169035," Feature #1327 detects **arginine-rich, low-complexity polybasic motifs**, chara"
+803,prediction-disorder-alphafold,0.4574809968471527,0.5416566133499146,0.3959489464759826,0.134765625,0.3702392876148224,9,7.604808,5.258899,": Sequence and Physicochemical Pattern Feature #803 detects **charge-rich, low-c"
+4554,prediction-disorder-alphafold,0.4574154615402221,0.5478262901306152,0.3926193118095398,0.1429443359375,0.3724130392074585,20,8.197783,5.8445005,: Hydrophobic-Rich Disorder (Transmembrane-Like Composition) Feature #4554 detec
+5323,prediction-disorder-alphafold,0.4567780792713165,0.5715083479881287,0.3804106712341308,0.129638671875,0.3799017965793609,9,7.013465,6.362556,": Composition and Sequence Pattern Feature #5323 detects **highly repetitive, lo"
+8313,prediction-disorder-alphafold,0.456725150346756,0.5933208465576172,0.3712541759014129,0.130126953125,0.3798522651195526,2,7.3887725,5.949918,": Sequence Composition and Pattern Feature #8313 detects **Glycine-rich, polar, "
+13597,prediction-disorder-alphafold,0.4566778838634491,0.5165116786956787,0.4092674851417541,0.136474609375,0.3639482259750366,26,6.8264203,5.9503336," Feature #13597 detects **positively charged, solvent-exposed, histidine/lysine-"
+7070,prediction-disorder-alphafold,0.4564980566501617,0.5718857049942017,0.3798557221889496,0.11767578125,0.3738645613193512,1,8.351688,6.329741," Feature #7070 detects **acidic-rich, flexible/disordered regions characterized "
+5535,prediction-disorder-alphafold,0.4564859867095947,0.511676549911499,0.4120422005653381,0.13671875,0.3606098890304565,22,7.974467,5.442913,": The ""Arginine-Rich Hydrophobic Anchor"" Feature #5535 detects a specific motif "
+11811,prediction-disorder-alphafold,0.455983966588974,0.5475072264671326,0.3906770348548889,0.1370849609375,0.3722683191299438,-1,8.625318,7.477487,": Acidic-Amphipathic Helical Transition Feature #11811 detects **highly acidic, "
+5914,prediction-disorder-alphafold,0.4559491276741028,0.5223090052604675,0.4045505225658417,0.132568359375,0.3619630634784698,11,7.7734957,6.2107863, Feature #5914 detects **hydrophobic/bulky-rich structural motifs embedded withi
+12993,prediction-disorder-alphafold,0.4558979570865631,0.4964421689510345,0.4214761555194855,0.14013671875,0.3620685338973999,-1,8.594362,5.80992,: Sequence and Compositional Profile Feature #12993 appears to detect **composit
+4821,prediction-disorder-alphafold,0.4554356336593628,0.5983008742332458,0.3676470816135406,0.125732421875,0.3815522491931915,23,7.2928047,4.7003818,": Proline-rich, charge-dense, disorder-promoting ""complexity filter"" Feature #48"
+10952,prediction-disorder-alphafold,0.455041766166687,0.561855673789978,0.3823529481887817,0.1370849609375,0.3627505004405975,9,7.9514747,4.2429037,: Charged-Disordered/Low-Complexity Complexity (CD-LCC) The feature detects **hi
+10792,prediction-disorder-alphafold,0.4550308585166931,0.494390457868576,0.4214761555194855,0.1357421875,0.3610373735427856,11,7.136752,7.3062696,": Positively Charged/Aromatic ""K-R-X-hydrophobic"" Clusters The feature detects a"
+8404,prediction-disorder-alphafold,0.4544452428817749,0.5941694378852844,0.3679245412349701,0.14306640625,0.3748739957809448,11,7.5455613,7.2760205,: Positively Charged Basic/Hydrophobic Clusters Feature #8404 is highly sensitiv
+17,prediction-disorder-alphafold,0.4539743065834045,0.5054078698158264,0.4120422005653381,0.139404296875,0.3681161999702453,9,7.21091,5.75844,": The Acidic/Polar-Aromatic ""Entropic Bristle"" Motif Feature #17 detects a speci"
+11149,prediction-disorder-alphafold,0.4536314010620117,0.5478390455245972,0.3870699405670166,0.138916015625,0.3690089881420135,0,9.721245,7.1681857," Feature #11149 detects **positively charged, low-complexity flexible loops (K/R"
+2843,prediction-disorder-alphafold,0.4534828662872314,0.5195364356040955,0.4023307561874389,0.1546630859375,0.3470723628997803,33,10.969882,6.8480115,": The ""Alanine-Centered Amphipathic/Basic Anchor"" This feature detects a highly "
+12061,prediction-disorder-alphafold,0.4528225660324096,0.5258349776268005,0.3976137638092041,0.1317138671875,0.3693640530109405,6,8.289017,5.7287436,: Charged/Polar Context in Hydrophobic Environments The feature detects **charge
+14382,prediction-disorder-alphafold,0.4527257978916168,0.5023234486579895,0.4120422005653381,0.14208984375,0.3615226447582245,11,6.9518666,7.202499,: Hydrophobic-Aliphatic Dense Core (Membrane/Transmembrane) Despite the latent f
+12391,prediction-disorder-alphafold,0.4525695145130157,0.5849882364273071,0.3690344095230102,0.1427001953125,0.3818502724170685,23,8.634284,5.2941027,": Acidic/Negative Charge Clusters The feature detects **highly acidic, negativel"
+13840,prediction-disorder-alphafold,0.452521800994873,0.4315939247608185,0.4755826890468597,0.262939453125,0.3435543477535248,29,10.144769,6.786992, The feature detects a **hydrophobic valine-centric motif embedded within a cont
+4157,prediction-disorder-alphafold,0.4524216055870056,0.5880085825920105,0.3676470816135406,0.141357421875,0.374991625547409,9,7.2631035,5.5344977,": The Positively Charged ""Arg-Lys-Ser"" (RKS) Cluster The feature is highly sensi"
+1808,prediction-disorder-alphafold,0.4522622227668762,0.5109608173370361,0.4056603908538818,0.1448974609375,0.3569957613945007,4,10.081607,5.6096277,": Basic/Arginine-Rich Linker Signal Feature #1808 detects **Arg-rich, positively"
+7917,prediction-disorder-alphafold,0.4514988362789154,0.5337142944335938,0.3912319839000702,0.137939453125,0.3632676899433136,-1,9.306409,5.4094663," Feature #7917 detects **highly basic, positively charged ""arginine-rich"" motifs"
+10594,prediction-disorder-alphafold,0.451484203338623,0.5427078604698181,0.3865149915218353,0.1429443359375,0.3795553147792816,18,8.287493,5.681042,": Sequence and Physicochemical Pattern Feature #10594 detects **Proline-rich, Se"
+7889,prediction-disorder-alphafold,0.4513307213783264,0.4335873126983642,0.4705882370471954,0.386962890625,0.3410454988479614,29,10.784593,6.243243,: The Asparagine-Centered Cationic/Hydrophobic Motif Feature #7889 specifically 
+5461,prediction-disorder-alphafold,0.4510913789272308,0.4855512082576751,0.421198695898056,0.1353759765625,0.353327989578247,15,9.229303,6.2988124,": Serine/Glycine-rich, polar, low-complexity repeats Feature #5461 detects **hyd"
+4973,prediction-disorder-alphafold,0.4510430097579956,0.5498183965682983,0.3823529481887817,0.1463623046875,0.3689590394496918,22,7.9435678,4.3489003,": Hydrophobic-Aromatic-Polar/Charged Pattern The feature detects a specific, mod"
+6150,prediction-disorder-alphafold,0.451034277677536,0.5425020456314087,0.385960042476654,0.224365234375,0.3491641283035278,31,11.277747,6.8239417, The feature detects a **Polar-Charged Asparagine-Centered motif** (specifically
+3110,prediction-disorder-alphafold,0.450876384973526,0.4772025942802429,0.4273030161857605,0.30908203125,0.3459897637367248,29,9.587441,6.0519633,": The ""Proline-Rich Valine-Anchored"" Motif Feature #3110 identifies a **Valine-c"
+14419,prediction-disorder-alphafold,0.450874388217926,0.577994704246521,0.3695893585681915,0.14453125,0.3743800520896911,3,8.53092,6.1441455,: Serine/Proline-Rich Flexible Linker with Balanced Charge Feature #14419 detect
+866,prediction-disorder-alphafold,0.4508592188358307,0.4921974539756775,0.4159267544746399,0.1341552734375,0.3555341362953186,3,9.239784,6.555709," Feature #866 detects **highly charged, low-complexity regions with a specific b"
+3752,prediction-disorder-alphafold,0.4507941901683807,0.4924313127994537,0.4156492948532104,0.1395263671875,0.3537557721138,9,7.3592515,6.041413,": The Low-Complexity, Polar, and Charged Spacer This feature detects **hydrophil"
+7047,prediction-disorder-alphafold,0.4507068991661072,0.4704254567623138,0.4325749278068542,0.1416015625,0.3508794605731964,12,8.452798,6.551348,: Serine/Threonine-rich Polar-Charged Interface The feature detects a specific p
+2490,prediction-disorder-alphafold,0.4506156742572784,0.598686695098877,0.3612652719020843,0.150146484375,0.3815094828605652,20,7.0922894,5.145289,: Compositional and Pattern Analysis Feature #2490 detects **compositionally bia
+3912,prediction-disorder-alphafold,0.4505954384803772,0.5591054558753967,0.3773584961891174,0.14306640625,0.3688479959964752,-1,8.541087,4.200723,: Hydrophobic-Polar Interdigitation (HPI) in Disordered Contexts The feature det
+4072,prediction-disorder-alphafold,0.4504354894161224,0.5247445702552795,0.394561618566513,0.1356201171875,0.3585565090179443,-1,8.800847,6.354529,: Cysteine-Rich/Zinc-Binding/Hydrophobic Interfacial Motif The feature detects a
+4003,prediction-disorder-alphafold,0.4502513706684112,0.5746089816093445,0.3701443076133728,0.136474609375,0.3682466745376587,1,7.9430118,6.194276,: Positively Charged Low-Complexity (Basic) Clusters Feature #4003 detects **clu
+619,prediction-disorder-alphafold,0.4498663544654846,0.5222297310829163,0.3951165378093719,0.14111328125,0.3610980808734894,-1,7.7980204,5.955998," Feature #619 detects **hydrophobic-rich, aromatic-containing flexible segments,"
+3157,prediction-disorder-alphafold,0.4494616389274597,0.5082141160964966,0.4028857052326202,0.136962890625,0.3603099882602691,-1,9.328543,7.545072,": The Hydrophobic-Basic ""Stutter"" Motif Feature #3157 detects a motif characteri"
+14658,prediction-disorder-alphafold,0.4494131207466125,0.5335831046104431,0.3881798088550567,0.1451416015625,0.3646886944770813,20,8.51908,5.9906836,": Serine/Threonine-rich acidic ""polar tracts"" The feature detects regions enrich"
+10620,prediction-disorder-alphafold,0.4489524662494659,0.5928506255149841,0.3612652719020843,0.1396484375,0.3757834434509277,20,7.679105,7.262476," Feature #10620 detects **low-complexity, disordered segments rich in Proline (P"
+4528,prediction-disorder-alphafold,0.4487789869308471,0.5559509992599487,0.3762486279010772,0.1397705078125,0.3895896673202514,22,7.778559,4.9141207," Feature #4528 detects **highly basic, poly-cationic clusters centered on a neut"
+9705,prediction-disorder-alphafold,0.4486045241355896,0.5801056623458862,0.3657047748565674,0.1307373046875,0.3777925968170166,22,8.222329,5.3718376,: Hydrophobic-Core/Structured-Boundary Enrichment Feature #9705 detects **highly
+14137,prediction-disorder-alphafold,0.4485546052455902,0.5201495885848999,0.3942841291427612,0.141845703125,0.3554965853691101,16,9.097757,7.0050545,: Basic-Rich Hydrophobic/Aromatic Clusters The feature detects a **positively ch
+2737,prediction-disorder-alphafold,0.4485425651073456,0.4761344194412231,0.4239733815193176,0.1417236328125,0.3566010594367981,3,8.673378,6.6343393,: Hydrophobic-Charged Amphipathic/Aliphatic Interdigitation The feature detects 
+11979,prediction-disorder-alphafold,0.44821298122406,0.4886116683483124,0.413984477519989,0.1331787109375,0.361623466014862,-1,7.810021,6.295306,": Sequence and Physicochemical Pattern Feature #11979 detects **low-complexity, "
+2603,prediction-disorder-alphafold,0.4475489556789398,0.4784902036190033,0.4203662872314453,0.251708984375,0.3457348644733429,29,9.913271,6.0891027,": The ""Hydrophobic-in-Disorder"" Valine Nucleus The feature detects a **hydrophob"
+2050,prediction-disorder-alphafold,0.4463878870010376,0.5528528094291687,0.3743063509464264,0.1348876953125,0.3688488304615021,-1,10.00115,4.626549,: Serine/Threonine-rich Polar Clusters and Low-Complexity Glycine/Alanine Loops 
+5377,prediction-disorder-alphafold,0.4462396800518036,0.5173041820526123,0.3923418521881103,0.1328125,0.3507735431194305,9,7.3223333,5.0145235,: Sequence and Physicochemical Pattern The feature is highly sensitive to **posi
+13846,prediction-disorder-alphafold,0.4460694789886474,0.5772134065628052,0.363485038280487,0.141357421875,0.3681662380695343,22,7.6819873,4.908681,: Hydrophobic-Aromatic-Rich Context The feature detects **hydrophobic/aromatic c
+3607,prediction-disorder-alphafold,0.4460314512252807,0.5308700799942017,0.3845727145671844,0.1304931640625,0.3704572916030884,4,10.714927,5.140586," The feature detects a **hydrophobic-rich, positively charged amphipathic motif*"
+741,prediction-disorder-alphafold,0.4459185600280761,0.5305503010749817,0.3845727145671844,0.1314697265625,0.3564172089099884,-1,7.910967,5.836043,: Hydrophobic-Charged Interleaving (H-C-X-H) The feature detects a **pattern of 
+12278,prediction-disorder-alphafold,0.4455356001853943,0.5796511173248291,0.3618202209472656,0.142578125,0.366467535495758,19,8.6740675,6.32633," Feature #12278 detects **highly acidic, low-complexity disordered loops charact"
+12394,prediction-disorder-alphafold,0.4452457726001739,0.4897478222846985,0.408157616853714,0.142578125,0.349781721830368,11,8.161169,6.159484,: Cysteine-Rich/Zinc-Coordinating Motif The feature strongly correlates with the
+11912,prediction-disorder-alphafold,0.4449225068092346,0.5507786870002747,0.3731964528560638,0.1370849609375,0.3626817464828491,1,8.304124,6.6867576,": The ""Hydrophobic-Polar-Charged"" Transition Feature #11912 appears to detect **"
+1071,prediction-disorder-alphafold,0.4447071850299835,0.4635892808437347,0.4273030161857605,0.13623046875,0.3461642563343048,21,8.658107,7.212006," Feature #1071 detects **compositionally complex, basic-rich, and positively cha"
+9139,prediction-disorder-alphafold,0.4445683658123016,0.492139995098114,0.4053829312324524,0.133544921875,0.3540628552436828,-1,10.127357,4.5815268," Feature #9139 detects **hydrophobic-rich, aromatic-leaning clusters found withi"
+3557,prediction-disorder-alphafold,0.4445312321186065,0.5341026186943054,0.3806881308555603,0.1358642578125,0.3663277328014374,13,9.427981,4.492229,": The ""Ser/Thr-Rich, Acidic-Flanked Disordered Loop"" The feature detects a speci"
+7575,prediction-disorder-alphafold,0.4443205595016479,0.5607563257217407,0.3679245412349701,0.1326904296875,0.3707675337791443,11,7.711606,6.745381," Feature #7575 detects a **highly constrained, cysteine-rich hydrophobic/aromati"
+10917,prediction-disorder-alphafold,0.4439965188503265,0.5195544362068176,0.3876248598098755,0.1373291015625,0.3612236678600311,-1,9.824805,5.622521,: Hydrophobic-Aromatic Caging The feature detects **hydrophobic cores or structu
+13261,prediction-disorder-alphafold,0.4435993731021881,0.5126284956932068,0.3909544944763183,0.1370849609375,0.3530079126358032,11,7.738087,7.5298967,": Basic-Residue-Rich Polybasic Cluster The feature identifies **highly basic, ly"
+13566,prediction-disorder-alphafold,0.4435023069381714,0.4779223799705505,0.4137070178985595,0.1456298828125,0.3452538847923279,4,11.272147,4.4054475,: Hydrophobic-Aromatic-Hydrophobic (HAH) Cluster This feature does **not** detec
+1566,prediction-disorder-alphafold,0.4433071613311767,0.6948880553245544,0.3254716992378235,0.15478515625,0.4460214078426361,28,9.765455,4.1538563,: Acidic-Disordered/Low-Complexity Charge Pattern Feature #1566 detects a **high
+1774,prediction-disorder-alphafold,0.4430431127548218,0.4552597105503082,0.4314650595188141,0.1268310546875,0.3462598323822021,-1,7.6504126,7.1845784," Feature #1774 detects **hydrophobic, solvent-excluded sequence segments charact"
+6698,prediction-disorder-alphafold,0.4428656697273254,0.6745945811271667,0.3296337425708771,0.1561279296875,0.353136658668518,17,11.514946,5.95831,: The Threonine-Rich Proline-Glycine (TR-PG) Motif The feature detects a specifi
+1605,prediction-disorder-alphafold,0.442781537771225,0.5280106067657471,0.3812430799007416,0.135009765625,0.3664882183074951,-1,9.324646,6.3426504," Feature #1605 detects **hydrophobic-rich, non-polar transition zones often foun"
+13167,prediction-disorder-alphafold,0.4427550137042999,0.5099068284034729,0.3912319839000702,0.139892578125,0.3599189519882202,-1,9.260687,6.228875, Feature #13167 acts as a **hydrophobic-aromatic-polar cluster detector** that f
+13042,prediction-disorder-alphafold,0.4420578777790069,0.5504921078681946,0.3693118989467621,0.1378173828125,0.3695043921470642,-1,9.1955185,5.634564," Feature #13042 detects **positively charged, lysine-rich, flexible sequence clu"
+10463,prediction-disorder-alphafold,0.4420220851898193,0.4531086981296539,0.4314650595188141,0.1500244140625,0.3456802666187286,4,11.113284,4.839909,": The ""Aromatic-Rich Transition Zone"" The feature strongly detects **aromatic-he"
+6831,prediction-disorder-alphafold,0.441893994808197,0.5157960653305054,0.3865149915218353,0.1365966796875,0.3645164668560028,24,8.646499,4.660515,": Serine/Threonine-rich, Charged, Low-Complexity Polar ""Loop"" Motif The feature "
+8245,prediction-disorder-alphafold,0.4418225586414337,0.521648108959198,0.3831853568553924,0.136474609375,0.4115764796733856,29,10.22715,5.768521,: Sequence composition and properties Feature #8245 appears to be a detector for
+11536,prediction-disorder-alphafold,0.441560298204422,0.5331940054893494,0.3768035769462585,0.1329345703125,0.3690825402736664,5,8.7387705,6.797539,: Cationic-Hydrophobic/Aromatic Clusters Feature #11536 detects **highly charged
+7456,prediction-disorder-alphafold,0.4409315884113312,0.5000977516174316,0.3942841291427612,0.1417236328125,0.3600628674030304,22,7.88224,7.127522,": Hydrophobic-Charged/Polar Alternation The feature detects **amphipathic-like, "
+14591,prediction-disorder-alphafold,0.4407602250576019,0.4931294023990631,0.3984461724758148,0.1309814453125,0.3547598421573639,26,8.244601,7.540818,": Hydrophobic-Aromatic-Hydrophobic (HAH) ""Grease-Stain"" Motif The feature detect"
+6015,prediction-disorder-alphafold,0.440524160861969,0.4925387501716614,0.3984461724758148,0.134033203125,0.358401894569397,11,7.506978,7.3528366," Feature #6015 detects **hydrophobic/aliphatic-rich motifs embedded within, or a"
+379,prediction-disorder-alphafold,0.4405208528041839,0.5247752666473389,0.3795782625675201,0.1375732421875,0.3614117503166199,-1,8.897056,6.3999557,: Charged-Hydrophobic Alternation (Amphipathic Helical Propensity) Feature #379 
+2440,prediction-disorder-alphafold,0.4405150711536407,0.5351796746253967,0.3743063509464264,0.1337890625,0.373785138130188,-1,9.162708,4.265155," Feature #2440 detects **hydrophobic, membrane-proximal, or transmembrane-spanni"
+3337,prediction-disorder-alphafold,0.4404090046882629,0.5478452444076538,0.3682020008563995,0.141845703125,0.3579524755477905,5,8.528057,6.7020802,
+9096,prediction-disorder-alphafold,0.4400430619716644,0.5548650622367859,0.3645949065685272,0.1334228515625,0.3722603917121887,22,7.8626547,7.078062,
+12231,prediction-disorder-alphafold,0.4399055242538452,0.4939765930175781,0.3965038955211639,0.1502685546875,0.3550849258899688,1,7.515506,6.5782166,
+3573,prediction-disorder-alphafold,0.4398875534534454,0.5322084426879883,0.3748612701892853,0.12841796875,0.3678666353225708,20,8.575113,5.4006987,
+9172,prediction-disorder-alphafold,0.4394245743751526,0.751498818397522,0.3104883432388305,0.150146484375,0.3558219075202942,17,11.555052,5.872483,
+10500,prediction-disorder-alphafold,0.4394086301326751,0.5509491562843323,0.3654273152351379,0.1417236328125,0.3666307330131531,5,8.501068,6.4476237,
+3273,prediction-disorder-alphafold,0.4394040107727051,0.3684894740581512,0.5441176891326904,0.221435546875,0.3358098268508911,29,10.205793,6.4923453,
+5431,prediction-disorder-alphafold,0.439001590013504,0.6133210062980652,0.3418424129486084,0.3486328125,0.3387779295444488,28,9.830566,3.7510374,
+5844,prediction-disorder-alphafold,0.4388969838619232,0.5692921876907349,0.3571032285690307,0.1610107421875,0.4836581349372864,29,9.984718,5.505533,
+11837,prediction-disorder-alphafold,0.4388600885868072,0.4741827547550201,0.4084350764751434,0.14208984375,0.3541973829269409,1,7.7093654,6.3288593,
+12907,prediction-disorder-alphafold,0.4387902021408081,0.5440734624862671,0.3676470816135406,0.131591796875,0.3700027167797088,13,9.039666,4.6585546,
+3997,prediction-disorder-alphafold,0.4383367002010345,0.5186184644699097,0.3795782625675201,0.147216796875,0.3524332642555237,-1,8.145608,6.524911,
+10762,prediction-disorder-alphafold,0.4382709264755249,0.5280506610870361,0.3745838105678558,0.1314697265625,0.3648131787776947,22,9.648569,4.9849453,
+3447,prediction-disorder-alphafold,0.4380529224872589,0.7192545533180237,0.314927875995636,0.14697265625,0.3610328137874603,17,11.479228,5.918667,
+15265,prediction-disorder-alphafold,0.4374480545520782,0.5842301845550537,0.3496115505695343,0.1435546875,0.367640733718872,-1,9.498577,6.2227273,
+12659,prediction-disorder-alphafold,0.4373596608638763,0.5396957993507385,0.3676470816135406,0.119384765625,0.3650061190128326,-1,6.4657054,6.3038163,
+510,prediction-disorder-alphafold,0.4368026554584503,0.5153665542602539,0.3790233135223388,0.1461181640625,0.3589418828487396,5,8.5048275,6.4824076,
+3907,prediction-disorder-alphafold,0.4367309808731079,0.5697919130325317,0.3540510535240173,0.1304931640625,0.3791241347789764,29,9.73511,6.078596,
+14265,prediction-disorder-alphafold,0.4366354644298553,0.6631228923797607,0.3254716992378235,0.262451171875,0.3851191997528076,30,12.224243,5.701518,
+6236,prediction-disorder-alphafold,0.4365634322166443,0.4915842711925506,0.3926193118095398,0.1412353515625,0.3572029173374176,26,6.6450095,5.697116,
+6782,prediction-disorder-alphafold,0.4360441267490387,0.5184370875358582,0.3762486279010772,0.13720703125,0.3634643852710724,13,6.771516,5.2649236,
+1944,prediction-disorder-alphafold,0.4358156621456146,0.5215157866477966,0.3743063509464264,0.1318359375,0.3611775934696197,11,7.051931,5.2859406,
+1219,prediction-disorder-alphafold,0.4357049167156219,0.5481440424919128,0.3615427315235138,0.12249755859375,0.3658853769302368,1,9.132946,7.317396,
+6330,prediction-disorder-alphafold,0.4354760348796844,0.49454465508461,0.3890122175216675,0.1329345703125,0.3587828278541565,29,9.914957,6.2004967,
+3730,prediction-disorder-alphafold,0.4346880912780761,0.4545589983463287,0.4164817035198211,0.257568359375,0.3475218117237091,29,10.0028105,5.5283213,
+4539,prediction-disorder-alphafold,0.4345622360706329,0.5516148805618286,0.3584905862808227,0.1497802734375,0.3716641664505005,23,7.6355543,5.234417,
+4584,prediction-disorder-alphafold,0.4342241585254669,0.4480809271335602,0.421198695898056,0.154052734375,0.3443369567394256,4,10.799632,4.398034,
+5369,prediction-disorder-alphafold,0.4339842200279236,0.5478098392486572,0.3593229949474334,0.1365966796875,0.3646327555179596,5,8.701919,6.7405596,
+10048,prediction-disorder-alphafold,0.4336819052696228,0.5929965972900391,0.3418424129486084,0.1473388671875,0.3558513522148132,4,10.357695,4.7098494,
+7775,prediction-disorder-alphafold,0.4332220554351806,0.4778377115726471,0.3962264358997345,0.1458740234375,0.3451306521892547,4,10.291192,4.1542296,
+1722,prediction-disorder-alphafold,0.432428628206253,0.5519940257072449,0.3554384112358093,0.133544921875,0.3685380518436432,26,6.998076,5.952239,
+4854,prediction-disorder-alphafold,0.4319675862789154,0.5607846975326538,0.3512763679027557,0.1419677734375,0.3742944300174713,10,9.306363,4.7265053,
+8090,prediction-disorder-alphafold,0.4317154884338379,0.5412666201591492,0.3590455055236816,0.1322021484375,0.3665225207805633,5,9.326601,5.202891,
+3473,prediction-disorder-alphafold,0.431697815656662,0.460948646068573,0.4059378504753113,0.1461181640625,0.3500690758228302,-1,7.5542455,7.1947575,
+323,prediction-disorder-alphafold,0.4315148591995239,0.5599660277366638,0.3509989082813263,0.1351318359375,0.3656347393989563,11,8.106496,6.351191,
+833,prediction-disorder-alphafold,0.4311346709728241,0.4603800773620605,0.4053829312324524,0.14306640625,0.3450906276702881,0,9.434001,7.96716,
+654,prediction-disorder-alphafold,0.4300595819950104,0.5068538188934326,0.3734739422798157,0.142822265625,0.3572985529899597,16,9.360407,6.8798876,
+4484,prediction-disorder-alphafold,0.4300307631492615,0.5157252550125122,0.3687569499015808,0.132568359375,0.3538187146186828,9,7.0260334,5.905479,
+13666,prediction-disorder-alphafold,0.4299931228160858,0.5322179794311523,0.3607103228569031,0.131103515625,0.3596369624137878,27,7.9463277,6.8275285,
+3708,prediction-disorder-alphafold,0.429984837770462,0.5834027528762817,0.3404550552368164,0.13427734375,0.3767588436603546,-1,9.615381,5.7282114,
+6968,prediction-disorder-alphafold,0.4297023117542267,0.5881360769271851,0.3385127782821655,0.1397705078125,0.3819787800312042,3,8.52566,7.175635,
+3072,prediction-disorder-alphafold,0.4290914535522461,0.4992027878761291,0.3762486279010772,0.1424560546875,0.3482267260551452,-1,7.4253235,5.5400124,
+9781,prediction-disorder-alphafold,0.4289317727088928,0.5604903101921082,0.3473917841911316,0.1507568359375,0.3645479381084442,-1,8.160933,6.929528,
+12795,prediction-disorder-alphafold,0.4285094738006592,0.5343663096427917,0.357658177614212,0.1358642578125,0.3619959056377411,-1,8.8716135,6.295986,
+14962,prediction-disorder-alphafold,0.4280152022838592,0.5181451439857483,0.3645949065685272,0.1361083984375,0.3602698743343353,22,8.300152,6.125264,
+14444,prediction-disorder-alphafold,0.4276904761791229,0.4883906841278076,0.3804106712341308,0.1307373046875,0.3540185391902923,8,7.1637397,6.3548403,
+14038,prediction-disorder-alphafold,0.4276234805583954,0.4648062884807586,0.3959489464759826,0.1209716796875,0.345970869064331,5,8.876744,7.2241254,
+22,prediction-disorder-alphafold,0.4275314807891845,0.5325643420219421,0.3571032285690307,0.14404296875,0.3458451330661773,4,11.080872,4.642773,
+503,prediction-disorder-alphafold,0.4274516105651855,0.4591681659221649,0.3998335301876068,0.13134765625,0.3553177118301391,16,9.877389,6.5639215,
+624,prediction-disorder-alphafold,0.4270718097686767,0.4515569508075714,0.4051054418087005,0.134765625,0.3443880081176758,-1,8.855185,5.9687166,
+6019,prediction-disorder-alphafold,0.4269780218601227,0.4838401973247528,0.3820754885673523,0.1368408203125,0.3532679080963135,-1,7.220259,5.954524,
+1236,prediction-disorder-alphafold,0.426790714263916,0.5302714109420776,0.3571032285690307,0.1307373046875,0.3571703732013702,11,7.4579506,7.311979,
+7436,prediction-disorder-alphafold,0.4264623820781708,0.5912228226661682,0.3335183262825012,0.145263671875,0.3725351393222809,5,8.625055,6.6313715,
+6762,prediction-disorder-alphafold,0.4259466826915741,0.5228999257087708,0.3593229949474334,0.1336669921875,0.3621780276298523,9,9.327652,3.8205137,
+1768,prediction-disorder-alphafold,0.4257204830646515,0.5574729442596436,0.3443396389484405,0.132568359375,0.3702893853187561,29,9.95632,5.0415215,
+1602,prediction-disorder-alphafold,0.4255696833133697,0.4641694724559784,0.3928968012332916,0.136962890625,0.3475909829139709,-1,7.6821485,5.1405478,
+9666,prediction-disorder-alphafold,0.4255487024784088,0.4959652125835418,0.3726415336132049,0.1334228515625,0.3493843376636505,19,6.921736,7.110973,
+8455,prediction-disorder-alphafold,0.4249358773231506,0.4544765651226043,0.3990011215209961,0.1456298828125,0.352698266506195,12,8.163992,6.691188,
+8670,prediction-disorder-alphafold,0.4247484505176544,0.540359377861023,0.3498890101909637,0.14453125,0.3682908117771148,18,8.447871,5.4700236,
+4890,prediction-disorder-alphafold,0.4245473146438598,0.491802304983139,0.3734739422798157,0.14013671875,0.3532790243625641,22,7.953887,4.732015,
+13995,prediction-disorder-alphafold,0.4240827262401581,0.5349597334861755,0.3512763679027557,0.1341552734375,0.3548758625984192,22,9.526885,7.0327425,
+8515,prediction-disorder-alphafold,0.4237646162509918,0.6317275762557983,0.3188124299049377,0.1380615234375,0.3993791341781616,-1,9.993088,5.064648,
+1963,prediction-disorder-alphafold,0.4237028062343597,0.4999275803565979,0.3676470816135406,0.1422119140625,0.3537324368953705,29,9.594531,6.815395,
+4884,prediction-disorder-alphafold,0.4235817492008209,0.5210638642311096,0.3568257689476013,0.127685546875,0.3599488437175751,29,9.667652,6.5643144,
+7120,prediction-disorder-alphafold,0.4233360290527344,0.4592669606208801,0.3926193118095398,0.1390380859375,0.3490657210350036,29,9.53657,5.762724,
+12173,prediction-disorder-alphafold,0.423267513513565,0.5183553695678711,0.357658177614212,0.13525390625,0.3544374704360962,22,7.871756,6.8263354,
+4353,prediction-disorder-alphafold,0.4232644140720367,0.489325076341629,0.3729189932346344,0.1416015625,0.3533671796321869,22,7.896529,5.1628323,
+1955,prediction-disorder-alphafold,0.4226012825965881,0.7312537431716919,0.2971698343753814,0.1541748046875,0.3585070371627807,22,7.852013,7.208162,
+4676,prediction-disorder-alphafold,0.4224610328674316,0.4698728322982788,0.3837403059005737,0.12744140625,0.3531899750232696,7,7.642507,5.491422,
+5093,prediction-disorder-alphafold,0.422326922416687,0.6021983027458191,0.325194239616394,0.1436767578125,0.3836172819137573,28,9.733598,4.0924263,
+10470,prediction-disorder-alphafold,0.4221827089786529,0.4712754786014557,0.3823529481887817,0.137451171875,0.3487972915172577,1,9.088128,7.1521907,
+12123,prediction-disorder-alphafold,0.4219123125076294,0.5606010556221008,0.3382353186607361,0.13623046875,0.368001639842987,14,10.626724,7.760667,
+850,prediction-disorder-alphafold,0.4218873381614685,0.4837902188301086,0.3740288615226745,0.147705078125,0.3492306172847748,14,9.956398,7.2984457,
+12677,prediction-disorder-alphafold,0.421699970960617,0.4805461466312408,0.375693678855896,0.139892578125,0.3560045063495636,26,8.332336,8.017628,
+6981,prediction-disorder-alphafold,0.421501874923706,0.5637640357017517,0.3365705013275146,0.14599609375,0.3682201206684112,11,7.333163,7.6046476,
+461,prediction-disorder-alphafold,0.4214856922626495,0.4768564701080322,0.3776359856128692,0.143310546875,0.3482414782047272,15,9.139797,5.93322,
+3995,prediction-disorder-alphafold,0.4213088154792785,0.5371713042259216,0.3465593755245209,0.14697265625,0.3599784076213836,22,7.7291584,4.8185573,
+20,prediction-disorder-alphafold,0.4208582043647766,0.5357087850570679,0.3465593755245209,0.14306640625,0.3592452704906463,8,7.4064336,6.7960277,
+6798,prediction-disorder-alphafold,0.4206621348857879,0.5193390846252441,0.3534961342811584,0.1361083984375,0.3633337020874023,29,10.268066,5.9656863,
+3503,prediction-disorder-alphafold,0.4202376902103424,0.5584991574287415,0.3368479609489441,0.139892578125,0.3654169142246246,29,9.743917,5.2568655,
+1504,prediction-disorder-alphafold,0.4200024902820587,0.6814106106758118,0.3035516142845154,0.251953125,0.335915207862854,30,10.824383,5.1132116,
+14407,prediction-disorder-alphafold,0.4198930859565735,0.5658432841300964,0.3337957859039306,0.1363525390625,0.3651554584503174,29,9.800973,6.0328584,
+4280,prediction-disorder-alphafold,0.4194625914096832,0.5595878958702087,0.3354606032371521,0.1339111328125,0.3742328882217407,20,7.770188,6.5061865,
+11847,prediction-disorder-alphafold,0.4192254245281219,0.5587444305419922,0.3354606032371521,0.1385498046875,0.3672194182872772,-1,8.479669,4.8872647,
+302,prediction-disorder-alphafold,0.4189973473548889,0.5160656571388245,0.3526637256145477,0.1434326171875,0.3612968027591705,25,9.966191,7.1278152,
+12081,prediction-disorder-alphafold,0.418359637260437,0.5369537472724915,0.3426748216152191,0.1337890625,0.3597832024097442,5,9.275464,5.8318224,
+11892,prediction-disorder-alphafold,0.4183394610881805,0.4697357416152954,0.377081036567688,0.1356201171875,0.3485220074653625,0,9.374872,7.9816732,
+5380,prediction-disorder-alphafold,0.4181506931781769,0.5362659096717834,0.3426748216152191,0.1407470703125,0.359381765127182,-1,7.952163,5.4706836,
+9840,prediction-disorder-alphafold,0.4179401695728302,0.4683020114898681,0.3773584961891174,0.1304931640625,0.3526719212532043,9,7.0167203,5.7484784,
+11925,prediction-disorder-alphafold,0.4179042279720306,0.5854547023773193,0.3249167799949646,0.140625,0.3779008090496063,23,7.5123906,4.2485766,
+2211,prediction-disorder-alphafold,0.4177851974964142,0.5252240896224976,0.3468368649482727,0.138671875,0.3581774830818176,-1,7.6632543,6.1058893,
+7172,prediction-disorder-alphafold,0.4176064133644104,0.5202766060829163,0.3487791419029236,0.1422119140625,0.3590269684791565,5,9.075911,5.5414515,
+846,prediction-disorder-alphafold,0.4174177944660187,0.4973891079425812,0.3596004545688629,0.132080078125,0.3560984134674072,-1,8.189623,7.472091,
+8237,prediction-disorder-alphafold,0.4173729121685028,0.4711983799934387,0.3745838105678558,0.1446533203125,0.3479197323322296,21,9.004056,7.600482,
+3749,prediction-disorder-alphafold,0.4173644483089447,0.4677109718322754,0.3768035769462585,0.1297607421875,0.3443095088005066,26,6.911496,6.4068303,
+4190,prediction-disorder-alphafold,0.4171638488769531,0.4840169548988342,0.3665371835231781,0.133056640625,0.3496939241886139,29,8.01875,3.947956,
+10874,prediction-disorder-alphafold,0.416999340057373,0.4915247857570648,0.362097680568695,0.14111328125,0.3492428064346313,25,10.010531,7.175457,
+10589,prediction-disorder-alphafold,0.416852742433548,0.4542737901210785,0.3851276636123657,0.1455078125,0.3422586321830749,8,7.155453,6.1370344,
+15298,prediction-disorder-alphafold,0.4162577986717224,0.5483242273330688,0.3354606032371521,0.130859375,0.3632045388221741,16,8.990043,6.3491707,
+14045,prediction-disorder-alphafold,0.4155962765216827,0.5854314565658569,0.3221420645713806,0.1485595703125,0.3674757480621338,11,7.6281166,7.5074663,
+7178,prediction-disorder-alphafold,0.4154934287071228,0.4809755682945251,0.3657047748565674,0.1358642578125,0.3473635613918304,-1,9.340562,5.7768455,
+4222,prediction-disorder-alphafold,0.4154435396194458,0.4907848834991455,0.3601554036140442,0.1380615234375,0.35443776845932,-1,8.987546,5.788959,
+8065,prediction-disorder-alphafold,0.4153229892253876,0.5365238189697266,0.3387902379035949,0.139892578125,0.3615472018718719,-1,8.851937,5.9860287,
+12880,prediction-disorder-alphafold,0.4143054783344269,0.4475173354148865,0.3856825828552246,0.14453125,0.3438432514667511,19,8.410861,7.6621437,
+331,prediction-disorder-alphafold,0.4141514599323272,0.5132795572280884,0.3471143245697021,0.1343994140625,0.3585866689682007,26,7.0824695,6.5361195,
+15182,prediction-disorder-alphafold,0.4139750301837921,0.5334221720695496,0.3382353186607361,0.13720703125,0.3599192202091217,10,7.777599,5.5175962,
+1643,prediction-disorder-alphafold,0.413390576839447,0.5215242505073547,0.3423973619937897,0.138427734375,0.3521135151386261,18,8.163348,4.719786,
+5180,prediction-disorder-alphafold,0.4133151173591614,0.5961182117462158,0.3163152039051056,0.142578125,0.3877084255218506,24,8.600949,5.5413575,
+10652,prediction-disorder-alphafold,0.4132897555828094,0.5155214667320251,0.3448945879936218,0.12890625,0.3516594767570495,9,8.538002,5.6430798,
+3981,prediction-disorder-alphafold,0.4132159352302551,0.6346822381019592,0.306326299905777,0.1279296875,0.4049048125743866,-1,8.855064,4.489747,
+1961,prediction-disorder-alphafold,0.4129105508327484,0.5397258400917053,0.3343507349491119,0.1361083984375,0.3616590201854706,19,6.8015924,6.367444,
+715,prediction-disorder-alphafold,0.412808209657669,0.5920670628547668,0.3168701529502868,0.174560546875,0.3463510572910309,17,11.464821,5.913015,
+13424,prediction-disorder-alphafold,0.4126004576683044,0.5506044030189514,0.3299112319946289,0.1368408203125,0.3663170635700226,7,8.863675,5.088196,
+6850,prediction-disorder-alphafold,0.4124066531658172,0.5618811845779419,0.3257491886615753,0.135498046875,0.3691831231117248,10,8.418109,4.8539634,
+8799,prediction-disorder-alphafold,0.4123526215553283,0.4694356322288513,0.3676470816135406,0.14306640625,0.3461892306804657,15,9.416784,6.739517,
+11025,prediction-disorder-alphafold,0.4122197031974792,0.5109854936599731,0.3454495072364807,0.12469482421875,0.3588016629219055,-1,8.557359,7.761537,
+9445,prediction-disorder-alphafold,0.4119631052017212,0.4439240097999573,0.384295254945755,0.1441650390625,0.3421991765499115,4,11.051392,4.872727,
+9193,prediction-disorder-alphafold,0.4117842018604278,0.5090465545654297,0.3457269668579101,0.1409912109375,0.3549345433712005,-1,6.4759893,6.4476514,
+6802,prediction-disorder-alphafold,0.4114856123924255,0.5057560801506042,0.3468368649482727,0.141845703125,0.3486473858356476,29,9.825581,6.5391316,
+723,prediction-disorder-alphafold,0.4113410115242004,0.4956307113170624,0.3515538275241852,0.134521484375,0.3518441021442413,-1,9.347274,5.8501124,
+11666,prediction-disorder-alphafold,0.4107336103916168,0.554907500743866,0.3260266482830047,0.1356201171875,0.357980728149414,26,6.8966436,6.9026647,
+14404,prediction-disorder-alphafold,0.4103008508682251,0.4659320414066314,0.3665371835231781,0.1522216796875,0.3485231697559356,5,9.412646,6.3539534,
+5805,prediction-disorder-alphafold,0.4098486304283142,0.5141395926475525,0.3407325446605682,0.139892578125,0.3519487977027893,18,8.200942,4.9047613,
+13287,prediction-disorder-alphafold,0.409715324640274,0.757476270198822,0.2807991206645965,0.180908203125,0.3783043622970581,31,11.832647,6.5785255,
+11283,prediction-disorder-alphafold,0.4095551669597626,0.4959818422794342,0.3487791419029236,0.1820068359375,0.344821035861969,-1,11.305311,6.044781,
+14936,prediction-disorder-alphafold,0.4093911051750183,0.5438293814659119,0.3282464146614074,0.1357421875,0.3532350957393646,4,10.549002,4.39182,
+13806,prediction-disorder-alphafold,0.4088369011878967,0.4599862694740295,0.3679245412349701,0.13525390625,0.3460749089717865,15,9.779828,6.612798,
+8204,prediction-disorder-alphafold,0.4083950817584991,0.6091719269752502,0.3071587085723877,0.135986328125,0.3735778629779815,2,7.46134,6.2462974,
+12661,prediction-disorder-alphafold,0.4080574512481689,0.5255041718482971,0.3335183262825012,0.1285400390625,0.3604891896247864,18,8.11572,4.0888777,
+12138,prediction-disorder-alphafold,0.407559186220169,0.5015642642974854,0.3432297706604004,0.21484375,0.3395283222198486,29,10.035735,6.080566,
+4127,prediction-disorder-alphafold,0.4072654843330383,0.4335093200206756,0.3840177655220032,0.1395263671875,0.3391909003257751,22,8.550367,4.572201,
+3529,prediction-disorder-alphafold,0.406969279050827,0.765246570110321,0.2771920263767242,0.143798828125,0.3493493795394897,17,11.152736,6.1652937,
+952,prediction-disorder-alphafold,0.4063815176486969,0.507042646408081,0.3390677273273468,0.1304931640625,0.3586520552635193,19,6.7698193,7.1897693,
+6222,prediction-disorder-alphafold,0.4057227075099945,0.4492767453193664,0.3698668181896209,0.13671875,0.3412024676799774,5,9.22348,5.259186,
+8844,prediction-disorder-alphafold,0.4050438404083252,0.5294739007949829,0.3279689252376556,0.1279296875,0.3573631644248962,9,7.3319488,4.512983,
+1379,prediction-disorder-alphafold,0.4050215482711792,0.4546680152416229,0.3651498556137085,0.13916015625,0.3489079177379608,11,7.407684,6.1825805,
+8909,prediction-disorder-alphafold,0.4043349623680115,0.475764662027359,0.3515538275241852,0.1337890625,0.3475037813186645,16,9.049568,6.968879,
+9722,prediction-disorder-alphafold,0.4042942821979522,0.5717483162879944,0.3127081096172333,0.1478271484375,0.3562597930431366,-1,8.834231,7.8943586,
+10515,prediction-disorder-alphafold,0.4042613506317138,0.4531838297843933,0.3648723661899566,0.1400146484375,0.3418094515800476,20,7.6084013,4.921984,
+217,prediction-disorder-alphafold,0.4032263457775116,0.4897699654102325,0.3426748216152191,0.1434326171875,0.3619157969951629,6,8.726947,4.860089,
+599,prediction-disorder-alphafold,0.4031878411769867,0.5593053698539734,0.3152053356170654,0.1375732421875,0.3653857111930847,11,8.825513,6.7991285,
+5758,prediction-disorder-alphafold,0.4029713273048401,0.4433814883232116,0.3693118989467621,0.1390380859375,0.341761440038681,20,6.930293,5.272147,
+6216,prediction-disorder-alphafold,0.4027718603610992,0.52177894115448,0.3279689252376556,0.1259765625,0.3551111817359924,19,6.7201915,7.114695,
+11087,prediction-disorder-alphafold,0.4023468792438507,0.5319358110427856,0.3235294222831726,0.14599609375,0.3477934598922729,-1,10.464596,5.8197136,
+1751,prediction-disorder-alphafold,0.4019316434860229,0.5148533582687378,0.3296337425708771,0.151611328125,0.3443379700183868,4,11.216609,5.396785,
+6125,prediction-disorder-alphafold,0.4016736149787903,0.4797572195529938,0.3454495072364807,0.142578125,0.3496600091457367,-1,7.9775267,5.192217,
+8791,prediction-disorder-alphafold,0.4014937877655029,0.5388980507850647,0.3199223279953003,0.1444091796875,0.3553742170333862,1,8.347285,6.8563433,
+14556,prediction-disorder-alphafold,0.4011374413967132,0.6331537961959839,0.2935627102851867,0.28076171875,0.3353439271450043,28,9.713464,3.7794185,
+14169,prediction-disorder-alphafold,0.4010050892829895,0.4912101328372955,0.3387902379035949,0.1395263671875,0.3523193001747131,22,7.4762163,5.504893,
+1292,prediction-disorder-alphafold,0.400726854801178,0.4498665034770965,0.3612652719020843,0.134765625,0.351730078458786,-1,8.913011,4.079705,
+6478,prediction-disorder-alphafold,0.4000491797924042,0.581381618976593,0.3049389719963074,0.1634521484375,0.3449286222457886,25,10.265637,7.291997,
+4638,prediction-disorder-alphafold,0.400022953748703,0.5802653431892395,0.3052164316177368,0.1396484375,0.3658039271831512,6,8.791045,4.2564034,
+4924,prediction-disorder-alphafold,0.399885356426239,0.4516472220420837,0.3587680459022522,0.1446533203125,0.3443182706832886,24,8.603445,5.761638,
+2413,prediction-disorder-alphafold,0.3993017673492431,0.5685150027275085,0.3077136576175689,0.138916015625,0.3851397931575775,6,9.041372,4.8944364,
+6147,prediction-disorder-alphafold,0.3992670178413391,0.6070764064788818,0.2974472939968109,0.138916015625,0.3757072687149048,-1,9.051529,5.4708123,
+8470,prediction-disorder-alphafold,0.3986385762691498,0.5557968616485596,0.3107658326625824,0.1474609375,0.3541551828384399,14,10.109154,7.731887,
+11137,prediction-disorder-alphafold,0.3981141448020935,0.5118130445480347,0.3257491886615753,0.13525390625,0.3516945242881775,5,8.073146,7.447812,
+14453,prediction-disorder-alphafold,0.3979977965354919,0.4609634578227997,0.3501664996147156,0.15478515625,0.3419499397277832,0,9.348495,7.8663635,
+10612,prediction-disorder-alphafold,0.3972789943218231,0.507712185382843,0.3263041079044342,0.1278076171875,0.3505667150020599,1,9.118278,7.281504,
+2649,prediction-disorder-alphafold,0.397178441286087,0.5128458738327026,0.3240843713283539,0.1304931640625,0.3480945229530334,27,8.11773,6.514144,
+11971,prediction-disorder-alphafold,0.3971639275550842,0.5177367925643921,0.3221420645713806,0.14208984375,0.3527238368988037,3,8.421178,7.2405915,
+3540,prediction-disorder-alphafold,0.396383672952652,0.6288520097732544,0.2894006669521332,0.140869140625,0.349125862121582,-1,10.67946,5.6643257,
+14429,prediction-disorder-alphafold,0.3963314890861511,0.5981758236885071,0.2963374257087707,0.140869140625,0.3627718687057495,-1,10.651341,6.976236,
+1986,prediction-disorder-alphafold,0.3958160877227783,0.5096988677978516,0.3235294222831726,0.1318359375,0.3447490632534027,2,7.350945,6.8743477,
+242,prediction-disorder-alphafold,0.3952727615833282,0.5148932933807373,0.320754736661911,0.141357421875,0.3538368642330169,15,8.79761,5.643918,
+5723,prediction-disorder-alphafold,0.3948302567005157,0.4820213913917541,0.3343507349491119,0.146484375,0.3416746258735657,23,7.26585,4.540706,
+14415,prediction-disorder-alphafold,0.3946334421634674,0.7922093868255615,0.2627636194229126,0.14501953125,0.3586989343166351,25,10.05827,7.4588184,
+13908,prediction-disorder-alphafold,0.3943899869918823,0.5395879149436951,0.3107658326625824,0.1337890625,0.3572833240032196,13,7.0178523,5.234291,
+5613,prediction-disorder-alphafold,0.3943104147911072,0.4652908146381378,0.3421198725700378,0.1514892578125,0.3484750390052795,7,7.8134875,4.8175764,
+13727,prediction-disorder-alphafold,0.3942151069641113,0.4337786436080932,0.3612652719020843,0.1395263671875,0.3435931205749511,18,8.1679535,4.4957523,
+6568,prediction-disorder-alphafold,0.3941062390804291,0.5102505683898926,0.3210321962833404,0.132080078125,0.3524306118488312,27,6.839431,6.605473,
+9325,prediction-disorder-alphafold,0.3934827446937561,0.52045077085495,0.3163152039051056,0.1444091796875,0.354814201593399,22,7.596307,5.2550564,
+4517,prediction-disorder-alphafold,0.393282026052475,0.4967845678329468,0.3254716992378235,0.134033203125,0.3473809361457824,5,9.268961,6.678444,
+9208,prediction-disorder-alphafold,0.3929864764213562,0.440683513879776,0.3546060025691986,0.134033203125,0.3448761403560638,-1,8.919879,7.8908963,
+1875,prediction-disorder-alphafold,0.3924088776111603,0.50459885597229,0.3210321962833404,0.141845703125,0.3455124795436859,-1,8.358204,7.4236126,
+11422,prediction-disorder-alphafold,0.3921718001365661,0.4958278238773346,0.3243618309497833,0.1463623046875,0.35059854388237,8,8.726513,4.560351,
+15244,prediction-disorder-alphafold,0.39205002784729,0.5301092863082886,0.3110432922840118,0.1434326171875,0.3464574515819549,4,10.3846245,4.848181,
+10237,prediction-disorder-alphafold,0.391499251127243,0.4807703495025635,0.3301886916160583,0.1175537109375,0.3430083394050598,18,8.156565,4.491807,
+12647,prediction-disorder-alphafold,0.391409307718277,0.5848840475082397,0.294117659330368,0.184814453125,0.3436644971370697,17,11.714416,5.9751687,
+13956,prediction-disorder-alphafold,0.391407698392868,0.467592179775238,0.3365705013275146,0.1309814453125,0.355437308549881,28,9.773791,4.0350943,
+3071,prediction-disorder-alphafold,0.3914043307304382,0.516190230846405,0.3152053356170654,0.319580078125,0.3422272503376007,29,10.557036,5.6059656,
+6808,prediction-disorder-alphafold,0.3908028304576874,0.6217281222343445,0.2849611639976501,0.1376953125,0.3711141645908355,-1,8.090174,5.227265,
+14961,prediction-disorder-alphafold,0.3905873596668243,0.5856122374534607,0.2930077910423279,0.1458740234375,0.3509542942047119,4,11.048611,5.4402776,
+12311,prediction-disorder-alphafold,0.3903551399707794,0.5466849207878113,0.3035516142845154,0.14404296875,0.3630189299583435,20,7.9612775,4.186867,
+5250,prediction-disorder-alphafold,0.3902826309204101,0.5653512477874756,0.2980022430419922,0.140869140625,0.3577165603637695,9,7.6881585,4.084009,
+6307,prediction-disorder-alphafold,0.3899404108524322,0.4613379538059234,0.3376803696155548,0.1558837890625,0.3415595591068268,27,8.2283535,7.858827,
+1110,prediction-disorder-alphafold,0.3896750509738922,0.7214385271072388,0.2669256329536438,0.165283203125,0.371953547000885,31,11.737425,6.507907,
+4852,prediction-disorder-alphafold,0.3895860612392425,0.4471176564693451,0.3451720476150512,0.1461181640625,0.3480872213840484,4,11.314324,4.713454,
+12056,prediction-disorder-alphafold,0.3894810378551483,0.4109495282173157,0.3701443076133728,0.1326904296875,0.3373243510723114,4,11.012081,4.30794,
+15012,prediction-disorder-alphafold,0.389203280210495,0.5378199815750122,0.3049389719963074,0.140380859375,0.3582960665225982,26,7.6933994,7.956666,
+135,prediction-disorder-alphafold,0.3887979686260223,0.4995129704475403,0.3182575106620788,0.1353759765625,0.3540982902050018,-1,8.365621,7.7252197,
+4488,prediction-disorder-alphafold,0.3887451887130737,0.610157310962677,0.2852386236190796,0.15234375,0.3474938869476318,31,11.339361,6.676528,
+8430,prediction-disorder-alphafold,0.3886707425117492,0.7484925985336304,0.2624861299991607,0.1739501953125,0.3631220161914825,31,11.540291,6.6951513,
+4782,prediction-disorder-alphafold,0.3885167837142944,0.5268680453300476,0.3077136576175689,0.1378173828125,0.3522493839263916,19,6.6172423,7.2028623,
+4963,prediction-disorder-alphafold,0.3875616192817688,0.505887508392334,0.3140954673290252,0.1513671875,0.3418165147304535,7,8.838251,4.9307413,
+11251,prediction-disorder-alphafold,0.3873679041862488,0.5030888915061951,0.314927875995636,0.1455078125,0.3494762480258941,24,8.995376,8.035691,
+12380,prediction-disorder-alphafold,0.3870303332805633,0.5329838395118713,0.3038291037082672,0.1380615234375,0.3553127944469452,11,7.55599,6.7784805,
+13420,prediction-disorder-alphafold,0.3864569664001465,0.4003751873970032,0.3734739422798157,0.263427734375,0.3366556167602539,29,10.3619585,5.860527,
+12126,prediction-disorder-alphafold,0.3862393796443939,0.7531772255897522,0.2597114443778991,0.130126953125,0.4065649509429931,6,8.7138405,4.042981,
+11167,prediction-disorder-alphafold,0.3861042559146881,0.5142022371292114,0.3091010153293609,0.136474609375,0.353161096572876,13,9.483113,6.305547,
+2528,prediction-disorder-alphafold,0.3846611976623535,0.4713268876075744,0.3249167799949646,0.137451171875,0.3408977389335632,22,8.144963,7.084923,
+3216,prediction-disorder-alphafold,0.3845181763172149,0.4063999950885772,0.3648723661899566,0.13671875,0.3384678661823272,-1,8.966892,5.6626577,
+14776,prediction-disorder-alphafold,0.3844698071479797,0.6216012239456177,0.2783018946647644,0.1416015625,0.3479622304439544,31,11.509276,7.2107716,
+12899,prediction-disorder-alphafold,0.3836045265197754,0.6541798710823059,0.2713651657104492,0.1380615234375,0.3475812971591949,30,11.9792595,6.5202537,
+1833,prediction-disorder-alphafold,0.3835245668888092,0.7917434573173523,0.2530521750450134,0.1783447265625,0.3603233397006988,31,11.604711,6.5041814,
+7439,prediction-disorder-alphafold,0.3830326795578003,0.5672942399978638,0.2891232073307037,0.1348876953125,0.3689297139644623,23,7.8852267,5.4587216,
+8917,prediction-disorder-alphafold,0.3828204870223999,0.5125595331192017,0.3054938912391662,0.1292724609375,0.3540014028549194,-1,6.4947968,6.2703557,
+3785,prediction-disorder-alphafold,0.3825159072875976,0.4649368226528168,0.3249167799949646,0.1378173828125,0.3385176658630371,-1,8.0552845,6.2489705,
+14718,prediction-disorder-alphafold,0.382496178150177,0.3713926374912262,0.3942841291427612,0.44091796875,0.3334036767482757,29,10.275404,6.560489,
+453,prediction-disorder-alphafold,0.3822266459465027,0.5400632619857788,0.2957824766635895,0.13916015625,0.3614228665828705,29,10.446841,6.1282735,
+1155,prediction-disorder-alphafold,0.3820920884609222,0.601508378982544,0.2799667119979858,0.1822509765625,0.3519776165485382,32,11.401278,6.585803,
+5819,prediction-disorder-alphafold,0.3816136121749878,0.6967662572860718,0.2627636194229126,0.1337890625,0.3576321601867676,30,12.3029585,6.0910444,
+14656,prediction-disorder-alphafold,0.3805705606937408,0.6003749966621399,0.2785793542861938,0.14111328125,0.3626086413860321,11,7.6776657,6.8353457,
+9322,prediction-disorder-alphafold,0.3804585933685303,0.5767537951469421,0.28385129570961,0.19580078125,0.3435194492340088,32,11.587016,7.0658364,
+7811,prediction-disorder-alphafold,0.3802735507488251,0.5513089299201965,0.2902330756187439,0.136474609375,0.3607922494411468,13,9.605119,4.7379546,
+8669,prediction-disorder-alphafold,0.3788932561874389,0.5260840654373169,0.2960599362850189,0.145751953125,0.3539307117462158,-1,7.757629,7.80124,
+8862,prediction-disorder-alphafold,0.3787318170070648,0.4020936489105224,0.3579356372356415,0.1588134765625,0.336201548576355,4,10.234096,4.130252,
+15259,prediction-disorder-alphafold,0.3778401911258697,0.4551612436771393,0.3229744732379913,0.142578125,0.3477860987186432,29,9.80159,5.2331743,
+474,prediction-disorder-alphafold,0.3778375685214996,0.4636843502521515,0.3188124299049377,0.1392822265625,0.354286640882492,10,10.125276,4.8539495,
+919,prediction-disorder-alphafold,0.377379447221756,0.4611448943614959,0.319367378950119,0.1373291015625,0.3418753743171692,11,7.252069,5.0018134,
+11794,prediction-disorder-alphafold,0.37723308801651,0.4727682769298553,0.3138179779052734,0.1422119140625,0.3452095091342926,-1,7.624313,4.7676144,
+15120,prediction-disorder-alphafold,0.376164823770523,0.7468854784965515,0.251387357711792,0.1402587890625,0.347160279750824,17,11.204454,5.971567,
+1796,prediction-disorder-alphafold,0.3758308589458465,0.6196845769882202,0.2697003483772278,0.130615234375,0.3563953936100006,5,9.286835,5.10961,
+2933,prediction-disorder-alphafold,0.3757642209529876,0.5484086275100708,0.2857935726642608,0.137451171875,0.3450727164745331,31,11.598215,6.394046,
+9808,prediction-disorder-alphafold,0.3750337958335876,0.5655897855758667,0.2805216610431671,0.138427734375,0.3591969013214111,11,7.2996225,6.3882627,
+8607,prediction-disorder-alphafold,0.3743259012699127,0.5433281660079956,0.2855161130428314,0.148193359375,0.429178923368454,29,10.366422,5.3697314,
+1149,prediction-disorder-alphafold,0.3742232918739319,0.6168034076690674,0.2685904502868652,0.14013671875,0.3725324273109436,2,7.338754,6.986585,
+1332,prediction-disorder-alphafold,0.3741289675235748,0.5717734694480896,0.2780244350433349,0.15576171875,0.3758164942264557,6,8.945811,4.426151,
+6711,prediction-disorder-alphafold,0.3740586042404175,0.4304284453392029,0.3307436406612396,0.29736328125,0.3375204205513,29,10.170267,6.106135,
+12424,prediction-disorder-alphafold,0.3733715116977691,0.4263056218624115,0.3321309685707092,0.133056640625,0.3393096029758453,29,9.967225,6.6710143,
+8847,prediction-disorder-alphafold,0.3731324970722198,0.6320119500160217,0.2647058963775635,0.1590576171875,0.3510566651821136,30,12.390876,6.087463,
+9915,prediction-disorder-alphafold,0.3723509907722473,0.4857255220413208,0.3018867969512939,0.149658203125,0.3433211147785187,20,8.378288,7.772182,
+9001,prediction-disorder-alphafold,0.3709904253482818,0.6198869943618774,0.2647058963775635,0.155517578125,0.3460542559623718,33,10.975843,7.570693,
+12091,prediction-disorder-alphafold,0.369938313961029,0.4557500183582306,0.3113207519054413,0.1505126953125,0.3409823179244995,-1,8.34215,5.035151,
+7241,prediction-disorder-alphafold,0.3691070675849914,0.5794217586517334,0.2708102166652679,0.1307373046875,0.3644430637359619,29,9.696001,5.3315516,
+10690,prediction-disorder-alphafold,0.3682997822761535,0.6823318600654602,0.2522197663784027,0.1485595703125,0.3581322133541107,30,12.183815,6.3864384,
+5206,prediction-disorder-alphafold,0.3681151568889618,0.6222077012062073,0.2613762617111206,0.1466064453125,0.3466561436653137,33,11.070331,7.5675445,
+15337,prediction-disorder-alphafold,0.3670041263103485,0.3756272792816162,0.3587680459022522,0.152099609375,0.3344470262527466,23,7.9064183,5.509725,
+11704,prediction-disorder-alphafold,0.3663130402565002,0.30479896068573,0.4589345455169678,0.2457275390625,0.3292806148529053,29,10.852682,6.3532023,
+9404,curated-phase_separation-merge,0.3661361634731293,0.4346534609794616,0.3162790536880493,0.214111328125,0.1605847626924514,-1,7.501306,6.3916636,
+11092,prediction-disorder-alphafold,0.3658191859722137,0.736530065536499,0.2433407455682754,0.1470947265625,0.3491925895214081,17,11.355821,6.1419196,
+2350,prediction-disorder-alphafold,0.3645015358924866,0.4560769200325012,0.3035516142845154,0.1378173828125,0.343331903219223,-1,9.589063,5.652497,
+7395,prediction-disorder-alphafold,0.3629584014415741,0.5536286234855652,0.2699778079986572,0.14892578125,0.3474051654338836,4,11.067173,4.967504,
+1422,prediction-disorder-alphafold,0.3628009557723999,0.5043392777442932,0.2832963466644287,0.1387939453125,0.3461264967918396,30,10.569691,7.309353,
+9778,prediction-disorder-alphafold,0.3627233505249023,0.5401777029037476,0.2730299830436706,0.1390380859375,0.4155774116516113,30,11.822269,5.379659,
+12337,prediction-disorder-alphafold,0.3625637590885162,0.5320447683334351,0.2749722599983215,0.1573486328125,0.3407754302024841,-1,11.214594,7.04511,
+12084,prediction-disorder-alphafold,0.3623519837856293,0.6561979651451111,0.2502774894237518,0.1519775390625,0.3411638438701629,4,10.728431,4.826667,
+10807,prediction-disorder-alphafold,0.3622149229049682,0.5883256793022156,0.26165372133255,0.1407470703125,0.3428385853767395,31,11.564499,6.252544,
+1440,prediction-disorder-alphafold,0.3620105385780334,0.7065953612327576,0.2433407455682754,0.1390380859375,0.3459790050983429,-1,9.772029,7.5541606,
+1120,prediction-disorder-alphafold,0.3616050779819488,0.6609128713607788,0.2488901317119598,0.14599609375,0.3458990156650543,31,11.371682,7.4283414,
+13258,prediction-disorder-alphafold,0.361192375421524,0.6047430634498596,0.2574916779994964,0.1351318359375,0.3503737151622772,26,9.153166,7.4082074,
+10622,prediction-disorder-alphafold,0.3610736429691314,0.5329254269599915,0.2730299830436706,0.15185546875,0.3398021459579468,32,10.845461,6.851612,
+8258,prediction-disorder-alphafold,0.3608755767345428,0.511245608329773,0.2788568437099457,0.1375732421875,0.3509597182273865,-1,7.487464,5.5111117,
+168,prediction-disorder-alphafold,0.3606784343719482,0.5958930850028992,0.258601576089859,0.16748046875,0.3410614132881164,33,11.027921,6.972496,
+6314,prediction-disorder-alphafold,0.3599230349063873,0.6197183132171631,0.2536071240901947,0.1337890625,0.3663343787193298,10,9.064943,4.2938743,
+1165,prediction-disorder-alphafold,0.3594229817390442,0.5299631357192993,0.2719200849533081,0.139404296875,0.4032049477100372,29,10.3171625,5.4433556,
+5500,prediction-disorder-alphafold,0.3589723110198974,0.384568840265274,0.3365705013275146,0.134521484375,0.3358359336853027,9,8.424266,6.4826756,
+15274,prediction-disorder-alphafold,0.3588604629039764,0.4435383975505829,0.301331877708435,0.135986328125,0.3410151600837707,15,9.229896,6.344906,
+6410,prediction-disorder-alphafold,0.3576118052005768,0.6244082450866699,0.2505549490451813,0.1361083984375,0.3846621513366699,-1,9.834211,5.731015,
+8820,curated-phase_separation-merge,0.3569103181362152,0.2972594201564789,0.4465116262435913,0.1639404296875,0.1279956400394439,-1,7.422965,5.9486065,
+12664,prediction-disorder-alphafold,0.3558221459388733,0.445185512304306,0.2963374257087707,0.1405029296875,0.3393372595310211,11,7.6921406,7.6356864,
+11528,prediction-disorder-alphafold,0.3552867770195007,0.5194137692451477,0.2699778079986572,0.1307373046875,0.3546996712684631,27,8.092367,7.747036,
+5420,prediction-disorder-alphafold,0.353780061006546,0.6235223412513733,0.2469478398561477,0.1593017578125,0.3461112678050995,-1,10.458012,5.774577,
+4586,prediction-disorder-alphafold,0.3534678220748901,0.3585775792598724,0.3485016822814941,0.139892578125,0.3326245248317718,13,7.15369,5.386846,
+10356,prediction-disorder-alphafold,0.3532721996307373,0.5050379633903503,0.2716426253318786,0.1307373046875,0.3592203855514526,-1,8.980789,4.3950057,
+13201,prediction-disorder-alphafold,0.3524994552135467,0.4442142844200134,0.2921753823757171,0.1435546875,0.3409574329853058,12,8.378142,6.0636687,
+9474,prediction-disorder-alphafold,0.3523696362972259,0.4523917436599731,0.2885682582855224,0.142578125,0.3383642435073852,18,8.145205,4.317142,
+4993,prediction-disorder-alphafold,0.352360337972641,0.4622487127780914,0.2846837043762207,0.1444091796875,0.3417592644691467,0,9.365932,8.01258,
+11636,prediction-disorder-alphafold,0.3520682752132416,0.5222529172897339,0.2655383050441742,0.1695556640625,0.3396472930908203,32,11.006013,6.968991,
+13110,prediction-disorder-alphafold,0.3519647419452667,0.6514269113540649,0.2411209791898727,0.1787109375,0.3399244546890259,33,11.027119,7.411475,
+7647,prediction-disorder-alphafold,0.3519095480442047,0.5101681351661682,0.2685904502868652,0.1329345703125,0.3440864980220794,14,10.278958,7.6796536,
+8849,prediction-disorder-alphafold,0.351876825094223,0.4289546608924866,0.2982797026634216,0.142333984375,0.3363481163978576,20,8.611993,5.8509836,
+7180,prediction-disorder-alphafold,0.3518725633621216,0.5647362470626831,0.2555494010448456,0.142822265625,0.4292848706245422,30,12.048253,5.5016437,
+9168,prediction-disorder-alphafold,0.351573646068573,0.4821916818618774,0.2766370773315429,0.1326904296875,0.3508999347686767,6,9.61402,4.827873,
+7533,prediction-disorder-alphafold,0.3513833284378052,0.6055355072021484,0.247502788901329,0.1624755859375,0.3483300805091858,30,12.399907,6.0631394,
+14233,prediction-disorder-alphafold,0.3512458503246307,0.5669542551040649,0.2544395327568054,0.1463623046875,0.3775349259376526,-1,9.240025,4.0426455,
+4107,prediction-disorder-alphafold,0.3509874045848846,0.5092958211898804,0.2677580416202545,0.1519775390625,0.3402234315872192,2,7.749826,6.1911607,
+9837,prediction-disorder-alphafold,0.3502523601055145,0.5956462621688843,0.2480577230453491,0.15380859375,0.3438414335250854,31,11.84373,6.6295857,
+13935,prediction-disorder-alphafold,0.3492857813835144,0.4269976913928985,0.29550501704216,0.1494140625,0.3469373881816864,-1,8.659117,4.4036713,
+567,prediction-disorder-alphafold,0.3476842939853668,0.4994794130325317,0.2666481733322143,0.1610107421875,0.3389447033405304,32,10.927924,6.972422,
+1052,prediction-disorder-alphafold,0.346798688173294,0.4147045612335205,0.2980022430419922,0.1318359375,0.3375771641731262,12,7.955649,5.887602,
+14309,prediction-disorder-alphafold,0.3466129899024963,0.4866982698440552,0.2691453993320465,0.14208984375,0.3481402695178985,6,8.16229,5.38129,
+9768,prediction-disorder-alphafold,0.3464169800281524,0.5740298628807068,0.2480577230453491,0.13623046875,0.3446924090385437,32,11.263843,6.6545053,
+11841,prediction-disorder-alphafold,0.3458219766616821,0.3600379824638366,0.3326859176158905,0.14208984375,0.3479904532432556,30,12.067841,5.5506773,
+11219,prediction-disorder-alphafold,0.3455149829387665,0.5509877800941467,0.2516648173332214,0.1505126953125,0.3433878123760223,5,8.84713,6.8391714,
+5435,prediction-disorder-alphafold,0.3448550999164581,0.7561327815055847,0.2233629375696182,0.1600341796875,0.3447530567646026,17,11.383008,6.046191,
+9791,prediction-disorder-alphafold,0.3447205126285553,0.7394159436225891,0.224750280380249,0.1390380859375,0.3559086620807647,5,8.713227,6.701962,
+3502,prediction-disorder-alphafold,0.3446012139320373,0.6498903632164001,0.234461709856987,0.140625,0.3506502211093902,-1,7.1427794,4.8299913,
+8806,prediction-disorder-alphafold,0.3442214727401733,0.7093584537506104,0.2272475063800811,0.1397705078125,0.3439883291721344,31,11.557976,7.265161,
+1264,prediction-disorder-alphafold,0.3437555134296417,0.4730189740657806,0.2699778079986572,0.30712890625,0.3334318399429321,28,9.7266655,3.68473,
+13181,prediction-disorder-alphafold,0.3433377146720886,0.3918832838535309,0.3054938912391662,0.151123046875,0.3357636332511902,21,8.591947,7.2041397,
+13790,prediction-disorder-alphafold,0.343305379152298,0.6116136312484741,0.2386237531900406,0.165283203125,0.3427731692790985,33,10.90552,7.3365226,
+10086,prediction-disorder-alphafold,0.3431966602802276,0.5471769571304321,0.25,0.1343994140625,0.4075875878334045,29,10.339673,5.336482,
+3897,prediction-disorder-alphafold,0.3429264426231384,0.740977942943573,0.2230854630470276,0.1453857421875,0.3502146899700165,-1,11.141343,5.5643463,
+10200,prediction-disorder-alphafold,0.3425112068653106,0.5463508367538452,0.2494450658559799,0.1651611328125,0.3439780175685882,33,10.92218,7.3806314,
+6528,prediction-disorder-alphafold,0.3423458039760589,0.3977324068546295,0.3004994690418243,0.15087890625,0.3360808491706848,29,9.559445,6.688695,
+12567,curated-phase_separation-merge,0.341987282037735,0.3013174533843994,0.395348846912384,0.2164306640625,0.1464205086231231,13,6.770687,5.504503,
+10689,curated-phase_separation-merge,0.3419862687587738,0.2673549950122833,0.4744186103343963,0.271728515625,0.1263265460729599,33,10.609459,7.246426,
+9677,prediction-disorder-alphafold,0.3415800333023071,0.5580329298973083,0.246115431189537,0.2041015625,0.3435267210006714,32,11.451826,6.5889654,
+6845,prediction-disorder-alphafold,0.3413430750370025,0.5172550678253174,0.2547169923782348,0.156982421875,0.3433097600936889,22,8.403307,4.64021,
+14792,prediction-disorder-alphafold,0.3408590257167816,0.4898056983947754,0.2613762617111206,0.1397705078125,0.3408591151237488,16,9.393389,6.8051915,
+10631,prediction-disorder-alphafold,0.3407934308052063,0.5858246684074402,0.240288570523262,0.132080078125,0.3580613136291504,15,9.0209055,6.22801,
+15081,prediction-disorder-alphafold,0.3406999707221985,0.4330873787403106,0.2807991206645965,0.137939453125,0.3510098159313202,29,10.270709,5.651901,
+639,prediction-disorder-alphafold,0.34015953540802,0.4989209771156311,0.2580466270446777,0.13916015625,0.3399960994720459,14,10.0926,7.1296377,
+714,prediction-disorder-alphafold,0.3400714099407196,0.4111310541629791,0.2899556159973144,0.1494140625,0.336433470249176,23,7.9088345,3.9480402,
+591,prediction-disorder-alphafold,0.3398467600345611,0.5172633528709412,0.2530521750450134,0.15087890625,0.3430538475513458,2,7.432254,5.869587,
+7827,prediction-disorder-alphafold,0.3388163447380066,0.511384129524231,0.2533296346664428,0.138671875,0.343269020318985,27,8.56266,7.728736,
+10704,prediction-disorder-alphafold,0.3387302160263061,0.5851964950561523,0.2383462935686111,0.1424560546875,0.3523561656475067,5,9.00958,6.7231884,
+3680,prediction-disorder-alphafold,0.3387174904346466,0.4490196108818054,0.2719200849533081,0.153564453125,0.3367331922054291,33,11.355737,7.5016966,
+587,prediction-disorder-alphafold,0.3384890556335449,0.3651146590709686,0.3154827952384949,0.1455078125,0.3328319191932678,22,7.37034,4.981169,
+13788,prediction-disorder-alphafold,0.338431179523468,0.3609784841537475,0.3185349702835083,0.1590576171875,0.3325345516204834,-1,7.615226,5.6050377,
+12153,prediction-disorder-alphafold,0.3381134569644928,0.5321018695831299,0.2477802485227584,0.1666259765625,0.3426831066608429,32,10.747121,6.6059914,
+1510,prediction-disorder-alphafold,0.337603896856308,0.6406534910202026,0.2291897982358932,0.148193359375,0.3610183894634247,15,9.503554,5.07649,
+10402,prediction-disorder-alphafold,0.3368952870368957,0.5649433135986328,0.2400111109018325,0.1295166015625,0.3551582992076874,20,8.56881,5.2856503,
+11814,prediction-disorder-alphafold,0.3368362486362457,0.4095057547092438,0.2860710322856903,0.1380615234375,0.3352232873439789,9,7.2996564,5.435688,
+14880,prediction-disorder-alphafold,0.3368146419525146,0.6818861365318298,0.2236404120922088,0.1380615234375,0.3529747724533081,30,12.34202,5.9082284,
+10179,prediction-disorder-alphafold,0.3362070024013519,0.7302996516227722,0.2183684855699539,0.161376953125,0.3425332605838775,30,12.369467,5.970928,
+1546,prediction-disorder-alphafold,0.3360767662525177,0.4273871779441833,0.2769145369529724,0.1568603515625,0.3358585238456726,6,8.742171,5.021981,
+13285,prediction-disorder-alphafold,0.3350655436515808,0.4356958866119385,0.2721975743770599,0.296142578125,0.3377405107021332,29,10.6133585,5.868942,
+12051,prediction-disorder-alphafold,0.3345830142498016,0.6923981308937073,0.2205882370471954,0.1319580078125,0.3440434634685516,29,10.413056,6.61734,
+10261,prediction-disorder-alphafold,0.3339390158653259,0.5360356569290161,0.2425083369016647,0.1351318359375,0.3441085815429687,12,8.066549,6.6196213,
+3261,prediction-disorder-alphafold,0.3337759375572204,0.421306312084198,0.2763596177101135,0.16064453125,0.3366677165031433,18,7.5206785,4.4676127,
+14363,prediction-disorder-alphafold,0.3335505127906799,0.4167903959751129,0.2780244350433349,0.13623046875,0.3390457034111023,5,8.745689,6.715838,
+4092,prediction-disorder-alphafold,0.3332225680351257,0.3454115092754364,0.3218646049499511,0.1531982421875,0.3328761756420135,13,9.357989,4.5904164,
+6098,prediction-disorder-alphafold,0.3329194784164428,0.3854188024997711,0.2930077910423279,0.1370849609375,0.3349618315696716,-1,8.317109,7.673303,
+8682,disprot-pre_molten_globule,0.3320754468441009,0.7857142686843872,0.2105263173580169,0.5615234375,0.1158996596932411,9,7.513579,4.356037,
+8824,prediction-disorder-alphafold,0.3313260972499847,0.4173717796802521,0.2746948003768921,0.1363525390625,0.338413655757904,11,7.20772,7.2903023,
+11632,prediction-disorder-alphafold,0.3310684263706207,0.4372768402099609,0.2663707137107849,0.1392822265625,0.3390229940414428,0,9.593028,7.1877956,
+3153,prediction-disorder-alphafold,0.3304372429847717,0.5133989453315735,0.2436182051897049,0.1630859375,0.339870274066925,32,11.327244,6.7526426,
+765,prediction-disorder-alphafold,0.3298623263835907,0.5368639826774597,0.2380688190460205,0.146484375,0.3374430239200592,33,11.012713,6.708743,
+13512,prediction-disorder-alphafold,0.3297396898269653,0.5175010561943054,0.2419533878564834,0.1622314453125,0.3395504653453827,32,11.171439,6.533626,
+5458,prediction-disorder-alphafold,0.3296425938606262,0.6447924375534058,0.2214206457138061,0.1463623046875,0.340937852859497,27,8.269131,7.222947,
+14928,prediction-disorder-alphafold,0.3291976749897003,0.7046988010406494,0.2147613763809204,0.1522216796875,0.3540438413619995,30,12.02123,6.472171,
+3891,prediction-disorder-alphafold,0.3278394043445587,0.3747890889644623,0.2913429737091064,0.149658203125,0.3340824544429779,20,8.488029,5.389912,
+1816,prediction-disorder-alphafold,0.3269445598125458,0.6096717715263367,0.2233629375696182,0.1343994140625,0.3631440997123718,2,7.397674,6.3872147,
+2831,prediction-disorder-alphafold,0.3262877464294433,0.5334638357162476,0.2350166589021682,0.1490478515625,0.3448942005634308,18,8.659597,6.3796396,
+2094,prediction-disorder-alphafold,0.326248288154602,0.5642129182815552,0.2294672727584839,0.160400390625,0.3446284830570221,32,11.092968,6.458963,
+3604,prediction-disorder-alphafold,0.3256671130657196,0.2803511917591095,0.3884572684764862,0.1400146484375,0.324994832277298,11,8.686781,6.8971047,
+11349,prediction-disorder-alphafold,0.3255716860294342,0.5686302185058594,0.2280799150466919,0.140625,0.3529228270053863,18,8.460326,4.3217835,": Detection of Highly Charged, Low-Complexity Acidic/Basic ""Polyampholyte"" Stret"
+15131,prediction-disorder-alphafold,0.3249808847904205,0.6063515543937683,0.2219755947589874,0.152099609375,0.3396806716918945,29,10.363995,6.505841,
+11688,prediction-disorder-alphafold,0.3248564898967743,0.4829992949962616,0.2447280883789062,0.1400146484375,0.3430009484291076,18,8.100056,4.5502763,
+188,disprot-pre_molten_globule,0.3247031271457672,0.3341346085071563,0.3157894611358642,0.403564453125,0.0967654287815094,0,9.3487015,7.5784464,": The ""Aromatic-Proline-Hydrophobic"" (APH) Cluster Feature #188 detects a specif"
+11225,curated-phase_separation-merge,0.3242963254451751,0.3327305614948272,0.3162790536880493,0.2415771484375,0.1282320022583007,9,7.984428,4.1688366,
+1135,prediction-disorder-alphafold,0.3242513537406921,0.3494509160518646,0.3024417459964752,0.156494140625,0.3323003351688385,5,9.007324,5.4757214,
+6476,prediction-disorder-alphafold,0.3240923285484314,0.4693243503570556,0.247502788901329,0.1427001953125,0.3403874337673187,-1,7.495773,7.2645216,
+12279,prediction-disorder-alphafold,0.3239047527313232,0.405377596616745,0.2697003483772278,0.150390625,0.3376317918300628,6,8.986659,4.4187346,
+8367,prediction-disorder-alphafold,0.3233062922954559,0.5178484916687012,0.2350166589021682,0.1319580078125,0.3426778316497803,11,7.8415127,7.623119,
+14509,prediction-disorder-alphafold,0.3232121169567108,0.3738014698028564,0.2846837043762207,0.1629638671875,0.3349332809448242,10,8.730449,4.4114246,
+10794,prediction-disorder-alphafold,0.3228893578052521,0.5197694897651672,0.2341842502355575,0.1356201171875,0.3439333140850067,-1,8.314788,4.998704,
+5986,prediction-disorder-alphafold,0.3228786289691925,0.4919770061969757,0.240288570523262,0.14013671875,0.3389223217964172,9,6.9911313,5.9366126,
+14795,prediction-disorder-alphafold,0.3223119974136352,0.5695458054542542,0.224750280380249,0.1383056640625,0.3732711672782898,10,9.33385,4.5843053,
+8345,prediction-disorder-alphafold,0.3214527666568756,0.553989827632904,0.2264150977134704,0.1475830078125,0.3963741362094879,30,12.073076,5.560291,
+3663,curated-phase_separation-merge,0.3214132189750671,0.3130527138710022,0.330232560634613,0.1685791015625,0.1270314157009124,7,8.828134,5.289119,
+15253,prediction-disorder-alphafold,0.3212253749370575,0.506032407283783,0.2352941185235977,0.134521484375,0.3509128093719482,29,9.430717,5.794927,
+12007,prediction-disorder-alphafold,0.3210465610027313,0.7392264008522034,0.2050499469041824,0.1441650390625,0.3573387265205383,30,12.334933,5.8615108,
+5929,prediction-disorder-alphafold,0.3209056556224823,0.3068648278713226,0.3362930119037628,0.1497802734375,0.329382061958313,26,8.031572,7.9590983,
+10096,prediction-disorder-alphafold,0.3208981454372406,0.5696418285369873,0.2233629375696182,0.1798095703125,0.3428709805011749,32,11.493782,6.986854,
+11320,prediction-disorder-alphafold,0.3205704689025879,0.3297639489173889,0.3118757009506225,0.151611328125,0.3312679529190063,22,7.6255045,5.167453,
+15331,prediction-disorder-alphafold,0.3204445540904999,0.4219011664390564,0.2583240866661072,0.1453857421875,0.3361523151397705,27,6.999089,6.896697,
+11582,prediction-disorder-alphafold,0.320353627204895,0.5848747491836548,0.2205882370471954,0.152587890625,0.3423718810081482,33,11.304224,7.557666,
+14163,prediction-disorder-alphafold,0.3192955255508423,0.6856561303138733,0.2081021219491958,0.1737060546875,0.3395549654960632,30,12.34257,6.006934,
+10253,prediction-disorder-alphafold,0.3191869854927063,0.3711861371994018,0.2799667119979858,0.1524658203125,0.3329296410083771,11,7.691261,6.8221855,
+14590,prediction-disorder-alphafold,0.3188348412513733,0.5467635989189148,0.2250277549028396,0.17431640625,0.3409439921379089,32,10.904806,6.372955,
+7888,prediction-disorder-alphafold,0.3186742961406708,0.4428377747535705,0.2488901317119598,0.15234375,0.3372059762477875,31,10.639694,7.210895,
+4816,curated-phase_separation-merge,0.3186622858047485,0.2608884871006012,0.4093023240566253,0.1630859375,0.1393701881170272,20,6.7760997,5.8962665,
+10305,prediction-disorder-alphafold,0.3185039460659027,0.4952187538146972,0.2347391843795776,0.1287841796875,0.3399888277053833,-1,9.239583,6.914983,
+121,prediction-disorder-alphafold,0.3173061907291412,0.5527016520500183,0.2225305289030075,0.1295166015625,0.3720402121543884,7,8.675807,5.5519,
+8826,prediction-disorder-alphafold,0.3170048594474792,0.6594135761260986,0.2086570560932159,0.137451171875,0.3663075566291809,13,6.7080803,5.5570264,
+12381,prediction-disorder-alphafold,0.3161481618881225,0.3479421734809875,0.289678156375885,0.1629638671875,0.3314695656299591,1,7.961113,6.0931005,
+9495,prediction-disorder-alphafold,0.3160772025585174,0.594092845916748,0.2153163254261016,0.1434326171875,0.3428341746330261,-1,10.841642,6.2485423,
+3002,prediction-disorder-alphafold,0.3156558871269226,0.6980255246162415,0.2039400786161422,0.20654296875,0.3362627029418945,30,10.9254,5.175468,
+3436,prediction-disorder-alphafold,0.3152011930942535,0.4193375408649444,0.2524972259998321,0.1624755859375,0.3342663049697876,27,8.6167345,7.8703127,
+5646,prediction-disorder-alphafold,0.3146093785762787,0.3919436633586883,0.2627636194229126,0.160888671875,0.3342211246490478,29,10.019194,6.278901,
+4699,prediction-disorder-alphafold,0.3141763210296631,0.3504858911037445,0.2846837043762207,0.150146484375,0.3318690061569214,-1,8.438958,4.232638,
+7568,curated-phase_separation-merge,0.3141526877880096,0.2889400422573089,0.3441860377788543,0.17822265625,0.1345632225275039,2,7.463185,7.34,
+8287,prediction-disorder-alphafold,0.313961774110794,0.6443212628364563,0.2075471729040146,0.1558837890625,0.3601213097572326,11,7.3571897,7.6542773,
+1540,prediction-disorder-alphafold,0.3132635653018951,0.466330885887146,0.235849067568779,0.1412353515625,0.3379371166229248,1,8.020601,6.2005486,
+6327,prediction-disorder-alphafold,0.3128146827220917,0.4461321830749511,0.2408435195684433,0.14208984375,0.3384399116039276,5,9.23796,6.6353846,
+8616,prediction-disorder-alphafold,0.3119491934776306,0.8525670766830444,0.1908990144729614,0.1466064453125,0.3574093878269195,25,10.290623,7.355246,
+11835,prediction-disorder-alphafold,0.3115471601486206,0.3452320098876953,0.28385129570961,0.1544189453125,0.3313667178153991,21,8.724314,7.1148124,
+4326,prediction-disorder-alphafold,0.3112493753433227,0.2837729156017303,0.34461709856987,0.148193359375,0.3261676728725433,23,8.033116,5.1893206,
+7772,curated-phase_separation-merge,0.3107892274856567,0.2622415721416473,0.3813953399658203,0.3310546875,0.1212255731225013,33,10.682684,7.3201795,
+9728,prediction-disorder-alphafold,0.3102752864360809,0.4164937734603882,0.2472253143787384,0.1497802734375,0.3356386125087738,7,7.6857605,5.657698,
+3141,prediction-disorder-alphafold,0.3101614415645599,0.4690238833427429,0.2316870242357254,0.1585693359375,0.3372321724891662,29,10.438824,5.911588,
+12832,prediction-disorder-alphafold,0.3101491928100586,0.5284709334373474,0.2194783687591552,0.1484375,0.3425638079643249,3,8.52214,6.8474283,
+10327,prediction-disorder-alphafold,0.3096065521240234,0.3251213431358337,0.29550501704216,0.151123046875,0.33143350481987,20,7.538807,6.591765,
+3400,prediction-disorder-alphafold,0.3094967007637024,0.4968397319316864,0.224750280380249,0.1483154296875,0.3473000228404999,30,10.4891615,5.0411496,
+10944,prediction-disorder-alphafold,0.3094535171985626,0.6176956295967102,0.2064373046159744,0.16455078125,0.3439449667930603,31,11.545919,6.431628,
+221,prediction-disorder-alphafold,0.3093675076961517,0.5511217713356018,0.215038850903511,0.142333984375,0.3396860361099243,33,10.498561,7.217484,
+3145,prediction-disorder-alphafold,0.3091996312141418,0.5878487229347229,0.2097669392824173,0.142578125,0.3453480005264282,30,12.32889,5.927035,
+4976,prediction-disorder-alphafold,0.3089077472686767,0.5359835624694824,0.2169811427593231,0.295654296875,0.3336036801338196,28,9.75558,3.6878355,
+12719,prediction-disorder-alphafold,0.30853071808815,0.3065976798534393,0.3104883432388305,0.154296875,0.3291555345058441,-1,9.749942,7.645539,
+13887,prediction-disorder-alphafold,0.3083575367927551,0.4175066947937011,0.2444506138563156,0.134521484375,0.3345623314380646,13,6.893522,5.1139874,
+7067,prediction-disorder-alphafold,0.3083440959453583,0.5212534070014954,0.218923419713974,0.1417236328125,0.3436407744884491,19,6.890593,6.335271,
+15053,prediction-disorder-alphafold,0.3068957924842834,0.7081881761550903,0.1958934515714645,0.150146484375,0.35025754570961,32,11.765525,7.019279,
+5139,prediction-disorder-alphafold,0.3066276013851166,0.532413125038147,0.2153163254261016,0.1676025390625,0.3421239852905273,32,11.413937,6.6946073,
+10786,prediction-disorder-alphafold,0.306124746799469,0.6896226406097412,0.1967258602380752,0.1943359375,0.3341184556484222,30,11.190748,5.6652365,
+2836,prediction-disorder-alphafold,0.3059890270233154,0.3908911347389221,0.251387357711792,0.1456298828125,0.3337768912315368,-1,9.262865,4.2101574,
+10716,prediction-disorder-alphafold,0.3055637180805206,0.5244038701057434,0.2155937850475311,0.134033203125,0.3424839973449707,0,9.483255,7.3112526,
+12673,prediction-disorder-alphafold,0.3054317533969879,0.4789933562278747,0.2241953462362289,0.1566162109375,0.3359455168247223,29,9.732233,6.0133696,
+14020,prediction-disorder-alphafold,0.3048783838748932,0.5187793374061584,0.2158712595701217,0.1624755859375,0.3362332582473755,31,11.126752,7.341468,
+11989,prediction-disorder-alphafold,0.3042429387569427,0.6709256172180176,0.1967258602380752,0.1544189453125,0.3569352626800537,30,12.33148,6.1525016,
+66,prediction-disorder-alphafold,0.3033421337604522,0.5330666303634644,0.2119866907596588,0.1739501953125,0.3375113010406494,-1,10.858849,6.337805,
+4347,prediction-disorder-alphafold,0.302885890007019,0.7719972729682922,0.1884017884731292,0.164794921875,0.3779889047145843,-1,8.949929,3.9695246,
+1107,prediction-disorder-alphafold,0.3027487993240356,0.3623426854610443,0.2599889039993286,0.1622314453125,0.3332187831401825,5,9.125119,6.20758,
+1128,curated-phase_separation-merge,0.3027288615703583,0.2356304079294204,0.4232558012008667,0.1708984375,0.1251280605792999,25,10.358337,7.4933662,
+14136,disprot-pre_molten_globule,0.3024966418743133,0.3556638360023498,0.2631579041481018,0.375,0.0670221149921417,10,9.273293,4.4362345, The feature detects **hydrophobic/aromatic-rich disordered patches flanked by a
+15168,prediction-disorder-alphafold,0.3018681406974792,0.3923898041248321,0.2452830225229263,0.14697265625,0.3331213295459747,14,9.934315,7.101652,
+7090,prediction-disorder-alphafold,0.3015622198581695,0.3871928453445434,0.2469478398561477,0.1485595703125,0.333793044090271,18,8.200174,5.6868753,
+12669,disprot-pre_molten_globule,0.3008903861045837,0.3512544929981231,0.2631579041481018,0.4794921875,0.0183977019041776,18,8.192721,5.1656284,": Sequence and Physicochemical Signature The feature detects **highly conserved,"
+4594,prediction-disorder-alphafold,0.3008600175380707,0.5869057178497314,0.2022752612829208,0.2044677734375,0.3385116159915924,31,11.367249,6.869948,

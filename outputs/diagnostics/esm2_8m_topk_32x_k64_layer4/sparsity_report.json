@@ -1,0 +1,11 @@
+{
+  "run_name": "esm2_8m_topk_32x_k64_layer4",
+  "sae_type": "topk",
+  "k": 64,
+  "l1_coeff": null,
+  "residues_scanned": 17254647,
+  "L0_mean": 64.0,
+  "dead_features": 1,
+  "dead_pct": 0.009765625,
+  "fve": 0.9297552761165208
+}

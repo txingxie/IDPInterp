@@ -1,0 +1,29 @@
+{
+  "triplet": "disprot-molten_globule",
+  "n_paired_regions": 39,
+  "ref": {
+    "run": "esm2_8m_topk_32x_k64_layer4",
+    "feature": 2594,
+    "point_f1": 0.0926,
+    "ci95": [
+      0.0008,
+      0.1943
+    ]
+  },
+  "cmp": {
+    "run": "seqdance_topk_32x_k64_layer10",
+    "feature": 188,
+    "point_f1": 0.2984,
+    "ci95": [
+      0.0924,
+      0.4345
+    ]
+  },
+  "gap_cmp_minus_ref": 0.2058,
+  "gap_ci95": [
+    -0.0215,
+    0.4012
+  ],
+  "gap_excludes_0": false,
+  "boot_p_cmp_le_ref": 0.0342
+}

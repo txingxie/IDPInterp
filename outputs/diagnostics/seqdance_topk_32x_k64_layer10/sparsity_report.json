@@ -1,0 +1,11 @@
+{
+  "run_name": "seqdance_topk_32x_k64_layer10",
+  "sae_type": "topk",
+  "k": 64,
+  "l1_coeff": null,
+  "residues_scanned": 303104,
+  "L0_mean": 64.0,
+  "dead_features": 3,
+  "dead_pct": 0.01953125,
+  "fve": 0.8938184208879707
+}
