@@ -1,6 +1,6 @@
 # IDPInterp
 
-Sparse-autoencoder interpretability of how protein language models (PLMs) represent intrinsic disorder, and how the training objective shapes that representation.
+Sparse-autoencoder interpretability of how protein language models (PLMs) represent intrinsic disorder, and how training objective shapes representation.
 
 We train TopK sparse autoencoders (SAEs) with an auxiliary loss on two PLMs with contrasting objectives, ESM-2 (evolutionary covariation) and SeqDance (biophysical dynamics), evaluate the resulting features against residue-level disorder annotations with a region-aware F1, and describe each feature with a language model, validated by held-out activation prediction.
 
