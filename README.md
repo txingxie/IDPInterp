@@ -66,8 +66,6 @@ python scripts/19_paired_by_layer.py       # paired test at every matched layer
 python scripts/make_probe_figure.py        # layer-wise probe figure
 ```
 
-Scripts 18 and 19 read the per-region dumps from 16 under `+probe.dump_regions=true`. 
-
 ## Data sources
 
 Residue- and region-level disorder annotations come from **DisProt** and **MobiDB**;
