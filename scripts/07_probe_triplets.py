@@ -1,20 +1,16 @@
 #!/usr/bin/env python3
 """
-Post-fetch triplet validation: confirm every triplet in ALL_TARGET_TRIPLETS
-produced a usable per-residue mask in the evaluation dataset.
+Confirm that every triplet in ALL_TARGET_TRIPLETS produced a usable per-residue mask
+in the evaluation dataset.
 
-Why not query the MobiDB API per triplet? High-cardinality triplets
-(`homology-*`, `prediction-*`, `derived-*` cover 10^5–10^8 proteins) cannot be
-server-side filtered via /download_page without timing out. But that's
-irrelevant: the fetch pulls full protein records via the small *curated*
-filters, and process.py parses ALL triplet keys out of each record. So the
-authoritative check is the built parquet itself — instant and offline.
-
-A triplet with 0 proteins is either a bad key name or genuinely absent in the
-corpus; Phase 3 simply skips empty triplets.
+The check runs against the built parquet rather than the MobiDB API: the fetch pulls
+full protein records through the curated filters, and process.py parses every triplet
+key out of each record, so the parquet is authoritative and the check is offline. A
+triplet with zero proteins is either a bad key or absent from the corpus; evaluation
+skips empty triplets.
 
 Usage:
-    python scripts/07_probe_triplets.py paths=colab            # checks gold_curated
+    python scripts/07_probe_triplets.py paths=colab
     python scripts/07_probe_triplets.py paths=colab probe_dataset=gold_curated
 """
 import json
@@ -41,7 +37,7 @@ def main(cfg: DictConfig) -> None:
     name = cfg.get("probe_dataset", "gold_curated")
     path = Path(cfg.paths.dataset_dir) / f"{name}.parquet"
     if not path.exists():
-        logger.error(f"Dataset not found: {path}. Run Phase 0 (fetch) first.")
+        logger.error(f"Dataset not found: {path}. Run scripts/01_fetch_mobidb.py first.")
         return
 
     df = pd.read_parquet(path)
@@ -72,7 +68,7 @@ def main(cfg: DictConfig) -> None:
                     f"residues={r['annotated_residues']}")
     if empty:
         logger.warning(
-            "Empty triplets (bad key name or absent in this corpus; Phase 3 will "
+            "Empty triplets (bad key name or absent in this corpus; the evaluator will "
             "skip them):\n  " + "\n  ".join(empty)
         )
 

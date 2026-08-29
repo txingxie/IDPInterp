@@ -1,23 +1,9 @@
 #!/usr/bin/env python3
 """
-Phase 3: Evaluate trained SAE features against MobiDB annotations.
-
-Design principles:
-  1. Activation caching — SAE forward pass runs once; results persisted to
-     Drive as a float16 memmap. All subsequent runs skip encoding entirely.
-  2. Region maxes computed during the encoding pass (zero extra I/O cost)
-     and cached alongside the activation mmap.
-  3. Sort-based streaming evaluation — columns are read from the F-order
-     mmap one feature at a time; no full float32 copy ever materialised.
+Evaluate trained SAE features against MobiDB annotations.
 
 Usage:
-    # First run: encodes + caches (~5 min encode, then evaluates)
     python scripts/04_evaluate_atlas.py paths=colab model=esm2_8m sae=l1_32x
-
-    # All subsequent runs: skips encoding, evaluates from cache
-    python scripts/04_evaluate_atlas.py paths=colab model=esm2_8m sae=l1_32x
-
-    # Force re-encode (e.g. after changing SAE weights):
     python scripts/04_evaluate_atlas.py paths=colab model=esm2_8m sae=l1_32x eval.force_reencode=true
 """
 
@@ -50,7 +36,7 @@ logger = logging.getLogger(__name__)
 
 def _build_region_lookup(region_df: pd.DataFrame) -> dict:
     """
-    Precompute {(uniprot_id, triplet): [(start, end), ...]} ONCE so triplet/label
+    Precompute {(uniprot_id, triplet): [(start, end), ...]} once so triplet/label
     construction is O(regions) instead of O(proteins × triplets × |region_df|)
     pandas filters (which becomes a multi-minute host stall at 20 triplets).
     """
@@ -170,7 +156,7 @@ def main(cfg: DictConfig) -> None:
     _tag = cfg.sae.get("tag", None)
     _tag_suffix = f"_{_tag}" if _tag else ""
     run_name = f"{cfg.model.name}_{cfg.sae.type}_{cfg.sae.expansion_factor}x{_tag_suffix}_layer{layer}"
-    logger.info(f"=== Phase 3: Evaluation [{run_name}] ===")
+    logger.info(f"=== Atlas evaluation [{run_name}] ===")
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
 
@@ -231,8 +217,6 @@ def main(cfg: DictConfig) -> None:
         return
 
     # ── Activation cache ────────────────────────────────────────────────────────
-    # Prefer the fast, large, ephemeral local scratch disk (e.g. Colab
-    # local-scratch) so the ~37 GB-per-config caches never fill Google Drive.
     scratch_root = cfg.paths.get("scratch_dir", None) or cfg.paths.output_dir
     act_cache_dir = Path(scratch_root) / "act_cache"
     act_cache_dir.mkdir(parents=True, exist_ok=True)
@@ -248,7 +232,7 @@ def main(cfg: DictConfig) -> None:
         and not force_reencode
     )
 
-    # ── Load SAE (always needed) ───────────────────────────────────────────────
+    # ── Load SAE ───────────────────────────────────────────────
     ckpt_dir  = Path(cfg.paths.checkpoint_dir)
     final_ckpt = ckpt_dir / f"{run_name}_final.pt"
     if not final_ckpt.exists():
@@ -306,7 +290,7 @@ def main(cfg: DictConfig) -> None:
         logger.info(f"  Saved max_acts → {paths['max_acts']}")
 
         # Preallocate activation cache as C-order memmap (fast sequential row writes during encoding).
-        # The OS page cache on A100 (160 GB RAM >> 37 GB mmap) will hold the whole file in RAM
+        # Where RAM exceeds the mmap size the OS page cache holds the whole file
         # after the first region-max scan, so column reads during evaluation are then RAM-speed.
         d_latent = sae.d_latent
         logger.info(
@@ -375,7 +359,7 @@ def main(cfg: DictConfig) -> None:
 
                 row_idx += bz
 
-        # Flush mmap to Drive
+        # Flush mmap
         all_activations.flush()
         logger.info(f"  Saved activation cache → {paths['mmap']}")
 
@@ -397,9 +381,9 @@ def main(cfg: DictConfig) -> None:
 
     # ── Evaluate all triplets ─────────────────────────────────────────────────
     # ── Pre-warm OS page cache ─────────────────────────────────────────
-    # A sequential sum scan forces all mmap pages to be loaded from Drive
-    # into RAM before chunked column reads begin. One 3-min Drive read
-    # prevents 8 triplets × 40 intermittent page-fault stalls.
+    # A sequential sum scan loads every mmap page into RAM before the chunked
+    # column reads begin, trading one sequential pass for repeated page-fault
+    # stalls across triplets. Matters most on network-backed storage.
     logger.info("Pre-warming mmap into OS page cache (sequential scan)...")
     _warm = all_activations.sum(axis=1)   # row-wise sum, sequential C-order read
     del _warm

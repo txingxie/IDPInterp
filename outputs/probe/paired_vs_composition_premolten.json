@@ -1,0 +1,18 @@
+{
+  "label": "PRE-MOLTEN vs composition baseline: SeqDance L10",
+  "ref": "esm2_8m_composition_disprot-pre_molten_globule",
+  "cmp": "seqdance_layer10_disprot-pre_molten_globule",
+  "n_paired_regions": 52,
+  "ref_f1": 0.0302,
+  "cmp_f1": 0.2916,
+  "gap": 0.2614,
+  "gap_ci95": [
+    0.1113,
+    0.3744
+  ],
+  "gap_excludes_0": true,
+  "direction": "cmp>ref",
+  "boot_p_cmp_le_ref": 0.0001,
+  "boot_p_directional": 0.0001,
+  "method": "paired region bootstrap over out-of-fold probe outcomes (same resample applied to both models; bg FP fixed per model)"
+}

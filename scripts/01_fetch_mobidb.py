@@ -1,12 +1,9 @@
 #!/usr/bin/env python3
 """
-Phase 0: Fetch protein data from MobiDB and build Parquet datasets.
+Fetch protein records from MobiDB and build the Parquet datasets.
 
 Usage:
-    # Fetch curated disorder proteins for evaluation
     python scripts/01_fetch_mobidb.py paths=local dataset=gold_curated
-    
-    # Fetch 50k Swiss-Prot proteins for SAE training
     python scripts/01_fetch_mobidb.py paths=colab dataset=full_swissprot
 """
 
@@ -39,7 +36,7 @@ def main(cfg: DictConfig) -> None:
         format="%(asctime)s [%(name)s] %(levelname)s: %(message)s",
     )
 
-    logger.info(f"=== Phase 0: MobiDB Data Fetch ===")
+    logger.info(f"=== MobiDB data fetch ===")
     logger.info(f"Dataset config: {cfg.dataset.name}")
     logger.info(f"Cache dir: {cfg.paths.cache_dir}")
     logger.info(f"Output dir: {cfg.paths.dataset_dir}")
@@ -96,8 +93,7 @@ def main(cfg: DictConfig) -> None:
             df, Path(cfg.paths.dataset_dir) / f"{dedup_against}.parquet"
         )
 
-    # Build region index for evaluation (eval corpora only — it's unused for the
-    # train_only corpus and building it over 50k×20 triplets is a slow CPU stall).
+    # Build region index for evaluation 
     split_mode = cfg.dataset.get("split_mode", "eval_only")
     if split_mode == "train_only":
         logger.info("train_only dataset → skipping region index build.")

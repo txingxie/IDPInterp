@@ -86,7 +86,7 @@ class SeqDanceEmbedder(PLMEmbedder):
     states, so we pull out ``.esm2`` and reuse the base ``encode_batch`` (which
     calls ``output_hidden_states=True`` and slices off <cls>/<eos>).
 
-    Setup (Colab): clone the repo so ``ESMwrap`` is importable, then point us at it:
+    Setup: clone the repo so ``ESMwrap`` is importable, then point the embedder at it:
         git clone https://github.com/ShenLab/SeqDance
         export SEQDANCE_REPO=$PWD/SeqDance
     """

@@ -1,28 +1,25 @@
 #!/usr/bin/env python3
 """
-Cross-model SAE feature comparison (Phase 3.3 — the differentiating figure).
+Cross-model SAE feature comparison by activation pattern.
 
-The two SAEs' DECODERS live in different residual spaces (ESM-2 320-d vs
-SeqDance 480-d), so they cannot be aligned geometrically (no shared basis for
-Procrustes). Instead we compare features by ACTIVATION PATTERN over the shared
-eval corpus: two features are "the same" if they fire on the same residues.
+The two decoders live in different residual spaces (ESM-2 320-d, SeqDance 480-d) and
+share no basis, so features are compared by where they fire on the shared evaluation
+corpus rather than geometrically.
 
 Method:
-  1. Align residues of shared proteins by (uniprot_id, position) via the
-     per-model metadata (truncation may differ → take min length per protein).
-  2. Sample S residues; z-score each feature's activations across them.
-  3. Cross-correlation  C = Zr^T Zc / S   (ref_features x cmp_features).
-  4. Best |corr| match per feature → shared (>thr) vs model-unique (<=thr).
-  5. Linear CKA between the two activation matrices (works across feature
-     counts) = overall representational similarity.
-  6. Annotate cmp features with the disorder atlas → which disorder/sub-state
-     features are UNIQUE to the cmp model (the headline: is the SeqDance
-     molten-globule feature SeqDance-unique?).
+  1. Align residues of shared proteins by (uniprot_id, position) through the per-model
+     metadata; truncation may differ, so take the minimum length per protein.
+  2. Sample S residues and z-score each feature's activations across them.
+  3. Cross-correlation C = Zr^T Zc / S (ref_features x cmp_features).
+  4. Best |corr| match per feature, split into shared (> thr) and model-unique (<= thr).
+  5. Linear CKA between the two activation matrices as overall similarity.
+  6. Annotate cmp features with the disorder atlas to identify disorder and sub-state
+     features unique to the cmp model.
 
-Outputs → outputs/compare/<ref>__vs__<cmp>/:
+Outputs -> outputs/compare/<ref>__vs__<cmp>/:
   summary.json, cmp_feature_match.parquet, cmp_disorder_unique.csv
 
-Usage (ref = ESM-2 layer 4, cmp = SeqDance layer 10):
+Usage:
   python scripts/11_compare_models.py paths=colab sae=topk_32x \
      +compare.ref_model=esm2_8m  +compare.ref_layer=4 \
      +compare.cmp_model=seqdance +compare.cmp_layer=10 \

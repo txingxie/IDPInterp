@@ -1,0 +1,18 @@
+{
+  "label": "COMPOSITIONAL proline-rich: 35M L10 vs SeqDance L10",
+  "ref": "esm2_35m_layer10_prediction-proline_rich-mobidb_lite_sub",
+  "cmp": "seqdance_layer10_prediction-proline_rich-mobidb_lite_sub",
+  "n_paired_regions": 422,
+  "ref_f1": 0.7114,
+  "cmp_f1": 0.6857,
+  "gap": -0.0257,
+  "gap_ci95": [
+    -0.0529,
+    0.0009
+  ],
+  "gap_excludes_0": false,
+  "direction": "ref>cmp",
+  "boot_p_cmp_le_ref": 0.971,
+  "boot_p_directional": 0.029,
+  "method": "paired region bootstrap over out-of-fold probe outcomes (same resample applied to both models; bg FP fixed per model)"
+}

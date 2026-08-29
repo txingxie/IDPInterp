@@ -1,0 +1,351 @@
+{
+  "model": "esm2_8m",
+  "features": "embedding",
+  "dataset": "gold_curated",
+  "k_folds": 5,
+  "neg_ratio": 20.0,
+  "layers": {
+    "layer1": {
+      "disprot-molten_globule": {
+        "n_regions": 83,
+        "k_folds": 5,
+        "region_recall": 0.4699,
+        "f1": 0.1294,
+        "ci95": [
+          0.0699,
+          0.1908
+        ],
+        "bg_fp": 21394,
+        "d_features": 320,
+        "seconds": 96.6
+      },
+      "disprot-molten_globule__null": {
+        "n_regions": 58,
+        "k_folds": 5,
+        "region_recall": 0.3621,
+        "f1": 0.0148,
+        "ci95": [
+          0.0068,
+          0.0239
+        ],
+        "bg_fp": 97560
+      },
+      "disprot-pre_molten_globule": {
+        "n_regions": 52,
+        "k_folds": 5,
+        "region_recall": 0.4231,
+        "f1": 0.0435,
+        "ci95": [
+          0.0203,
+          0.0704
+        ],
+        "bg_fp": 98009,
+        "d_features": 320,
+        "seconds": 99.0
+      },
+      "disprot-pre_molten_globule__null": {
+        "n_regions": 36,
+        "k_folds": 5,
+        "region_recall": 0.5833,
+        "f1": 0.033,
+        "ci95": [
+          0.0148,
+          0.057
+        ],
+        "bg_fp": 36184
+      }
+    },
+    "layer2": {
+      "disprot-molten_globule": {
+        "n_regions": 83,
+        "k_folds": 5,
+        "region_recall": 0.4699,
+        "f1": 0.0654,
+        "ci95": [
+          0.0341,
+          0.0977
+        ],
+        "bg_fp": 36376,
+        "d_features": 320
+      },
+      "disprot-molten_globule__null": {
+        "n_regions": 58,
+        "k_folds": 5,
+        "region_recall": 0.4655,
+        "f1": 0.014,
+        "ci95": [
+          0.0058,
+          0.025
+        ],
+        "bg_fp": 113906
+      },
+      "disprot-pre_molten_globule": {
+        "n_regions": 52,
+        "k_folds": 5,
+        "region_recall": 0.4615,
+        "f1": 0.0707,
+        "ci95": [
+          0.0344,
+          0.1123
+        ],
+        "bg_fp": 32472,
+        "d_features": 320
+      },
+      "disprot-pre_molten_globule__null": {
+        "n_regions": 36,
+        "k_folds": 5,
+        "region_recall": 0.75,
+        "f1": 0.0247,
+        "ci95": [
+          0.0118,
+          0.0386
+        ],
+        "bg_fp": 89367
+      }
+    },
+    "layer3": {
+      "disprot-molten_globule": {
+        "n_regions": 83,
+        "k_folds": 5,
+        "region_recall": 0.506,
+        "f1": 0.0513,
+        "ci95": [
+          0.0325,
+          0.0711
+        ],
+        "bg_fp": 32725,
+        "d_features": 320
+      },
+      "disprot-molten_globule__null": {
+        "n_regions": 58,
+        "k_folds": 5,
+        "region_recall": 0.4483,
+        "f1": 0.0079,
+        "ci95": [
+          0.0042,
+          0.0124
+        ],
+        "bg_fp": 64370
+      },
+      "disprot-pre_molten_globule": {
+        "n_regions": 52,
+        "k_folds": 5,
+        "region_recall": 0.5,
+        "f1": 0.0373,
+        "ci95": [
+          0.0192,
+          0.0583
+        ],
+        "bg_fp": 46347,
+        "d_features": 320
+      },
+      "disprot-pre_molten_globule__null": {
+        "n_regions": 36,
+        "k_folds": 5,
+        "region_recall": 0.3889,
+        "f1": 0.023,
+        "ci95": [
+          0.005,
+          0.0453
+        ],
+        "bg_fp": 21203
+      }
+    },
+    "layer4": {
+      "disprot-molten_globule": {
+        "n_regions": 83,
+        "k_folds": 5,
+        "region_recall": 0.6024,
+        "f1": 0.0839,
+        "ci95": [
+          0.0556,
+          0.1162
+        ],
+        "bg_fp": 30731,
+        "d_features": 320,
+        "seconds": 67.5
+      },
+      "disprot-molten_globule__null": {
+        "n_regions": 58,
+        "k_folds": 5,
+        "region_recall": 0.4138,
+        "f1": 0.0118,
+        "ci95": [
+          0.0034,
+          0.0268
+        ],
+        "bg_fp": 60306
+      },
+      "disprot-pre_molten_globule": {
+        "n_regions": 52,
+        "k_folds": 5,
+        "region_recall": 0.7308,
+        "f1": 0.1024,
+        "ci95": [
+          0.0572,
+          0.1487
+        ],
+        "bg_fp": 33028,
+        "d_features": 320,
+        "seconds": 66.3
+      },
+      "disprot-pre_molten_globule__null": {
+        "n_regions": 36,
+        "k_folds": 5,
+        "region_recall": 0.5278,
+        "f1": 0.0214,
+        "ci95": [
+          0.0081,
+          0.0372
+        ],
+        "bg_fp": 29885
+      },
+      "prediction-disorder-alphafold": {
+        "n_regions": 7295,
+        "k_folds": 5,
+        "region_recall": 0.8891,
+        "f1": 0.8402,
+        "ci95": [
+          0.8352,
+          0.8451
+        ],
+        "bg_fp": 117633,
+        "d_features": 320,
+        "seconds": 81.2
+      },
+      "prediction-disorder-alphafold__null": {
+        "n_regions": 6857,
+        "k_folds": 5,
+        "region_recall": 0.7538,
+        "f1": 0.5451,
+        "ci95": [
+          0.5342,
+          0.5558
+        ],
+        "bg_fp": 349533,
+        "seconds": 86.3
+      },
+      "prediction-proline_rich-mobidb_lite_sub": {
+        "n_regions": 422,
+        "k_folds": 5,
+        "region_recall": 0.7701,
+        "f1": 0.7194,
+        "ci95": [
+          0.6904,
+          0.7482
+        ],
+        "bg_fp": 1578,
+        "d_features": 320,
+        "seconds": 110.6
+      },
+      "prediction-proline_rich-mobidb_lite_sub__null": {
+        "n_regions": 420,
+        "k_folds": 5,
+        "region_recall": 0.3262,
+        "f1": 0.0652,
+        "ci95": [
+          0.0497,
+          0.0812
+        ],
+        "bg_fp": 22838,
+        "seconds": 76.8
+      }
+    },
+    "layer5": {
+      "disprot-molten_globule": {
+        "n_regions": 83,
+        "k_folds": 5,
+        "region_recall": 0.5904,
+        "f1": 0.1015,
+        "ci95": [
+          0.0648,
+          0.1407
+        ],
+        "bg_fp": 21242,
+        "d_features": 320
+      },
+      "disprot-molten_globule__null": {
+        "n_regions": 58,
+        "k_folds": 5,
+        "region_recall": 0.5,
+        "f1": 0.0082,
+        "ci95": [
+          0.0045,
+          0.0127
+        ],
+        "bg_fp": 145635
+      },
+      "disprot-pre_molten_globule": {
+        "n_regions": 52,
+        "k_folds": 5,
+        "region_recall": 0.6154,
+        "f1": 0.1172,
+        "ci95": [
+          0.0624,
+          0.1743
+        ],
+        "bg_fp": 17652,
+        "d_features": 320
+      },
+      "disprot-pre_molten_globule__null": {
+        "n_regions": 36,
+        "k_folds": 5,
+        "region_recall": 0.6389,
+        "f1": 0.0159,
+        "ci95": [
+          0.0078,
+          0.0253
+        ],
+        "bg_fp": 55274
+      }
+    },
+    "layer6": {
+      "disprot-molten_globule": {
+        "n_regions": 83,
+        "k_folds": 5,
+        "region_recall": 0.4819,
+        "f1": 0.1114,
+        "ci95": [
+          0.0638,
+          0.1618
+        ],
+        "bg_fp": 29451,
+        "d_features": 320
+      },
+      "disprot-molten_globule__null": {
+        "n_regions": 58,
+        "k_folds": 5,
+        "region_recall": 0.3793,
+        "f1": 0.006,
+        "ci95": [
+          0.0025,
+          0.0107
+        ],
+        "bg_fp": 114444
+      },
+      "disprot-pre_molten_globule": {
+        "n_regions": 52,
+        "k_folds": 5,
+        "region_recall": 0.6154,
+        "f1": 0.1227,
+        "ci95": [
+          0.0681,
+          0.1781
+        ],
+        "bg_fp": 31688,
+        "d_features": 320
+      },
+      "disprot-pre_molten_globule__null": {
+        "n_regions": 36,
+        "k_folds": 5,
+        "region_recall": 0.6667,
+        "f1": 0.0191,
+        "ci95": [
+          0.0097,
+          0.0309
+        ],
+        "bg_fp": 102996
+      }
+    }
+  }
+}

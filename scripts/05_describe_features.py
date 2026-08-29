@@ -1,24 +1,14 @@
 #!/usr/bin/env python3
 """
-Phase 4: Generate + validate natural-language descriptions for SAE features.
+Generate and validate natural-language descriptions for SAE features.
 
-Upgrades over the original pass (addresses Results_Report §5.6):
-  * Default to a current, capable Claude model (configurable).
-  * Examples span the full activation range (deciles + zero-activation
-    negatives), not just the top-5 — following the InterPLM recipe. The
-    Phase-3 activation cache is already normalized to [0, 1], so decile
-    binning is meaningful.
-  * Held-out Pearson r validation: from its own description, the LLM predicts
-    activation on a disjoint set of proteins; we correlate predicted vs.
-    measured peak activation (InterPLM's description-quality metric).
+Examples span the full activation range (deciles plus zero-activation negatives). For
+validation, the model predicts activation on a disjoint set of proteins from its own
+description, and we report the Pearson correlation against measured peak activation.
 
 Usage:
-    python scripts/05_describe_features.py paths=colab model=esm2_8m sae=l1_32x \\
+    python scripts/05_describe_features.py paths=colab model=esm2_8m sae=l1_32x \
         +describe_model=claude-sonnet-4-6 +describe_max_calls=100
-
-Requires:
-    - ANTHROPIC_API_KEY (preferred) or GEMINI_API_KEY
-    - A completed feature atlas + activation cache from Phase 3
 """
 
 import json
@@ -269,7 +259,7 @@ def main(cfg: DictConfig) -> None:
     _tag = cfg.sae.get("tag", None)
     _tag_suffix = f"_{_tag}" if _tag else ""
     run_name = f"{cfg.model.name}_{cfg.sae.type}_{cfg.sae.expansion_factor}x{_tag_suffix}_layer{layer}"
-    logger.info(f"=== Phase 4: Feature Description [{run_name}] ===")
+    logger.info(f"=== Feature description [{run_name}] ===")
 
     anthropic_key = os.environ.get("ANTHROPIC_API_KEY")
     gemini_key = os.environ.get("GEMINI_API_KEY")
@@ -287,7 +277,7 @@ def main(cfg: DictConfig) -> None:
     atlas_dir = Path(cfg.paths.output_dir) / "atlas" / run_name
     atlas_path = atlas_dir / "feature_atlas.parquet"
     if not atlas_path.exists():
-        logger.error(f"Atlas not found: {atlas_path}. Run Phase 3 first.")
+        logger.error(f"Atlas not found: {atlas_path}. Run scripts/04_evaluate_atlas.py first.")
         return
     atlas = pd.read_parquet(atlas_path)
 
@@ -315,7 +305,7 @@ def main(cfg: DictConfig) -> None:
     act_mmap_path = act_cache_dir / f"{run_name}.mmap"
     act_cfg_path = act_cache_dir / f"{run_name}.json"
     if not act_mmap_path.exists():
-        logger.error(f"Activation cache not found: {act_mmap_path}. Run Phase 3 first.")
+        logger.error(f"Activation cache not found: {act_mmap_path}. Run scripts/04_evaluate_atlas.py first.")
         return
     with open(act_cfg_path) as f:
         act_cfg = json.load(f)
@@ -404,7 +394,7 @@ def main(cfg: DictConfig) -> None:
             f"Description validation: median Pearson r = {valid_r.median():.3f} "
             f"over {len(valid_r)} features (mean={valid_r.mean():.3f})."
         )
-    logger.info(f"=== Phase 4 complete: {len(descriptions)} features, {calls_made} API calls ===")
+    logger.info(f"=== Description complete: {len(descriptions)} features, {calls_made} API calls ===")
 
 
 if __name__ == "__main__":

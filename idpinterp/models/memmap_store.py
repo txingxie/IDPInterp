@@ -10,8 +10,8 @@ logger = logging.getLogger(__name__)
 # On-disk dtype for PLM embeddings. float16 halves the embedding footprint and
 # read bandwidth vs float32 (ESM-2 itself runs fine in half precision); readers
 # convert to float32 in RAM so SAE training math is unchanged.
-# NOTE: changing this makes previously generated (float32) embedding mmaps
-# unreadable — regenerate them (cheap on A100) and delete the old files.
+# Changing this makes previously generated embedding mmaps unreadable; delete and
+# regenerate them.
 EMBED_DTYPE = np.float16
 
 

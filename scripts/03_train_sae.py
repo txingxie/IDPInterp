@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Phase 2: Train a Sparse Autoencoder on pre-computed embeddings.
+Train a sparse autoencoder on pre-computed embeddings.
 
 Usage:
     python scripts/03_train_sae.py paths=colab model=esm2_8m sae=l1_32x
@@ -48,7 +48,7 @@ def main(cfg: DictConfig) -> None:
     _tag = cfg.sae.get("tag", None)
     _tag_suffix = f"_{_tag}" if _tag else ""
     run_name = f"{cfg.model.name}_{cfg.sae.type}_{cfg.sae.expansion_factor}x{_tag_suffix}_layer{layer}"
-    logger.info(f"=== Phase 2: SAE Training [{run_name}] ===")
+    logger.info(f"=== SAE training [{run_name}] ===")
 
     # Idempotent sweep: if this config already finished, skip (a partially-trained
     # config with only step checkpoints will still resume below).

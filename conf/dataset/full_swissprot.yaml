@@ -1,4 +1,4 @@
-# Full Swiss-Prot sample for SAE training embeddings (following InterPLM)
+# Full Swiss-Prot sample for SAE training embeddings
 name: full_swissprot
 # Fetch reviewed (Swiss-Prot) proteins from MobiDB — no specific filter
 query_filter: null

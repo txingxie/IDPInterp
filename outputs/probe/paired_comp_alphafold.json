@@ -1,0 +1,18 @@
+{
+  "label": "COMPOSITIONAL AlphaFold-disorder: 35M L10 vs SeqDance L10",
+  "ref": "esm2_35m_layer10_prediction-disorder-alphafold",
+  "cmp": "seqdance_layer10_prediction-disorder-alphafold",
+  "n_paired_regions": 7295,
+  "ref_f1": 0.844,
+  "cmp_f1": 0.8081,
+  "gap": -0.0359,
+  "gap_ci95": [
+    -0.0398,
+    -0.032
+  ],
+  "gap_excludes_0": true,
+  "direction": "ref>cmp",
+  "boot_p_cmp_le_ref": 1.0,
+  "boot_p_directional": 0.0,
+  "method": "paired region bootstrap over out-of-fold probe outcomes (same resample applied to both models; bg FP fixed per model)"
+}

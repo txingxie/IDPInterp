@@ -1,0 +1,33 @@
+{
+  "method": "5-fold CV (feature pinned, threshold re-fit per fold), paired region bootstrap",
+  "triplet": "disprot-molten_globule",
+  "n_regions_all_splits": 83,
+  "k_folds": 5,
+  "ref": {
+    "run": "esm2_8m_topk_32x_k64_layer4",
+    "feature": 2594,
+    "point_f1": 0.0718,
+    "bg_fp": 1626,
+    "ci95": [
+      0.0012,
+      0.1406
+    ]
+  },
+  "cmp": {
+    "run": "seqdance_topk_32x_k64_layer10",
+    "feature": 188,
+    "point_f1": 0.2445,
+    "bg_fp": 2152,
+    "ci95": [
+      0.1272,
+      0.3418
+    ]
+  },
+  "gap_cmp_minus_ref": 0.1727,
+  "gap_ci95": [
+    0.0429,
+    0.2976
+  ],
+  "gap_excludes_0": true,
+  "boot_p_cmp_le_ref": 0.0066
+}

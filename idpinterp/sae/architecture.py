@@ -1,5 +1,5 @@
 """
-Sparse Autoencoder architectures: TopK and L1 (InterPLM-style).
+Sparse autoencoder architectures: TopK and L1.
 
 Both architectures follow the standard SAE formulation:
     Encode:  z = activate(W_enc @ (x - b_dec) + b_enc)
@@ -194,12 +194,12 @@ class TopKSAE(BaseSAE):
 
 class L1SAE(BaseSAE):
     """
-    Sparse Autoencoder with L1 penalty on activations (InterPLM method).
+    Sparse autoencoder with an L1 penalty on activations.
     
     Uses ReLU activation instead of Top-K. Sparsity is encouraged via
     an L1 penalty term in the loss function. The L1 coefficient is
     ramped linearly from 0 to its target value over the first 5% of
-    training steps, following InterPLM.
+    training steps.
     
     Args:
         d_in: Input dimensionality (PLM hidden_dim).

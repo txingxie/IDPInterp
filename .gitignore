@@ -18,10 +18,12 @@ wandb/
 # Raw sequence/annotation data and large regenerated artifacts.
 # The curated snapshot under outputs/ (atlas tables, figures, small summaries)
 # is committed; reruns of the pipeline regenerate the heavy files below.
-data/
+/data/
 outputs/**/description_prompts.json
 outputs/**/triplets/
 outputs/**/*.parquet
+outputs/probe/regions/
+outputs/probe/*.md
 *.mmap
 *.dat
 SeqDance/

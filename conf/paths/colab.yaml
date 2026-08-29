@@ -3,7 +3,6 @@ embedding_dir: data/embeddings
 cache_dir: data/.cache
 checkpoint_dir: data/sae_checkpoints
 output_dir: outputs
-# Fast, large, EPHEMERAL NVMe scratch on the A100 runtime: /dev/nvme0n1 mounted
-# at /mnt/local-scratch (369 GB). Holds layer-6 embeddings + the ~37 GB Phase-3
-# activation cache so nothing touches (or fills) Google Drive.
+# Ephemeral local NVMe scratch. Holds the embeddings and the activation cache,
+# which are large and regenerable, so they never occupy the persistent volume.
 scratch_dir: /mnt/local-scratch

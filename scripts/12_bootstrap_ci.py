@@ -2,12 +2,10 @@
 """
 Region-level bootstrap CI for a sub-state axis (default: molten globule).
 
-The molten-globule F1 rests on few regions, so a point estimate isn't enough.
-This resamples the (test-split) annotated regions with replacement and recomputes
-the best feature's F1 exactly as the evaluator defines it — per-residue precision
-on the test split + region-level recall on the test split, at the feature's
-val-selected threshold — giving a percentile CI per run. Reports both runs
-(ref = ESM-2, cmp = SeqDance) so you can see whether the gap's CIs overlap.
+Resamples the test-split annotated regions with replacement and recomputes the best
+feature's F1 as the evaluator defines it: per-residue precision on the test split with
+region-level recall on the test split, at the feature's validation-selected threshold.
+Reports a percentile CI for each of the two runs (ref and cmp).
 
 Usage:
   python scripts/12_bootstrap_ci.py paths=colab sae=topk_32x \

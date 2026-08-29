@@ -1,19 +1,15 @@
 #!/usr/bin/env python3
 """
-Phase 2.2: DisProt experimental disorder sub-states (molten globule, pre-molten
-globule, MoRF/disorder->order) as extra evaluation axes.
+Add DisProt experimental disorder sub-states (molten globule, pre-molten globule,
+MoRF / disorder-to-order) as evaluation axes.
 
 Two modes:
-  probe (default) — fetch DisProt, report per-state protein/region counts
-                    DB-wide AND within our gold_curated corpus. This is the
-                    VIABILITY GATE: if molten globule has <~50 in-corpus regions
-                    the F1 axis is too noisy and we fall back to the MobiDB
-                    `compact` proxy + AlphaFold pLDDT stratification instead.
-
-  build           — build per-residue masks for the viable states and merge them
-                    into gold_curated.parquet (+ _regions.parquet) as additive
-                    triplets named `disprot-<state>`. To then evaluate them, add
-                    those names to ALL_TARGET_TRIPLETS and re-run Phase 3.
+  probe (default) - fetch DisProt and report per-state protein and region counts, both
+                    database-wide and within the gold_curated corpus.
+  build           - build per-residue masks for the viable states and merge them into
+                    gold_curated.parquet (and _regions.parquet) as additive triplets
+                    named `disprot-<state>`. Add those names to ALL_TARGET_TRIPLETS and
+                    re-run the atlas evaluation to score them.
 
 Usage:
     python scripts/08_disprot_substates.py paths=colab +disprot_mode=probe
@@ -196,7 +192,7 @@ def main(cfg: DictConfig) -> None:
     logger.info(
         f"Built DisProt triplets: {built_triplets}\n"
         f"→ Add these to ALL_TARGET_TRIPLETS (idpinterp/constants.py) and re-run "
-        f"Phase 3 to evaluate them. List saved to {triplets_file}."
+        f"the atlas evaluation to score them. List saved to {triplets_file}."
     )
 
 

@@ -1,36 +1,23 @@
 #!/usr/bin/env python3
 """
-Phase 0: Zero-new-data diagnostics on an existing feature atlas.
+Diagnostics computed from an existing feature atlas; no SAE retraining.
 
-These sharpen the story and de-risk later phases using outputs that already
-exist — no SAE retraining required.
+Sub-analyses (run independently; each guards its own dependencies):
 
-Sub-analyses (run independently; each guards its own heavy dependencies):
-
-  1. specificity  — Feature x triplet F1 matrix from the per-triplet CSVs
-                    (outputs/atlas/<run>/triplets/*.csv). Quantifies how
-                    triplet-EXCLUSIVE vs. triplet-PROMISCUOUS features are, a
-                    direct measure of monosemanticity for the current SAE.
-                    Needs only pandas. ALWAYS runnable where the CSVs exist.
-
-  2. thresholds   — Near-zero-threshold diagnostic. For features whose best
-                    threshold is < 1e-3, compares activation distributions on
-                    disordered vs. ordered residues to test whether region-aware
-                    recall is being "gamed" by always-on features.
-                    Needs the activation cache mmap + a disorder triplet.
-
-  3. deadfeatures — Forward-passes the SAE over the eval corpus and reports how
-                    many training-time "dead" features revive on IDP-enriched
-                    data (training-diversity vs. capacity question).
-                    Needs torch + the SAE checkpoint + embeddings.
+  1. specificity  - Feature x triplet F1 matrix from the per-triplet CSVs, measuring
+                    how triplet-exclusive each feature is. Needs only pandas.
+  2. thresholds   - For features whose best threshold is below 1e-3, compares activation
+                    distributions on disordered versus ordered residues, testing whether
+                    region-aware recall is inflated by always-on features. Needs the
+                    activation cache and a disorder triplet.
+  3. deadfeatures - Forward-passes the SAE over the eval corpus and reports how many
+                    training-time dead features activate on this corpus. Needs torch,
+                    the SAE checkpoint, and embeddings.
 
 Usage:
-    python scripts/06_diagnostics.py paths=colab model=esm2_8m sae=l1_32x \\
-        +diag=specificity
-    python scripts/06_diagnostics.py paths=colab model=esm2_8m sae=l1_32x \\
-        +diag=thresholds
-    python scripts/06_diagnostics.py paths=colab model=esm2_8m sae=l1_32x \\
-        +diag=deadfeatures
+    python scripts/06_diagnostics.py paths=colab model=esm2_8m sae=l1_32x +diag=specificity
+    python scripts/06_diagnostics.py paths=colab model=esm2_8m sae=l1_32x +diag=thresholds
+    python scripts/06_diagnostics.py paths=colab model=esm2_8m sae=l1_32x +diag=deadfeatures
 """
 import json
 import logging
@@ -57,7 +44,7 @@ GENERIC_DISORDER = [
     "homology-disorder-merge",
     "prediction-disorder-alphafold",
 ]
-# Triplets that name a specific disorder SUB-STATE (the headline axes).
+# Triplets that name a specific disorder sub-state.
 SUBSTATE_TRIPLETS = [
     "derived-binding_mode_disorder_to_order-mobi",      # MoRF
     "derived-binding_mode_disorder_to_disorder-mobi",    # fuzzy complex
@@ -91,7 +78,7 @@ def _run_name(cfg: DictConfig) -> tuple[str, int]:
 def diag_specificity(cfg: DictConfig, run_name: str, out_dir: Path) -> None:
     triplets_dir = Path(cfg.paths.output_dir) / "atlas" / run_name / "triplets"
     if not triplets_dir.exists():
-        logger.error(f"No per-triplet CSVs at {triplets_dir}. Run Phase 3 first.")
+        logger.error(f"No per-triplet CSVs at {triplets_dir}. Run scripts/04_evaluate_atlas.py first.")
         return
 
     frames = []
@@ -139,13 +126,12 @@ def diag_specificity(cfg: DictConfig, run_name: str, out_dir: Path) -> None:
     logger.info("Specificity summary:\n" + json.dumps(summary, indent=2))
     logger.info(f"Saved matrix → {out_dir / 'feature_triplet_f1_matrix.parquet'}")
 
-    # ── Phase 2.3: sub-state-specific feature ranking + heatmap ──────────────
     _substate_analysis(mat, out_dir)
 
 
 def _substate_analysis(mat: pd.DataFrame, out_dir: Path) -> None:
     """
-    The headline analysis: for each feature, contrast its best disorder
+    For each feature, contrast its best disorder
     SUB-STATE F1 against its best GENERIC-disorder F1. Features with a large
     positive margin are candidates that resolve a specific sub-state (MoRF /
     fuzzy / molten-globule / random-coil / LLPS / amyloid) beyond what a generic
@@ -155,7 +141,7 @@ def _substate_analysis(mat: pd.DataFrame, out_dir: Path) -> None:
     gen_cols = [c for c in GENERIC_DISORDER if c in mat.columns]
     if not sub_cols:
         logger.warning("No sub-state triplets present in the matrix; "
-                       "re-run Phase 3 with the expanded ALL_TARGET_TRIPLETS.")
+                       "re-run scripts/04_evaluate_atlas.py with the expanded ALL_TARGET_TRIPLETS.")
         return
 
     best_sub = mat[sub_cols].max(axis=1)
@@ -225,7 +211,7 @@ def diag_thresholds(cfg: DictConfig, run_name: str, out_dir: Path) -> None:
     if not (act_cache.exists() and cfg_json.exists()):
         logger.warning(
             "Activation cache not found — reporting flagged feature list only. "
-            "Run Phase 3 to enable the disordered-vs-ordered distribution test."
+            "Run scripts/04_evaluate_atlas.py to enable the disordered-vs-ordered distribution test."
         )
         flagged.to_csv(out_dir / "near_zero_threshold_features.csv", index=False)
         return
@@ -319,10 +305,6 @@ def diag_deadfeatures(cfg: DictConfig, run_name: str, out_dir: Path) -> None:
 
 def diag_sparsity(cfg: DictConfig, run_name: str, out_dir: Path) -> None:
     """
-    Tier-1 model selection WITHOUT building the 37 GB activation cache: load the
-    trained SAE and run it over a capped number of eval residues to measure
-    L0, dead-feature %, and FVE. Cheap enough to run on every config in the
-    sweep so we can full-eval (Phase 3) only the winners.
     """
     import torch
     from idpinterp.models.memmap_store import load_mmap_config
@@ -395,7 +377,7 @@ def main(cfg: DictConfig) -> None:
     diag = cfg.get("diag", "specificity")
     out_dir = Path(cfg.paths.output_dir) / "diagnostics" / run_name
     out_dir.mkdir(parents=True, exist_ok=True)
-    logger.info(f"=== Phase 0 diagnostic: {diag} [{run_name}] ===")
+    logger.info(f"=== Diagnostic: {diag} [{run_name}] ===")
 
     {
         "sparsity": diag_sparsity,

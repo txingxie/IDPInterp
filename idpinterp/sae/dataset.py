@@ -56,7 +56,7 @@ class BufferedShuffleDataset(torch.utils.data.IterableDataset):
         self.total_rows = total_rows
         self.hidden_dim = hidden_dim
         self.batch_size = batch_size
-        # Buffer size of ~500k rows = ~670MB per worker (safe for Colab)
+        # ~500k rows is roughly 670 MB per worker
         self.buffer_size = min(buffer_size, total_rows)
 
     def __iter__(self):

@@ -1,0 +1,59 @@
+{
+  "model": "esm2_8m",
+  "features": "composition",
+  "dataset": "gold_curated",
+  "k_folds": 5,
+  "neg_ratio": 20.0,
+  "layers": {
+    "composition": {
+      "disprot-molten_globule": {
+        "n_regions": 83,
+        "k_folds": 5,
+        "region_recall": 0.6024,
+        "f1": 0.049,
+        "ci95": [
+          0.0276,
+          0.074
+        ],
+        "bg_fp": 118016,
+        "d_features": 47,
+        "seconds": 26.1
+      },
+      "disprot-molten_globule__null": {
+        "n_regions": 58,
+        "k_folds": 5,
+        "region_recall": 0.3966,
+        "f1": 0.023,
+        "ci95": [
+          0.0096,
+          0.0393
+        ],
+        "bg_fp": 113184
+      },
+      "disprot-pre_molten_globule": {
+        "n_regions": 52,
+        "k_folds": 5,
+        "region_recall": 0.6538,
+        "f1": 0.0302,
+        "ci95": [
+          0.0179,
+          0.0469
+        ],
+        "bg_fp": 128048,
+        "d_features": 47,
+        "seconds": 25.2
+      },
+      "disprot-pre_molten_globule__null": {
+        "n_regions": 36,
+        "k_folds": 5,
+        "region_recall": 0.75,
+        "f1": 0.0113,
+        "ci95": [
+          0.0065,
+          0.0167
+        ],
+        "bg_fp": 238466
+      }
+    }
+  }
+}

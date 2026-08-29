@@ -35,7 +35,7 @@ class RegionAwareEvaluator:
       Indices : 256 × 1.8M × 8 = 3.7 GB  (int64 from torch.sort)
       Labels  : 256 × 1.8M × 4 = 1.8 GB
       Cumsums : 2 × above    = 3.6 GB
-      Totals  : ~11 GB — safe on A100 (80 GB VRAM)
+      Totals  : ~11 GB
     """
 
     def __init__(self, chunk_size: int = 256):
@@ -397,9 +397,7 @@ class RegionAwareEvaluator:
         )
         return results
 
-    # ------------------------------------------------------------------
-    # Compat wrapper (kept for Phase 4 / any single-feature callers)
-    # ------------------------------------------------------------------
+    # Compatibility wrapper for single-feature callers
 
     def evaluate_feature(
         self,

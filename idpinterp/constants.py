@@ -15,25 +15,16 @@ TARGET_TRIPLETS = [
     "derived-lip-merge",
 ]
 
-# ---------------------------------------------------------------------------
-# Sub-state expansion (Phase 2 / Framing A).
+# Sub-state axes on top of generic disorder: MoRF, fuzzy, molten globule, random coil,
+# and compositional classes. All are residue-level region triplets served by the MobiDB
+# JSON download API, so they flow through process.py unchanged. Each protein is parsed
+# for every triplet key in its MobiDB record, so extending this list only requires
+# re-running 01_fetch_mobidb and process.py.
 #
-# These add *independent biological axes* on top of generic disorder so we can
-# test whether SAE features resolve disorder SUB-STATES (MoRF vs. fuzzy vs.
-# molten-globule vs. random-coil vs. compositional class) rather than a single
-# binary disorder label. All are residue-level, region-based triplets served by
-# the MobiDB JSON download API, so they flow through process.py unchanged.
-#
-# NOTE: a protein in our corpus is parsed for *every* triplet key present in its
-# MobiDB record, so expanding this list only requires re-running 01_fetch_mobidb
-# + process.py — the fetch query filters do not need to change.
-#
-# NOTE: continuous annotations (e.g. prediction-plddt-alphafold) and DisProt
-# IDPO structural states (molten_globule IDPO:00081, etc.) are NOT region
-# triplets and are handled by separate Phase 2 analyses, not this list.
-# ---------------------------------------------------------------------------
+# Continuous annotations (e.g. prediction-plddt-alphafold) and DisProt IDPO structural
+# states are not region triplets and are handled separately.
 
-# Binding-mode sub-states (the headline axis)
+# Binding-mode sub-states
 BINDING_MODE_TRIPLETS = [
     "derived-binding_mode_disorder_to_order-mobi",       # MoRFs (disorder→order on binding)
     "derived-binding_mode_disorder_to_disorder-mobi",     # fuzzy complexes (stay disordered)
@@ -61,16 +52,15 @@ ALPHAFOLD_TRIPLETS = [
     "prediction-disorder-alphafold",
 ]
 
-# Amyloid / aggregation axis (starting point; AmyPred2/WALTZ can be added later)
+# Amyloid / aggregation axis
 AMYLOID_TRIPLETS = [
     "curated-lip-mfib",                                   # MFIB amyloid fibrils
 ]
 
-# DisProt EXPERIMENTAL structural states (Phase 2.2). Not MobiDB keys — these
-# columns are populated by scripts/08_disprot_substates.py (+disprot_mode=build),
-# which writes mask_disprot_* into gold_curated.parquet and appends region rows.
-# If build hasn't run, 04 simply skips them (no column). Probe confirmed all
-# viable in-corpus: molten_globule=167 regions, pre_molten=112, MoRF(d2o)=637.
+# DisProt experimental structural states. Not MobiDB keys: these columns are written by
+# scripts/08_disprot_substates.py (+disprot_mode=build), which adds mask_disprot_* to
+# gold_curated.parquet and appends region rows. Without that build step the evaluator
+# skips them.
 DISPROT_TRIPLETS = [
     "disprot-molten_globule",        # experimental molten globule (vs random coil)
     "disprot-pre_molten_globule",

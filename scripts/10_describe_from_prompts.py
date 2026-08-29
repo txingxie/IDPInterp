@@ -1,19 +1,14 @@
 #!/usr/bin/env python3
 """
-CPU-only feature description: call the LLM on the description prompts already
-saved by scripts/05 (outputs/atlas/<run>/description_prompts.json). NO torch /
-GPU / activation-cache dependency — run this on a cheap CPU runtime (or locally)
-so the A100 isn't billed while we wait out API rate-limit sleeps.
+Describe features from the prompts saved by scripts/05
+(outputs/atlas/<run>/description_prompts.json).
 
-Bonus: saves incrementally every 25 calls and resumes (skips already-described
-features), so an interrupted run loses nothing.
-
-Held-out Pearson-r validation runs here too (CPU): scripts/05 saves the held-out
-validation examples (with measured peak activations) inside description_prompts.json,
-so the description→predict→correlate loop needs no activation cache. Disable with
+Held-out Pearson-r validation runs here as well: scripts/05 stores the held-out
+validation examples with their measured peak activations inside the prompt file, so the
+describe-predict-correlate loop needs no activation cache. Disable with
 +describe_validate=false.
 
-Usage (CPU runtime, Gemini key):
+Usage:
     python scripts/10_describe_from_prompts.py paths=colab model=esm2_8m sae=topk_32x \
         +describe_max_calls=2000
 """

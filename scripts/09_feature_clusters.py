@@ -1,14 +1,10 @@
 #!/usr/bin/env python3
 """
-Feature-family analysis (InterPLM Fig 3c analog): cluster the SAE *decoder*
-vectors to reveal that ESM-2's disorder representation decomposes into coherent
-biophysical/compositional families (acidic sinks, polyampholyte charge-mixing,
-Pro-rich PPII, Ser/Thr phospho-motifs, Ser/Gly linkers, ...). This is the right
-evidence for the "polytypic disorder basis" claim — the compositional MobiDB
-triplets are too sparse to show it via F1, but the decoder geometry does.
+Cluster the SAE decoder vectors into feature families.
 
-Uses only existing artifacts: the SAE checkpoint + feature_atlas + descriptions.
-No retraining, no GPU needed.
+The compositional MobiDB triplets are too sparse to resolve families by F1, so the
+grouping is taken from decoder geometry instead. Uses the SAE checkpoint, the feature
+atlas, and the descriptions; no retraining and no GPU.
 
 Usage:
     python scripts/09_feature_clusters.py paths=colab model=esm2_8m sae=topk_32x

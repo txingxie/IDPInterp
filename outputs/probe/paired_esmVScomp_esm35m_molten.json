@@ -1,0 +1,18 @@
+{
+  "label": "MOLTEN ESM-2-35M L10 vs composition",
+  "ref": "esm2_8m_composition_disprot-molten_globule",
+  "cmp": "esm2_35m_layer10_disprot-molten_globule",
+  "n_paired_regions": 83,
+  "ref_f1": 0.049,
+  "cmp_f1": 0.0604,
+  "gap": 0.0114,
+  "gap_ci95": [
+    -0.0157,
+    0.0386
+  ],
+  "gap_excludes_0": false,
+  "direction": "cmp>ref",
+  "boot_p_cmp_le_ref": 0.2028,
+  "boot_p_directional": 0.2028,
+  "method": "paired region bootstrap over out-of-fold probe outcomes (same resample applied to both models; bg FP fixed per model)"
+}

@@ -1,0 +1,18 @@
+{
+  "label": "PRE-MOLTEN matched: ESM-2-35M L10 vs SeqDance L10",
+  "ref": "esm2_35m_layer10_disprot-pre_molten_globule",
+  "cmp": "seqdance_layer10_disprot-pre_molten_globule",
+  "n_paired_regions": 52,
+  "ref_f1": 0.1106,
+  "cmp_f1": 0.2916,
+  "gap": 0.181,
+  "gap_ci95": [
+    0.059,
+    0.2766
+  ],
+  "gap_excludes_0": true,
+  "direction": "cmp>ref",
+  "boot_p_cmp_le_ref": 0.0036,
+  "boot_p_directional": 0.0036,
+  "method": "paired region bootstrap over out-of-fold probe outcomes (same resample applied to both models; bg FP fixed per model)"
+}

@@ -22,7 +22,7 @@ logger = logging.getLogger(__name__)
 
 
 class SAETrainer:
-    """Trainer for Sparse Autoencoders following the InterPLM methodology."""
+    """Trainer for Sparse Autoencoders."""
 
     def __init__(
         self,
@@ -205,8 +205,7 @@ class SAETrainer:
 
             scaler.scale(loss).backward()
             
-            # Constrain decoder weights to unit norm *before* optimizer step
-            # (InterPLM standard approach)
+            # Constrain decoder weights to unit norm before the optimizer step
             sae.normalize_decoder()
 
             scaler.step(optimizer)
@@ -215,7 +214,7 @@ class SAETrainer:
             t3 = time.perf_counter()
             compute_ms = (t3 - t2) * 1000.0
 
-            # Track dead features (cheap GPU ops only — no host sync here)
+            # Track dead features; GPU-only ops, no host sync
             with torch.no_grad():
                 fired = acts.sum(dim=0) > 1e-5
                 steps_since_active[fired] = 0

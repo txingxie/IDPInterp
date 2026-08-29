@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
 """
-Standalone local fetch script.
+Standalone dataset fetch, independent of Hydra and the training environment.
 
-Run this on your Mac (where mobidb.org is reachable) to download datasets.
-The results will sync to Colab via Google Drive.
+Run wherever mobidb.org is reachable; the built Parquet files can then be moved to
+whichever machine runs the pipeline.
 
 Usage:
-    cd IDPInterp_Gemini
     python scripts/local_fetch.py --dataset gold_curated
     python scripts/local_fetch.py --dataset full_swissprot
 """

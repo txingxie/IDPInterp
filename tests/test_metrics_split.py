@@ -6,7 +6,7 @@ These tests verify that the per-feature activation threshold is selected on the
 validation residues/regions only, and that the reported precision / region
 recall / F1 / average_precision are computed on the held-out test split.
 
-Requires torch (present in the Colab/training environment). Run with:
+Requires torch. Run with:
     pytest tests/test_metrics_split.py -v
 """
 import numpy as np

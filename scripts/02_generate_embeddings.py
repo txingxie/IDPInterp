@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Phase 1: Generate PLM embeddings and stream to memmap files.
+Generate per-residue PLM embeddings and stream them to memmap files.
 
 Usage:
     python scripts/02_generate_embeddings.py paths=colab model=esm2_8m
@@ -38,7 +38,7 @@ def main(cfg: DictConfig) -> None:
         format="%(asctime)s [%(name)s] %(levelname)s: %(message)s",
     )
 
-    logger.info(f"=== Phase 1: Embedding Generation ===")
+    logger.info(f"=== Embedding generation ===")
     logger.info(f"Model: {cfg.model.name} ({cfg.model.hf_path})")
 
     # Set seeds
@@ -89,9 +89,6 @@ def main(cfg: DictConfig) -> None:
                     f"Regenerating from scratch."
                 )
         
-        # CRITICAL FIX: Google Drive FUSE stalls for ~6 minutes if you try to overwrite 
-        # or truncate a massive 22 GB file using np.memmap(mode='w+'). 
-        # We must explicitly delete the files first, which is instantaneous.
         mmap_path.unlink(missing_ok=True)
         meta_path.unlink(missing_ok=True)
 
@@ -153,7 +150,7 @@ def main(cfg: DictConfig) -> None:
                     raise
                 raise
 
-            # Periodic flush to Google Drive
+            # Periodic flush
             if (batch_start // batch_size) % 50 == 0:
                 writer.flush()
 

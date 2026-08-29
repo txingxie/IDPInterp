@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Render publication figures and tables for PAPER.md directly from outputs/.
+Render figures and tables.
 
 Produces (in outputs/figures/):
   fig2_atlas.png       ESM-2 compositional atlas: UMAP families, per-axis F1, held-out r
@@ -62,7 +62,10 @@ def load():
     sd_sum = json.load(open(SD / "atlas_summary.json"))
     esm_sp = json.load(open(OUT / "diagnostics/esm2_8m_topk_32x_k64_layer4/sparsity_report.json"))
     sd_sp = json.load(open(OUT / "diagnostics/seqdance_topk_32x_k64_layer10/sparsity_report.json"))
-    boot = json.load(open(OUT / "bootstrap/disprot-molten_globule.json"))
+    # Panel (b) reports the primary (ESM-2-8M vs SeqDance) molten-globule test under
+    # five-fold, protein-held-out cross-validation over all 83 regions (Section 3.5),
+    # not the underpowered single-split bootstrap.
+    boot = json.load(open(OUT / "bootstrap/disprot-molten_globule_cv5_esm2_8m.json"))
     cmp_sum = json.load(open(CMP / "summary.json"))
     esm_at = pd.read_csv(ESM / "atlas_table.csv")
     clusters = pd.read_csv(OUT / "diagnostics/esm2_8m_topk_32x_k64_layer4/feature_clusters.csv")
@@ -85,6 +88,31 @@ def fig2(d):
     ax[0].set(xticks=[], yticks=[], xlabel="UMAP 1", ylabel="UMAP 2",
               title=f"(a) ESM-2 decoder families (n={d['esm_sum']['n_families']})")
 
+    # label a few validated families at their exemplar feature's UMAP position
+    # (exemplars from Table 2/3); text pushed radially outward with a leader line
+    LABELS = {8306: "acidic (D/E)", 4236: "arginine / basic", 7063: "proline",
+              3350: "glycine linker", 3401: "Ser/Thr", 8708: "histidine"}
+    # manual offset overrides (pts) for the crowded top-left pair so they don't collide
+    OFFSETS = {7063: (46, 4), 3350: (-26, 22)}
+    if "feature_idx" in cl.columns:
+        pos = cl.drop_duplicates("feature_idx").set_index("feature_idx")
+        cx, cy = cl["umap_x"].mean(), cl["umap_y"].mean()
+        for fid, lab in LABELS.items():
+            if fid not in pos.index:
+                continue
+            px, py = float(pos.loc[fid, "umap_x"]), float(pos.loc[fid, "umap_y"])
+            dx, dy = px - cx, py - cy
+            nrm = (dx * dx + dy * dy) ** 0.5 + 1e-9
+            off = OFFSETS.get(fid, (34 * dx / nrm, 34 * dy / nrm))
+            ax[0].scatter([px], [py], s=24, facecolors="none",
+                          edgecolors="#222", linewidths=0.6, zorder=5)
+            ax[0].annotate(lab, (px, py), xytext=off,
+                           textcoords="offset points", fontsize=6, weight="bold",
+                           ha="center", va="center", color="#222", zorder=6,
+                           arrowprops=dict(arrowstyle="-", lw=0.5, color="#555"),
+                           bbox=dict(boxstyle="round,pad=0.15", fc="white",
+                                     ec="#bbbbbb", lw=0.3, alpha=0.9))
+
     # (b) per-axis best F1 (ESM)
     axes = [a for a in AXIS_ORDER if a in d["esm_sum"]["per_axis_best_f1"]]
     vals = [d["esm_sum"]["per_axis_best_f1"][a] for a in axes]
@@ -103,7 +131,7 @@ def fig2(d):
     ax[2].set(xlabel="held-out Pearson r", ylabel="features",
               title=f"(c) Description validation (n={len(r)})")
     fig.tight_layout()
-    fig.savefig(FIG / "fig2_atlas.png")
+    fig.savefig(FIG / "fig2_atlas.png"); fig.savefig(FIG / "fig2_atlas.pdf")
     plt.close(fig)
 
 
@@ -135,25 +163,58 @@ def fig3(d):
     ax[1].errorbar([0, 1], pts, yerr=err, fmt="none", ecolor="black", capsize=4, lw=1)
     ax[1].set_xticks([0, 1]); ax[1].set_xticklabels(labels, fontsize=8)
     ax[1].set(ylabel="molten-globule F1", title="(b) Molten-globule detection", ylim=(0, 0.5))
-    ax[1].text(0.5, 0.46, f"gap +{b['gap_cmp_minus_ref']:.2f}\none-sided p={b['boot_p_cmp_le_ref']:.3f}",
-               ha="center", fontsize=8)
+    # Annotate the paired CI: marginal per-model intervals cannot support a claim
+    # about the difference between models.
+    lo, hi = b["gap_ci95"]
+    ax[1].text(0.5, 0.455,
+               f"paired gap +{b['gap_cmp_minus_ref']:.2f}  "
+               f"95% CI [{lo:+.2f}, {hi:+.2f}]\n"
+               f"{b['k_folds']}-fold CV, n={b['n_regions_all_splits']} regions",
+               ha="center", fontsize=7.5)
 
-    # (c) cross-model uniqueness: SD features' max corr to any ESM feature
+    # (c) cross-model uniqueness: max corr to any ESM-2 feature, grouped by how
+    # compaction-specific the conformational state is (generic disorder -> pre-molten
+    # -> molten globule). Generic disorder is a real distribution (n~999, violin);
+    # the compaction states are small discrete sets shown as strips, not violins.
+    # Molten-globule detectors are pinned by validated identity (Sec 4.4: 188, 14136,
+    # 3966, 5229) rather than DisProt argmax, which files 188/14136 under pre-molten
+    # by a 0.32-vs-0.30 hair. Pre-molten is the remaining pre-molten-globule set, and
+    # is deliberately heterogeneous: its charge-based features overlap ESM-2 (up to
+    # ~0.42) while its hydrophobic ones do not -- the "charge shared, hydrophobic
+    # unique" thesis made visible.
     u = d["cmp_uni"]
-    mg = u[u["triplet"].str.contains("molten")]["best_abs_corr"].values
+    MG = {188, 14136, 3966, 5229}
     gen = u[u["triplet"] == "prediction-disorder-alphafold"]["best_abs_corr"].values
-    parts = ax[2].violinplot([gen, mg], showmeans=False, showextrema=False, widths=0.8)
-    for pc, c in zip(parts["bodies"], [ESM_C, SD_C]):
-        pc.set_facecolor(c); pc.set_alpha(0.6)
-    ax[2].scatter(np.random.normal(1, 0.05, len(gen)), gen, s=5, c="#555", alpha=0.4)
-    ax[2].scatter(np.random.normal(2, 0.05, len(mg)), mg, s=10, c=SD_C)
+    mg = u[u["cmp_feature"].isin(MG)]["best_abs_corr"].values
+    pm = u[(u["triplet"] == "disprot-pre_molten_globule")
+           & (~u["cmp_feature"].isin(MG))]["best_abs_corr"].values
+    np.random.seed(1)
+    # Violins only where n supports a density estimate (generic n~999, pre-molten n~83);
+    # molten globule (n=4) is too small for a KDE and is shown as points only.
+    for vals, pos, vcol in [(gen, 1, ESM_C), (pm, 2, "#E4956B")]:
+        pc = ax[2].violinplot([vals], positions=[pos], showmeans=False, showextrema=False, widths=0.8)
+        pc["bodies"][0].set_facecolor(vcol); pc["bodies"][0].set_alpha(0.35)
+    # Violins carry group identity, so dots are one neutral colour at one alpha and
+    # density reads from overlap. Molten globule has no violin (n=4), so its dots take
+    # the group colour instead.
+    dot = dict(s=14, alpha=0.45, linewidths=0)
+    ax[2].scatter(np.random.normal(1, 0.05, len(gen)), gen, c="#555", **dot)
+    ax[2].scatter(np.random.normal(2, 0.06, len(pm)), pm, c="#555", **dot)
+    ax[2].scatter(np.random.normal(3, 0.03, len(mg)), mg, c=SD_C, s=14, alpha=0.45, linewidths=0, zorder=3)
+    r188 = u[u["cmp_feature"] == 188]["best_abs_corr"]
+    if len(r188):
+        ax[2].annotate("feat 188", (3, float(r188.iloc[0])), xytext=(3.2, 0.17), fontsize=7,
+                       arrowprops=dict(arrowstyle="->", lw=0.6, color="#333"))
     ax[2].axhline(0.10, color="#999", ls="--", lw=0.8)
-    ax[2].set_xticks([1, 2])
-    ax[2].set_xticklabels([f"Generic\ndisorder (n={len(gen)})", f"Molten\nglobule (n={len(mg)})"], fontsize=8)
-    ax[2].set(ylabel="max corr. to any ESM-2 feature", title=f"(c) Cross-model uniqueness (CKA={d['cmp_sum']['linear_cka']:.2f})",
+    ax[2].set_xticks([1, 2, 3]); ax[2].set_xlim(0.5, 3.75)
+    ax[2].set_xticklabels([f"Generic\ndisorder (n={len(gen)})",
+                           f"Pre-molten\nglobule (n={len(pm)})",
+                           f"Molten\nglobule (n={len(mg)})"], fontsize=7.5)
+    ax[2].set(ylabel="max corr. to any ESM-2 feature",
+              title=f"(c) Cross-model uniqueness (CKA={d['cmp_sum']['linear_cka']:.2f})",
               ylim=(0, 0.65))
     fig.tight_layout()
-    fig.savefig(FIG / "fig3_dissociation.png")
+    fig.savefig(FIG / "fig3_dissociation.png"); fig.savefig(FIG / "fig3_dissociation.pdf")
     plt.close(fig)
 
 
@@ -296,7 +357,7 @@ def fig1():
                 arrowprops=dict(arrowstyle="<->", color="#777777", lw=0.8))
     ax.text(gx + gw / 2 - 0.02, cy + 0.14, "$r$", ha="center", fontsize=7.5, color="#555")
 
-    fig.savefig(FIG / "fig1_framework.png")
+    fig.savefig(FIG / "fig1_framework.png"); fig.savefig(FIG / "fig1_framework.pdf")
     plt.close(fig)
 
 
