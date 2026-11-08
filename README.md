@@ -69,6 +69,6 @@ python scripts/make_probe_figure.py        # layer-wise probe figure
 ## Data sources
 
 Residue- and region-level disorder annotations come from **DisProt** and **MobiDB**;
-sequences from **UniProt/Swiss-Prot**. The SAEs are trained without disorder labels.
+sequences from **UniProt/Swiss-Prot**. SAEs are trained without disorder labels.
 
-SeqDance weights and code come from the public SeqDance repository (to local, `export SEQDANCE_REPO=/path/to/SeqDance`). Automated interpretation uses an `ANTHROPIC_API_KEY` or `GEMINI_API_KEY`.
+SeqDance weights and code come from the public SeqDance repository (to local, `export SEQDANCE_REPO=/path/to/SeqDance`). Automated interpretation uses `ANTHROPIC_API_KEY` or `GEMINI_API_KEY`.
